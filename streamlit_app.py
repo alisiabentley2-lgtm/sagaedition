@@ -6,7 +6,7 @@ import streamlit.components.v1 as components
 
 
 ROOT = Path(__file__).resolve().parent
-CATALOG_FILES = ("feats.json", "talents.json", "equipment.json")
+CATALOG_FILES = ("feats.json", "talents.json", "equipment.json", "species.json")
 
 
 def build_app_html() -> str:
