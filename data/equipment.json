@@ -1,1665 +1,1925 @@
 {
-  "format": "saga-ledger-equipment-catalog",
+  "format": "Saga Edition equipment catalog",
   "version": 1,
-  "source": "Equipment summaries and listed values transcribed from user-provided excerpts. Catalog is a starter selection, not complete.",
-  "armor": [
+  "source": "Saga Edition general equipment repository XML export",
+  "entries": [
     {
-      "type": "Armor",
-      "name": "Armored Flight Suit",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 4000,
-      "armorBonus": 5,
-      "equipmentBonus": 2,
-      "maxDexBonus": 3,
-      "weight": 10,
-      "availability": [
-        "Licensed"
-      ],
+      "type": "Equipment",
+      "name": "Short-Range Comlink",
+      "category": "Communications Devices",
       "source": "Saga Edition Core Rulebook",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Blast Helmet and Vest",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 500,
-      "armorBonus": 2,
-      "equipmentBonus": 0,
-      "maxDexBonus": 5,
-      "weight": 3,
-      "availability": [],
-      "source": "Saga Edition Core Rulebook",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Combat Jumpsuit",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 1500,
-      "armorBonus": 4,
-      "equipmentBonus": 0,
-      "maxDexBonus": 4,
-      "weight": 8,
-      "availability": [
-        "Licensed"
-      ],
-      "source": "Saga Edition Core Rulebook",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Padded Flight Suit",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 2000,
-      "armorBonus": 3,
-      "equipmentBonus": 1,
-      "maxDexBonus": 4,
-      "weight": 5,
-      "availability": [],
-      "source": "Saga Edition Core Rulebook",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Stormtrooper Armor",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 8000,
-      "armorBonus": 6,
-      "equipmentBonus": 2,
-      "maxDexBonus": 3,
-      "weight": 10,
-      "availability": [
-        "Military",
-        "Rare"
-      ],
-      "source": "Saga Edition Core Rulebook",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Vonduun Crabshell",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": null,
-      "armorBonus": 5,
-      "equipmentBonus": 5,
-      "maxDexBonus": 4,
-      "weight": 5,
-      "availability": [
-        "Rare"
-      ],
-      "source": "Saga Edition Core Rulebook",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Energy Shields, Light",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": null,
-      "armorBonus": 0,
-      "equipmentBonus": 0,
-      "maxDexBonus": 4,
-      "weight": 1,
-      "availability": [],
-      "source": "Knights of the Old Republic Campaign Guide",
-      "benefit": "Cost varies.",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Fiber Armor",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 3000,
-      "armorBonus": 4,
-      "equipmentBonus": 1,
-      "maxDexBonus": 2,
-      "weight": 10,
-      "availability": [
-        "Licensed"
-      ],
-      "source": "Knights of the Old Republic Campaign Guide",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Light Battle Armor",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 3500,
-      "armorBonus": 5,
-      "equipmentBonus": 2,
-      "maxDexBonus": 3,
-      "weight": 10,
-      "availability": [
-        "Military"
-      ],
-      "source": "Knights of the Old Republic Campaign Guide",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Light Powered Battle Armor",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 6500,
-      "armorBonus": 4,
-      "equipmentBonus": 2,
-      "maxDexBonus": 3,
-      "weight": 12,
-      "availability": [
-        "Military"
-      ],
-      "source": "Knights of the Old Republic Campaign Guide",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Mandalorian Combat Suit",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": null,
-      "armorBonus": 4,
-      "equipmentBonus": 1,
-      "maxDexBonus": 5,
-      "weight": 8,
-      "availability": [
-        "Military",
-        "Rare"
-      ],
-      "source": "Knights of the Old Republic Campaign Guide",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Neo-Crusader Light Armor",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": null,
-      "armorBonus": 6,
-      "equipmentBonus": 2,
-      "maxDexBonus": 3,
-      "weight": 42,
-      "availability": [
-        "Rare"
-      ],
-      "source": "Knights of the Old Republic Campaign Guide",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Republic Light Armor",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": null,
-      "armorBonus": 4,
-      "equipmentBonus": 1,
-      "maxDexBonus": 3,
-      "weight": 7,
-      "availability": [
-        "Military"
-      ],
-      "source": "Knights of the Old Republic Campaign Guide",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Half-Vest",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 250,
-      "armorBonus": 1,
-      "equipmentBonus": 0,
-      "maxDexBonus": 5,
-      "weight": 2,
-      "availability": [
-        "Restricted"
-      ],
-      "source": "Scum and Villainy",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Light Beskar'gam",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 33500,
-      "armorBonus": 5,
-      "equipmentBonus": 2,
-      "maxDexBonus": 3,
-      "weight": 10,
-      "availability": [
-        "Licensed",
-        "Rare"
-      ],
-      "source": "Scum and Villainy",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Shadowsuit",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 600,
-      "armorBonus": 1,
-      "equipmentBonus": 1,
-      "maxDexBonus": 5,
-      "weight": 2,
-      "availability": [
-        "Military"
-      ],
-      "source": "Scum and Villainy",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Thinsuit",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 900,
-      "armorBonus": 0,
-      "equipmentBonus": 0,
-      "maxDexBonus": 6,
-      "weight": 1,
-      "availability": [],
-      "source": "Clone Wars Campaign Guide",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Tracker Utility Vest",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 300,
-      "armorBonus": 1,
-      "equipmentBonus": 0,
-      "maxDexBonus": 5,
-      "weight": 0.5,
-      "availability": [],
-      "source": "Clone Wars Campaign Guide",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Galactic Alliance Armor",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 6000,
-      "armorBonus": 4,
-      "equipmentBonus": 1,
-      "maxDexBonus": 3,
-      "weight": 9,
-      "availability": [
-        "Military"
-      ],
-      "source": "Legacy Era Campaign Guide",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Blinding Helmet",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 200,
-      "armorBonus": 0,
-      "equipmentBonus": 0,
-      "maxDexBonus": null,
-      "weight": 2,
-      "availability": [
-        "Rare"
-      ],
-      "source": "Jedi Academy Training Manual",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Light Dark Armor",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 10000,
-      "armorBonus": 4,
-      "equipmentBonus": 3,
-      "maxDexBonus": 3,
-      "weight": 10,
-      "availability": [
-        "Rare"
-      ],
-      "source": "Jedi Academy Training Manual",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Light Jedi Battle Armor",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 4000,
-      "armorBonus": 3,
-      "equipmentBonus": 3,
-      "maxDexBonus": 4,
-      "weight": 6,
-      "availability": [
-        "Rare"
-      ],
-      "source": "Jedi Academy Training Manual",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "KZZ Riot Armor",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 2500,
-      "armorBonus": 2,
-      "equipmentBonus": 2,
-      "maxDexBonus": 5,
-      "weight": 6,
-      "availability": [
-        "Military"
-      ],
-      "source": "Rebellion Era Campaign Guide",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Seatrooper Armor",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 6750,
-      "armorBonus": 4,
-      "equipmentBonus": 2,
-      "maxDexBonus": 2,
-      "weight": 14,
-      "availability": [
-        "Military"
-      ],
-      "source": "Rebellion Era Campaign Guide",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Shield Gauntlet",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 1500,
-      "armorBonus": 0,
-      "equipmentBonus": 0,
-      "maxDexBonus": null,
-      "weight": 1,
-      "availability": [
-        "Rare"
-      ],
-      "source": "Rebellion Era Campaign Guide",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Marine Armor",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 5000,
-      "armorBonus": 5,
-      "equipmentBonus": 2,
-      "maxDexBonus": 3,
-      "weight": 12,
-      "availability": [
-        "Restricted"
-      ],
-      "source": "Galaxy at War",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Microbe Armor",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 4000,
-      "armorBonus": 2,
-      "equipmentBonus": 0,
-      "maxDexBonus": 3,
-      "weight": 6,
-      "availability": [
-        "Licensed"
-      ],
-      "source": "Galaxy at War",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Stun Cloak",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 3500,
-      "armorBonus": 1,
-      "equipmentBonus": 0,
-      "maxDexBonus": 5,
-      "weight": 2,
-      "availability": [
-        "Licensed"
-      ],
-      "source": "Galaxy at War",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Light Pressure Suit",
-      "category": "Light",
-      "proficiency": "Armor Proficiency (Light)",
-      "cost": 4000,
-      "armorBonus": 5,
-      "equipmentBonus": 2,
-      "maxDexBonus": 3,
-      "weight": 10,
-      "availability": [
-        "Rare"
-      ],
-      "source": "Web Enhancements",
-      "armorCheckPenalty": -2,
-      "speed6": 6,
-      "speed4": 4
-    },
-    {
-      "type": "Armor",
-      "name": "Battle Armor",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 7000,
-      "armorBonus": 8,
-      "equipmentBonus": 2,
-      "maxDexBonus": 2,
-      "weight": 16,
-      "availability": [
-        "Military"
-      ],
-      "source": "Saga Edition Core Rulebook",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Ceremonial Armor",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 5000,
-      "armorBonus": 7,
-      "equipmentBonus": 0,
-      "maxDexBonus": 2,
-      "weight": 13,
-      "availability": [
-        "Restricted"
-      ],
-      "source": "Saga Edition Core Rulebook",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Corellian Powersuit",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 10000,
-      "armorBonus": 7,
-      "equipmentBonus": 0,
-      "maxDexBonus": 3,
-      "weight": 20,
-      "availability": [
-        "Restricted"
-      ],
-      "source": "Saga Edition Core Rulebook",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Energy Shields, Medium",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": null,
-      "armorBonus": 0,
-      "equipmentBonus": 0,
-      "maxDexBonus": 3,
-      "weight": 1,
-      "availability": [],
-      "source": "Knights of the Old Republic Campaign Guide",
-      "benefit": "Cost varies.",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Mandalorian Battle Armor",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": null,
-      "armorBonus": 8,
-      "equipmentBonus": 2,
-      "maxDexBonus": 2,
-      "weight": 18,
-      "availability": [
-        "Rare"
-      ],
-      "source": "Knights of the Old Republic Campaign Guide",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Mesh Armor",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 6000,
-      "armorBonus": 6,
-      "equipmentBonus": 2,
-      "maxDexBonus": 2,
-      "weight": 13,
-      "availability": [
-        "Restricted"
-      ],
-      "source": "Knights of the Old Republic Campaign Guide",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Powered Battle Armor",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 11000,
-      "armorBonus": 7,
-      "equipmentBonus": 2,
-      "maxDexBonus": 2,
-      "weight": 17,
-      "availability": [
-        "Military"
-      ],
-      "source": "Knights of the Old Republic Campaign Guide",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Republic Combat Armor",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": null,
-      "armorBonus": 6,
-      "equipmentBonus": 2,
-      "maxDexBonus": 2,
-      "weight": 14,
-      "availability": [
-        "Military"
-      ],
-      "source": "Knights of the Old Republic Campaign Guide",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Weave Armor",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 5000,
-      "armorBonus": 6,
-      "equipmentBonus": 2,
-      "maxDexBonus": 3,
-      "weight": 15,
-      "availability": [
-        "Restricted"
-      ],
-      "source": "Knights of the Old Republic Campaign Guide",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Medium Beskar'gam",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 37000,
-      "armorBonus": 8,
-      "equipmentBonus": 2,
-      "maxDexBonus": 2,
-      "weight": 17,
-      "availability": [
-        "Restricted",
-        "Rare"
-      ],
-      "source": "Scum and Villainy",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Model 210 Personal Armor",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 16300,
-      "armorBonus": 7,
-      "equipmentBonus": 1,
-      "maxDexBonus": 3,
-      "weight": 17,
-      "availability": [
-        "Military"
-      ],
-      "source": "Scum and Villainy",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "AV-1S Scout Armor",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 15000,
-      "armorBonus": 7,
-      "equipmentBonus": 2,
-      "maxDexBonus": 2,
-      "weight": 18,
-      "availability": [
-        "Military"
-      ],
-      "source": "Scum and Villainy",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Camo Armor",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 6000,
-      "armorBonus": 5,
-      "equipmentBonus": 0,
-      "maxDexBonus": 3,
-      "weight": 6,
-      "availability": [
-        "Restricted"
-      ],
-      "source": "Clone Wars Campaign Guide",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Cortosis Gauntlet",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 1500,
-      "armorBonus": 0,
-      "equipmentBonus": 0,
-      "maxDexBonus": null,
-      "weight": 1,
-      "availability": [
-        "Rare"
-      ],
-      "source": "Legacy Era Campaign Guide",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Imperial Knight Armor",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 7000,
-      "armorBonus": 8,
-      "equipmentBonus": 2,
-      "maxDexBonus": 3,
-      "weight": 16,
-      "availability": [
-        "Rare"
-      ],
-      "source": "Legacy Era Campaign Guide",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Knighthunter Armor",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 6000,
-      "armorBonus": 7,
-      "equipmentBonus": 2,
-      "maxDexBonus": 3,
-      "weight": 13,
-      "availability": [
-        "Military"
-      ],
-      "source": "Legacy Era Campaign Guide",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Dark Armor",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 15000,
-      "armorBonus": 7,
-      "equipmentBonus": 4,
-      "maxDexBonus": 2,
-      "weight": 16,
-      "availability": [
-        "Rare"
-      ],
-      "source": "Jedi Academy Training Manual",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Jedi Battle Armor",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 6000,
-      "armorBonus": 5,
-      "equipmentBonus": 5,
-      "maxDexBonus": 3,
-      "weight": 12,
-      "availability": [
-        "Rare"
-      ],
-      "source": "Jedi Academy Training Manual",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Biohazard Suit",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 4000,
-      "armorBonus": 0,
-      "equipmentBonus": 3,
-      "maxDexBonus": 0,
-      "weight": 9,
-      "availability": [
-        "Licensed"
-      ],
-      "source": "Galaxy at War",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Camo Scout Armor",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 6000,
-      "armorBonus": 6,
-      "equipmentBonus": 2,
-      "maxDexBonus": 3,
-      "weight": 12,
-      "availability": [
-        "Licensed"
-      ],
-      "source": "Galaxy at War",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Katarn-Class Commando Armor",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 30000,
-      "armorBonus": 9,
-      "equipmentBonus": 4,
-      "maxDexBonus": 1,
-      "weight": 20,
-      "availability": [
-        "Military"
-      ],
-      "source": "Galaxy at War",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "M1-10 Stalker Armor",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 7500,
-      "armorBonus": 7,
-      "equipmentBonus": 0,
-      "maxDexBonus": 3,
-      "weight": 10,
-      "availability": [
-        "Licensed"
-      ],
-      "source": "Galaxy at War",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Medium Pressure Suit",
-      "category": "Medium",
-      "proficiency": "Armor Proficiency (Medium)",
-      "cost": 7000,
-      "armorBonus": 8,
-      "equipmentBonus": 2,
-      "maxDexBonus": 2,
-      "weight": 16,
-      "availability": [
-        "Rare"
-      ],
-      "source": "Web Enhancements",
-      "armorCheckPenalty": -5,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Armored Space Suit",
-      "category": "Heavy",
-      "proficiency": "Armor Proficiency (Heavy)",
-      "cost": 12000,
-      "armorBonus": 9,
-      "equipmentBonus": 3,
-      "maxDexBonus": 1,
-      "weight": 35,
-      "availability": [
-        "Restricted"
-      ],
-      "source": "Saga Edition Core Rulebook",
-      "armorCheckPenalty": -10,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Heavy Battle Armor",
-      "category": "Heavy",
-      "proficiency": "Armor Proficiency (Heavy)",
-      "cost": 15000,
-      "armorBonus": 10,
-      "equipmentBonus": 4,
-      "maxDexBonus": 1,
-      "weight": 30,
-      "availability": [
-        "Military"
-      ],
-      "source": "Saga Edition Core Rulebook",
-      "armorCheckPenalty": -10,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Energy Shields, Heavy",
-      "category": "Heavy",
-      "proficiency": "Armor Proficiency (Heavy)",
-      "cost": null,
-      "armorBonus": 0,
-      "equipmentBonus": 0,
-      "maxDexBonus": 2,
-      "weight": 1,
-      "availability": [],
-      "source": "Knights of the Old Republic Campaign Guide",
-      "benefit": "Cost varies.",
-      "armorCheckPenalty": -10,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Heavy Powered Battle Armor",
-      "category": "Heavy",
-      "proficiency": "Armor Proficiency (Heavy)",
-      "cost": 19000,
-      "armorBonus": 9,
-      "equipmentBonus": 4,
-      "maxDexBonus": 1,
-      "weight": 32,
-      "availability": [
-        "Military"
-      ],
-      "source": "Knights of the Old Republic Campaign Guide",
-      "armorCheckPenalty": -10,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Matrix Armor",
-      "category": "Heavy",
-      "proficiency": "Armor Proficiency (Heavy)",
-      "cost": 9000,
-      "armorBonus": 9,
-      "equipmentBonus": 3,
-      "maxDexBonus": 1,
-      "weight": 25,
-      "availability": [
-        "Restricted"
-      ],
-      "source": "Knights of the Old Republic Campaign Guide",
-      "armorCheckPenalty": -10,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Neo-Crusader Assault Armor",
-      "category": "Heavy",
-      "proficiency": "Armor Proficiency (Heavy)",
-      "cost": null,
-      "armorBonus": 10,
-      "equipmentBonus": 4,
-      "maxDexBonus": 1,
-      "weight": 65,
-      "availability": [
-        "Military",
-        "Rare"
-      ],
-      "source": "Knights of the Old Republic Campaign Guide",
-      "armorCheckPenalty": -10,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Republic Heavy Armor",
-      "category": "Heavy",
-      "proficiency": "Armor Proficiency (Heavy)",
-      "cost": null,
-      "armorBonus": 8,
-      "equipmentBonus": 3,
-      "maxDexBonus": 1,
-      "weight": 26,
-      "availability": [
-        "Military"
-      ],
-      "source": "Knights of the Old Republic Campaign Guide",
-      "armorCheckPenalty": -10,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "AV-1C Combat Armor",
-      "category": "Heavy",
-      "proficiency": "Armor Proficiency (Heavy)",
-      "cost": 25000,
-      "armorBonus": 9,
-      "equipmentBonus": 4,
-      "maxDexBonus": 1,
-      "weight": 25,
-      "availability": [
-        "Restricted",
-        "Rare"
-      ],
-      "source": "Scum and Villainy",
-      "armorCheckPenalty": -10,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Heavy Beskar'gam",
-      "category": "Heavy",
-      "proficiency": "Armor Proficiency (Heavy)",
-      "cost": 45000,
-      "armorBonus": 10,
-      "equipmentBonus": 4,
-      "maxDexBonus": 1,
-      "weight": 32,
-      "availability": [
-        "Restricted",
-        "Rare"
-      ],
-      "source": "Scum and Villainy",
-      "armorCheckPenalty": -10,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Vacuum Pod",
-      "category": "Heavy",
-      "proficiency": "Armor Proficiency (Heavy)",
-      "cost": 15000,
-      "armorBonus": 4,
-      "equipmentBonus": 1,
-      "maxDexBonus": 0,
-      "weight": 35,
-      "availability": [],
-      "source": "Clone Wars Campaign Guide",
-      "armorCheckPenalty": -10,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Venom Assault Armor",
-      "category": "Heavy",
-      "proficiency": "Armor Proficiency (Heavy)",
-      "cost": 17000,
-      "armorBonus": 10,
-      "equipmentBonus": 4,
-      "maxDexBonus": 1,
-      "weight": 38,
-      "availability": [
-        "Military"
-      ],
-      "source": "Legacy Era Campaign Guide",
-      "armorCheckPenalty": -10,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Heavy Dark Armor",
-      "category": "Heavy",
-      "proficiency": "Armor Proficiency (Heavy)",
-      "cost": 25000,
-      "armorBonus": 8,
-      "equipmentBonus": 5,
-      "maxDexBonus": 1,
-      "weight": 30,
-      "availability": [
-        "Rare"
-      ],
-      "source": "Jedi Academy Training Manual",
-      "armorCheckPenalty": -10,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Orbalisk Armor",
-      "category": "Heavy",
-      "proficiency": "Armor Proficiency (Heavy)",
-      "cost": null,
-      "armorBonus": 10,
-      "equipmentBonus": 2,
-      "maxDexBonus": 1,
-      "weight": 26,
-      "availability": [
-        "Rare"
-      ],
-      "source": "Jedi Academy Training Manual",
-      "armorCheckPenalty": -10,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Zero-Gravity Stormtrooper Armor",
-      "category": "Heavy",
-      "proficiency": "Armor Proficiency (Heavy)",
-      "cost": 21000,
-      "armorBonus": 9,
-      "equipmentBonus": 3,
-      "maxDexBonus": 0,
-      "weight": 38,
-      "availability": [
-        "Military"
-      ],
-      "source": "Rebellion Era Campaign Guide",
-      "armorCheckPenalty": -10,
-      "speed6": 4,
-      "speed4": 3
-    },
-    {
-      "type": "Armor",
-      "name": "Heavy Pressure Suit",
-      "category": "Heavy",
-      "proficiency": "Armor Proficiency (Heavy)",
-      "cost": 12000,
-      "armorBonus": 9,
-      "equipmentBonus": 3,
-      "maxDexBonus": 1,
-      "weight": 35,
-      "availability": [
-        "Rare"
-      ],
-      "source": "Web Enhancements",
-      "armorCheckPenalty": -10,
-      "speed6": 4,
-      "speed4": 3
-    }
-  ],
-  "weapons": [
-    {
-      "type": "Weapon",
-      "name": "Vibrodagger",
-      "category": "Advanced Melee Weapons",
-      "proficiency": "Advanced Melee Weapons",
-      "cost": 200,
-      "damage": "2d4",
-      "weight": 1,
-      "weaponType": "Slashing or Piercing",
-      "availability": [],
-      "source": "Saga Edition Core Rulebook",
-      "benefit": "Can be thrown."
-    },
-    {
-      "type": "Weapon",
-      "name": "Vibroblade",
-      "category": "Advanced Melee Weapons",
-      "proficiency": "Advanced Melee Weapons",
-      "cost": 250,
-      "damage": "2d6",
-      "weight": 1.8,
-      "weaponType": "Slashing or Piercing",
-      "availability": [
-        "Licensed"
-      ],
-      "source": "Saga Edition Core Rulebook"
-    },
-    {
-      "type": "Weapon",
-      "name": "Force Pike",
-      "category": "Advanced Melee Weapons",
-      "proficiency": "Advanced Melee Weapons",
-      "cost": 500,
-      "damage": "2d8",
-      "weight": 2,
-      "weaponType": "Piercing and Energy",
-      "availability": [
-        "Restricted"
-      ],
-      "source": "Saga Edition Core Rulebook"
-    },
-    {
-      "type": "Weapon",
-      "name": "Electrostaff",
-      "category": "Advanced Melee Weapons",
-      "proficiency": "Advanced Melee Weapons",
-      "cost": 3000,
-      "damage": "2d6/2d6",
-      "weight": 2,
-      "weaponType": "Bludgeoning and Energy",
-      "availability": [
-        "Restricted"
-      ],
-      "source": "Saga Edition Core Rulebook"
-    },
-    {
-      "type": "Weapon",
-      "name": "Vibro-Axe",
-      "category": "Advanced Melee Weapons",
-      "proficiency": "Advanced Melee Weapons",
-      "cost": 500,
-      "damage": "2d10",
-      "weight": 6,
-      "weaponType": "Slashing",
-      "availability": [
-        "Restricted"
-      ],
-      "source": "Saga Edition Core Rulebook"
-    },
-    {
-      "type": "Weapon",
-      "name": "Bayonet",
-      "category": "Simple Weapons",
-      "proficiency": "Simple Weapons",
-      "cost": 50,
-      "damage": "1d8",
-      "weight": 1,
-      "weaponType": "Piercing",
-      "availability": [
-        "Licensed"
-      ],
-      "source": "Saga Edition Core Rulebook"
-    },
-    {
-      "type": "Weapon",
-      "name": "Club/Baton",
-      "category": "Simple Weapons",
-      "proficiency": "Simple Weapons",
-      "cost": 15,
-      "damage": "1d6",
-      "weight": 0.5,
-      "weaponType": "Bludgeoning",
-      "availability": [],
-      "source": "Saga Edition Core Rulebook"
-    },
-    {
-      "type": "Weapon",
-      "name": "Knife",
-      "category": "Simple Weapons",
-      "proficiency": "Simple Weapons",
+      "dataTypes": "Audio, Video, Holo",
       "cost": 25,
-      "damage": "1d4",
-      "weight": 1,
-      "weaponType": "Slashing or Piercing",
-      "availability": [],
+      "weight": 0.1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Long-Range Comlink",
+      "category": "Communications Devices",
       "source": "Saga Edition Core Rulebook",
-      "benefit": "Can be thrown."
-    },
-    {
-      "type": "Weapon",
-      "name": "Spear",
-      "category": "Simple Weapons",
-      "proficiency": "Simple Weapons",
-      "cost": 60,
-      "damage": "1d8",
-      "weight": 1.5,
-      "weaponType": "Piercing",
-      "availability": [],
-      "source": "Saga Edition Core Rulebook",
-      "benefit": "Can be thrown."
-    },
-    {
-      "type": "Weapon",
-      "name": "Stun Baton",
-      "category": "Simple Weapons",
-      "proficiency": "Simple Weapons",
-      "cost": 15,
-      "damage": "1d6",
-      "weight": 0.5,
-      "weaponType": "Bludgeoning or Energy",
-      "availability": [],
-      "source": "Saga Edition Core Rulebook",
-      "benefit": "Stun setting deals 2d6."
-    },
-    {
-      "type": "Weapon",
-      "name": "Lightsaber",
-      "category": "Lightsabers",
-      "proficiency": "Lightsabers",
-      "cost": 3000,
-      "damage": "2d8",
-      "weight": 1,
-      "weaponType": "Energy and Slashing",
-      "availability": [
-        "Rare"
-      ],
-      "source": "Saga Edition Core Rulebook",
-      "benefit": "Ignores Damage Reduction."
-    },
-    {
-      "type": "Weapon",
-      "name": "Short Lightsaber",
-      "category": "Lightsabers",
-      "proficiency": "Lightsabers",
-      "cost": 2500,
-      "damage": "2d6",
-      "weight": 0.5,
-      "weaponType": "Energy and Slashing",
-      "availability": [
-        "Rare"
-      ],
-      "source": "Saga Edition Core Rulebook",
-      "benefit": "Ignores Damage Reduction."
-    },
-    {
-      "type": "Weapon",
-      "name": "Double-Bladed Lightsaber",
-      "category": "Lightsabers",
-      "proficiency": "Lightsabers",
-      "cost": 7000,
-      "damage": "2d8/2d8",
-      "weight": 2,
-      "weaponType": "Energy and Slashing",
-      "availability": [
-        "Rare"
-      ],
-      "source": "Saga Edition Core Rulebook",
-      "benefit": "Ignores Damage Reduction."
-    },
-    {
-      "type": "Weapon",
-      "name": "Heavy Repeating Blaster",
-      "category": "Heavy Weapons",
-      "proficiency": "Heavy Weapons",
-      "cost": 4000,
-      "damage": "3d10",
-      "weight": 12,
-      "weaponType": "Energy",
-      "availability": [
-        "Military"
-      ],
-      "source": "Saga Edition Core Rulebook"
-    },
-    {
-      "type": "Weapon",
-      "name": "Blaster Cannon",
-      "category": "Heavy Weapons",
-      "proficiency": "Heavy Weapons",
-      "cost": 3000,
-      "damage": "3d12",
-      "weight": 18,
-      "weaponType": "Energy",
-      "availability": [
-        "Military"
-      ],
-      "source": "Saga Edition Core Rulebook"
-    },
-    {
-      "type": "Weapon",
-      "name": "Missile Launcher",
-      "category": "Heavy Weapons",
-      "proficiency": "Heavy Weapons",
-      "cost": 1500,
-      "damage": "6d6",
-      "weight": 10,
-      "weaponType": "Slashing",
-      "availability": [
-        "Military"
-      ],
-      "source": "Saga Edition Core Rulebook"
-    },
-    {
-      "type": "Weapon",
-      "name": "Blaster Pistol",
-      "category": "Pistols",
-      "proficiency": "Pistols",
-      "cost": 500,
-      "damage": "3d6",
-      "weight": 1,
-      "weaponType": "Energy",
-      "availability": [
-        "Restricted"
-      ],
-      "source": "Saga Edition Core Rulebook",
-      "benefit": "Has a stun setting."
-    },
-    {
-      "type": "Weapon",
-      "name": "Heavy Blaster Pistol",
-      "category": "Pistols",
-      "proficiency": "Pistols",
-      "cost": 750,
-      "damage": "3d8",
-      "weight": 1.3,
-      "weaponType": "Energy",
-      "availability": [
-        "Military"
-      ],
-      "source": "Saga Edition Core Rulebook",
-      "benefit": "Has a stun setting."
-    },
-    {
-      "type": "Weapon",
-      "name": "Hold-Out Blaster Pistol",
-      "category": "Pistols",
-      "proficiency": "Pistols",
-      "cost": 300,
-      "damage": "3d4",
-      "weight": 0.5,
-      "weaponType": "Energy",
-      "availability": [
-        "Illegal"
-      ],
-      "source": "Saga Edition Core Rulebook"
-    },
-    {
-      "type": "Weapon",
-      "name": "Ion Pistol",
-      "category": "Pistols",
-      "proficiency": "Pistols",
+      "dataTypes": "Audio, Video, Holo",
       "cost": 250,
-      "damage": "3d6",
       "weight": 1,
-      "weaponType": "Ion",
-      "availability": [
-        "Licensed"
-      ],
-      "source": "Saga Edition Core Rulebook"
+      "availability": []
     },
     {
-      "type": "Weapon",
-      "name": "Sporting Blaster Pistol",
-      "category": "Pistols",
-      "proficiency": "Pistols",
-      "cost": 300,
-      "damage": "3d4",
-      "weight": 1,
-      "weaponType": "Energy",
-      "availability": [
-        "Licensed"
-      ],
+      "type": "Equipment",
+      "name": "Pocket Scrambler",
+      "category": "Communications Devices",
       "source": "Saga Edition Core Rulebook",
-      "benefit": "Accurate; has a stun setting."
+      "dataTypes": "N/A",
+      "cost": 400,
+      "weight": 0.5,
+      "availability": []
     },
     {
-      "type": "Weapon",
-      "name": "Slugthrower Pistol",
-      "category": "Pistols",
-      "proficiency": "Pistols",
-      "cost": 250,
-      "damage": "2d6",
-      "weight": 1.4,
-      "weaponType": "Piercing",
-      "availability": [
-        "Licensed"
-      ],
-      "source": "Saga Edition Core Rulebook"
-    },
-    {
-      "type": "Weapon",
-      "name": "Blaster Carbine",
-      "category": "Rifles",
-      "proficiency": "Rifles",
-      "cost": 900,
-      "damage": "3d8",
-      "weight": 2.2,
-      "weaponType": "Energy",
-      "availability": [
-        "Restricted"
-      ],
+      "type": "Equipment",
+      "name": "Vox-Box",
+      "category": "Communications Devices",
       "source": "Saga Edition Core Rulebook",
-      "benefit": "Inaccurate; has a stun setting."
-    },
-    {
-      "type": "Weapon",
-      "name": "Blaster Rifle",
-      "category": "Rifles",
-      "proficiency": "Rifles",
-      "cost": 1000,
-      "damage": "3d8",
-      "weight": 4.5,
-      "weaponType": "Energy",
-      "availability": [
-        "Restricted"
-      ],
-      "source": "Saga Edition Core Rulebook",
-      "benefit": "Has a stun setting."
-    },
-    {
-      "type": "Weapon",
-      "name": "Sporting Blaster Rifle",
-      "category": "Rifles",
-      "proficiency": "Rifles",
-      "cost": 800,
-      "damage": "3d6",
-      "weight": 4,
-      "weaponType": "Energy",
-      "availability": [
-        "Licensed"
-      ],
-      "source": "Saga Edition Core Rulebook",
-      "benefit": "Accurate; has a stun setting."
-    },
-    {
-      "type": "Weapon",
-      "name": "Ion Rifle",
-      "category": "Rifles",
-      "proficiency": "Rifles",
-      "cost": 800,
-      "damage": "3d8",
-      "weight": 3.1,
-      "weaponType": "Ion",
-      "availability": [
-        "Restricted"
-      ],
-      "source": "Saga Edition Core Rulebook"
-    },
-    {
-      "type": "Weapon",
-      "name": "Slugthrower Rifle",
-      "category": "Rifles",
-      "proficiency": "Rifles",
-      "cost": 300,
-      "damage": "2d8",
-      "weight": 4,
-      "weaponType": "Piercing",
-      "availability": [
-        "Restricted"
-      ],
-      "source": "Saga Edition Core Rulebook"
-    },
-    {
-      "type": "Weapon",
-      "name": "Heavy Blaster Rifle",
-      "category": "Rifles",
-      "proficiency": "Rifles",
-      "cost": 2000,
-      "damage": "3d10",
-      "weight": 6,
-      "weaponType": "Energy",
-      "availability": [
-        "Military"
-      ],
-      "source": "Saga Edition Core Rulebook",
-      "benefit": "Inaccurate; has a stun setting."
-    },
-    {
-      "type": "Weapon",
-      "name": "Energy Ball",
-      "category": "Simple Weapons",
-      "proficiency": "Simple Weapons",
-      "cost": 20,
-      "damage": "2d8",
-      "weight": 0.25,
-      "weaponType": "Energy",
-      "availability": [
-        "Licensed",
-        "Rare"
-      ],
-      "source": "Saga Edition Core Rulebook"
-    },
-    {
-      "type": "Weapon",
-      "name": "Frag Grenade",
-      "category": "Grenades",
-      "proficiency": "Simple Weapons",
+      "dataTypes": "Audio",
       "cost": 200,
-      "damage": "4d6",
-      "weight": 0.5,
-      "weaponType": "Slashing",
-      "availability": [
-        "Military"
-      ],
-      "source": "Saga Edition Core Rulebook",
-      "benefit": "Area attack; thrown weapon."
+      "weight": 0.1,
+      "availability": []
     },
     {
-      "type": "Weapon",
-      "name": "Stun Grenade",
-      "category": "Grenades",
-      "proficiency": "Simple Weapons",
-      "cost": 250,
-      "damage": "4d6",
+      "type": "Equipment",
+      "name": "Visual Wrist Comm",
+      "category": "Communications Devices",
+      "source": "Clone Wars Campaign Guide",
+      "dataTypes": "Audio, Video",
+      "cost": 1300,
+      "weight": 0.25,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Hands-Free Comlink",
+      "category": "Communications Devices",
+      "source": "Legacy Era Campaign Guide",
+      "dataTypes": "Audio",
+      "cost": 150,
+      "weight": 0.1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Com Scrambler",
+      "category": "Communications Devices",
+      "source": "Galaxy at War",
+      "dataTypes": "N/A",
+      "cost": 6000,
+      "weight": 10,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Targeting Beacon",
+      "category": "Communications Devices",
+      "source": "Galaxy at War",
+      "dataTypes": "N/A",
+      "cost": 300,
+      "weight": 0.1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Tightbeam Comlink",
+      "category": "Communications Devices",
+      "source": "Galaxy at War",
+      "dataTypes": "Audio",
+      "cost": 300,
       "weight": 0.5,
-      "weaponType": "Energy",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Earbud Comlink",
+      "category": "Communications Devices",
+      "source": "Galaxy of Intrigue",
+      "dataTypes": "Audio",
+      "cost": 200,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Panic Ring",
+      "category": "Communications Devices",
+      "source": "Galaxy of Intrigue",
+      "dataTypes": "N/A",
+      "cost": 300,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Holo Converter",
+      "category": "Communications Devices",
+      "source": "Galaxy of Intrigue",
+      "dataTypes": "Holo",
+      "cost": 3000,
+      "weight": 2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Signal Wand",
+      "category": "Communications Devices",
+      "source": "Unknown Regions",
+      "dataTypes": "Audio",
+      "cost": 300,
+      "weight": 0.2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Code Cylinder",
+      "category": "Computers and Storage Devices",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 500,
+      "weight": 0.1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Credit Chip",
+      "category": "Computers and Storage Devices",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 100,
+      "weight": 0.1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Blank Datacards (10)",
+      "category": "Computers and Storage Devices",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 10,
+      "weight": 0.1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Basic Datapad",
+      "category": "Computers and Storage Devices",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 100,
+      "weight": 0.3,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Standard Datapad",
+      "category": "Computers and Storage Devices",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 1000,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Personal Holoprojector",
+      "category": "Computers and Storage Devices",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 1000,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Portable Computer",
+      "category": "Computers and Storage Devices",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 5000,
+      "weight": 2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Computer Spike",
+      "category": "Computers and Storage Devices",
+      "source": "Threats of the Galaxy",
+      "cost": 1500,
+      "weight": 1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "HiBaka 2000 Mem-Stik",
+      "category": "Computers and Storage Devices",
+      "source": "Threats of the Galaxy",
+      "cost": 50,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Lectroticker",
+      "category": "Computers and Storage Devices",
+      "source": "Threats of the Galaxy",
+      "cost": 1500,
+      "weight": 1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Computer Interface Visor",
+      "category": "Computers and Storage Devices",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 1200,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Bracer Computer",
+      "category": "Computers and Storage Devices",
+      "source": "Clone Wars Campaign Guide",
+      "cost": 1300,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Xcalq-3GA \"Slicer Special\" Portable Computer",
+      "category": "Computers and Storage Devices",
+      "source": "Legacy Era Campaign Guide",
+      "cost": 7500,
+      "weight": 2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Xcalq Stealth Pack",
+      "category": "Computers and Storage Devices",
+      "source": "Legacy Era Campaign Guide",
+      "cost": 1500,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Triangulation Visor",
+      "category": "Computers and Storage Devices",
+      "source": "Galaxy at War",
+      "cost": 1400,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Cybernetic Prosthesis",
+      "category": "Cybernetic Devices",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 1500,
+      "weight": null,
+      "weightText": "Varies",
+      "installationCost": "500",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Rhen-Orm Biocomputer",
+      "category": "Cybernetic Devices",
+      "source": "Threats of the Galaxy",
+      "cost": 3500,
+      "weight": 0.2,
+      "installationCost": "10000",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Energy-Binding Prosthesis",
+      "category": "Cybernetic Devices",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": null,
+      "weight": null,
+      "installationCost": "-",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Subelectronic Converter",
+      "category": "Cybernetic Devices",
+      "source": "Jedi Academy Training Manual",
+      "cost": 23000,
+      "weight": null,
+      "installationCost": "500",
+      "availability": [],
+      "alsoListedIn": [
+        "Implants"
+      ]
+    },
+    {
+      "type": "Equipment",
+      "name": "Electrobinoculars",
+      "category": "Detection and Surveillance Devices",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 1000,
+      "weight": 1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Glow Rod",
+      "category": "Detection and Surveillance Devices",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 10,
+      "weight": 1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Fusion Lantern",
+      "category": "Detection and Surveillance Devices",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 25,
+      "weight": 2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Audiorecorder Recording Unit",
+      "category": "Detection and Surveillance Devices",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 25,
+      "weight": 0.1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Holorecorder Recording Unit",
+      "category": "Detection and Surveillance Devices",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 100,
+      "weight": 0.1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Videorecorder Recording Unit",
+      "category": "Detection and Surveillance Devices",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 50,
+      "weight": 0.1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Sensor Pack",
+      "category": "Detection and Surveillance Devices",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 1500,
+      "weight": 9,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Heat Sensor",
+      "category": "Detection and Surveillance Devices",
+      "source": "Threats of the Galaxy",
+      "cost": 250,
+      "weight": 0.2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Aural Amplifier",
+      "category": "Detection and Surveillance Devices",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 2000,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Demolitions Sensor",
+      "category": "Detection and Surveillance Devices",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 1000,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Motion Sensing Visor",
+      "category": "Detection and Surveillance Devices",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 2500,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Neural Band",
+      "category": "Detection and Surveillance Devices",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 3500,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Stealth Field Generator",
+      "category": "Detection and Surveillance Devices",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 5000,
+      "weight": 0.2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Decoy Glow Rod",
+      "category": "Detection and Surveillance Devices",
+      "source": "Force Unleashed Campaign Guide",
+      "cost": 100,
+      "weight": 4,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Holoshroud",
+      "category": "Detection and Surveillance Devices",
+      "source": "Force Unleashed Campaign Guide",
+      "cost": 25000,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Sound Sponge",
+      "category": "Detection and Surveillance Devices",
+      "source": "Force Unleashed Campaign Guide",
+      "cost": 3500,
+      "weight": 1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Halo Lamp",
+      "category": "Detection and Surveillance Devices",
+      "source": "Clone Wars Campaign Guide",
+      "cost": 30,
+      "weight": 1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Spy Bug",
+      "category": "Detection and Surveillance Devices",
+      "source": "Legacy Era Campaign Guide",
+      "cost": 1300,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Ambient Aural Amplifier",
+      "category": "Detection and Surveillance Devices",
+      "source": "Rebellion Era Campaign Guide",
+      "cost": 3000,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Communication Scanner",
+      "category": "Detection and Surveillance Devices",
+      "source": "Galaxy at War",
+      "cost": 1000,
+      "weight": 1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Proximity Flare",
+      "category": "Detection and Surveillance Devices",
+      "source": "Galaxy at War",
+      "cost": 50,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Radiation Detector",
+      "category": "Detection and Surveillance Devices",
+      "source": "Galaxy at War",
+      "cost": 20,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Surveillance Detector",
+      "category": "Detection and Surveillance Devices",
+      "source": "Galaxy of Intrigue",
+      "cost": 450,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Surveillance Tagger",
+      "category": "Detection and Surveillance Devices",
+      "source": "Galaxy of Intrigue",
+      "cost": 450,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Veridicator",
+      "category": "Detection and Surveillance Devices",
+      "source": "Galaxy of Intrigue",
+      "cost": 4000,
+      "weight": 0.1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Vid-Vox Scrambler",
+      "category": "Detection and Surveillance Devices",
+      "source": "Galaxy of Intrigue",
+      "cost": 3400,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Sonar Mapper",
+      "category": "Detection and Surveillance Devices",
+      "source": "Unknown Regions",
+      "cost": 400,
+      "weight": 1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Ooglith Masquer",
+      "category": "Detection and Surveillance Devices",
+      "source": "Unknown Regions",
+      "cost": null,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Explosive Charge",
+      "category": "Explosives",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 1500,
+      "damage": "10d6*",
+      "gearType": "Energy",
+      "weight": 0.5,
+      "size": "Diminutive",
       "availability": [
         "Restricted"
-      ],
-      "source": "Saga Edition Core Rulebook",
-      "benefit": "Stun only; area attack; thrown weapon."
+      ]
     },
     {
-      "type": "Weapon",
-      "name": "Thermal Detonator",
-      "category": "Grenades",
-      "proficiency": "Simple Weapons",
-      "cost": 2000,
-      "damage": "8d6",
+      "type": "Equipment",
+      "name": "Detonite",
+      "category": "Explosives",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 500,
+      "damage": "5d6*",
+      "gearType": "Energy",
+      "weight": 0.1,
+      "size": "Fine",
+      "availability": [
+        "Restricted"
+      ]
+    },
+    {
+      "type": "Equipment",
+      "name": "Timer",
+      "category": "Explosives",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 250,
+      "damage": "-",
+      "gearType": "-",
+      "weight": 0.1,
+      "size": "Fine",
+      "availability": [
+        "Licensed"
+      ]
+    },
+    {
+      "type": "Equipment",
+      "name": "Manual Trigger",
+      "category": "Explosives",
+      "source": "Force Unleashed Campaign Guide",
+      "cost": 100,
+      "damage": "-",
+      "gearType": "-",
+      "weight": 0.1,
+      "size": "Fine",
+      "availability": [
+        "Licensed"
+      ]
+    },
+    {
+      "type": "Equipment",
+      "name": "Detonite Cord",
+      "category": "Explosives",
+      "source": "Galaxy at War",
+      "cost": 1000,
+      "damage": "4d6*",
+      "gearType": "Energy",
       "weight": 1,
-      "weaponType": "Energy",
+      "size": "Tiny",
+      "availability": [
+        "Restricted"
+      ]
+    },
+    {
+      "type": "Equipment",
+      "name": "Power Pack Bomb",
+      "category": "Explosives",
+      "source": "Rebellion Era Campaign Guide",
+      "cost": null,
+      "costText": "N/A",
+      "damage": "Varies**",
+      "gearType": "Energy",
+      "weight": null,
+      "weightText": "0.2-0.5 kg",
+      "size": "Small",
       "availability": [
         "Illegal"
-      ],
+      ]
+    },
+    {
+      "type": "Equipment",
+      "name": "Aquata Breather",
+      "category": "Life Support",
       "source": "Saga Edition Core Rulebook",
-      "benefit": "Area attack; thrown weapon."
+      "cost": 350,
+      "weight": 0.2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Breath Mask",
+      "category": "Life Support",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 200,
+      "weight": 2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Flight Suit",
+      "category": "Life Support",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 1000,
+      "weight": 3,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Space Suit",
+      "category": "Life Support",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 2000,
+      "weight": 15,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Vacuum Mask",
+      "category": "Life Support",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 650,
+      "weight": 0.3,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Celegian Life-Support Chamber",
+      "category": "Life Support",
+      "source": "Jedi Academy Training Manual",
+      "cost": null,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Propulsion Pack",
+      "category": "Life Support",
+      "source": "Rebellion Era Campaign Guide",
+      "cost": 200,
+      "weight": 10,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Emergency Vacuum Seal",
+      "category": "Life Support",
+      "source": "Unknown Regions",
+      "cost": 750,
+      "weight": 0.9,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Shipsuit",
+      "category": "Life Support",
+      "source": "Unknown Regions",
+      "cost": 200,
+      "weight": 1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Bacta Tank (Empty)",
+      "category": "Medical Gear",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 100000,
+      "weight": 500,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Bacta (Per Liter)",
+      "category": "Medical Gear",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 100,
+      "weight": 2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Medical Kit",
+      "category": "Medical Gear",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 600,
+      "weight": 20,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Medpac",
+      "category": "Medical Gear",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 100,
+      "weight": 1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Surgery Kit",
+      "category": "Medical Gear",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 1000,
+      "weight": 10,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "FastFlesh Medpac",
+      "category": "Medical Gear",
+      "source": "Threats of the Galaxy",
+      "cost": 600,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Medisensor",
+      "category": "Medical Gear",
+      "source": "Threats of the Galaxy",
+      "cost": 75,
+      "weight": 0.1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Medical Interface Visor",
+      "category": "Medical Gear",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 1500,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Bioscanner",
+      "category": "Medical Gear",
+      "source": "Clone Wars Campaign Guide",
+      "cost": 3500,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Medical Bundle",
+      "category": "Medical Gear",
+      "source": "Jedi Academy Training Manual",
+      "cost": 200,
+      "weight": 1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Anti-Rad Dose",
+      "category": "Medical Gear",
+      "source": "Galaxy at War",
+      "cost": 50,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Cryogenic Pouch",
+      "category": "Medical Gear",
+      "source": "Galaxy at War",
+      "cost": 600,
+      "weight": 1.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Antitoxin Patch",
+      "category": "Medical Gear",
+      "source": "Galaxy of Intrigue",
+      "cost": 25,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Toxin Detector",
+      "category": "Medical Gear",
+      "source": "Galaxy of Intrigue",
+      "cost": 700,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Antidote Synthesizer",
+      "category": "Medical Gear",
+      "source": "Unknown Regions",
+      "cost": 2500,
+      "weight": 0.8,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Hypoinjector Wristband",
+      "category": "Medical Gear",
+      "source": "Unknown Regions",
+      "cost": 350,
+      "weight": 0.1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Healing Stimulant",
+      "category": "Medical Gear",
+      "source": "Dawn of Defiance",
+      "cost": null,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Knockout Drugs",
+      "category": "Poisons",
+      "source": "Saga Edition Core Rulebook",
+      "challengeLevel": "CL 2",
+      "keywords": "Artificial, Ingested, Poison",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Paralytic Poison",
+      "category": "Poisons",
+      "source": "Saga Edition Core Rulebook",
+      "challengeLevel": "CL 5",
+      "keywords": "Artificial, Contact, Poison",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Dioxis",
+      "category": "Poisons",
+      "source": "Saga Edition Core Rulebook",
+      "challengeLevel": "CL 8",
+      "keywords": "Atmosphere, Natural, Poison",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Sith Poison",
+      "category": "Poisons",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "challengeLevel": "CL 10",
+      "keywords": "Contact, Ingested, Poison",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Obah",
+      "category": "Poisons",
+      "source": "Galaxy at War",
+      "challengeLevel": "CL 6",
+      "keywords": "Atmosphere, Poison",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Null Gas",
+      "category": "Poisons",
+      "source": "Galaxy at War",
+      "challengeLevel": "CL 12",
+      "keywords": "Atmosphere, Artificial, Poison",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Trauger",
+      "category": "Poisons",
+      "source": "Galaxy at War",
+      "challengeLevel": "CL 14",
+      "keywords": "Atmosphere, Natural, Poison",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Bundar Root",
+      "category": "Poisons",
+      "source": "Galaxy of Intrigue",
+      "challengeLevel": "CL 1",
+      "keywords": "Ingested, Natural, Poison",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Quongoosh Essence",
+      "category": "Poisons",
+      "source": "Galaxy of Intrigue",
+      "challengeLevel": "CL 3",
+      "keywords": "Ingested, Poison",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Devaronian Blood-Poison",
+      "category": "Poisons",
+      "source": "Galaxy of Intrigue",
+      "challengeLevel": "CL 4",
+      "keywords": "Contact, Natural, Poison",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Falsin's Rot",
+      "category": "Poisons",
+      "source": "Galaxy of Intrigue",
+      "challengeLevel": "CL 7",
+      "keywords": "Contact, Natural, Poison",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Chuba Poison",
+      "category": "Poisons",
+      "source": "Galaxy of Intrigue",
+      "challengeLevel": "CL 8",
+      "keywords": "Ingested, Natural, Poison",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Irksh Poison",
+      "category": "Poisons",
+      "source": "Galaxy of Intrigue",
+      "challengeLevel": "CL 13",
+      "keywords": "Ingested, Poison",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Trihexalon",
+      "category": "Poisons",
+      "source": "Galaxy of Intrigue",
+      "challengeLevel": "CL 15",
+      "keywords": "Contact, Inhaled, Poison",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Distilled Trihexalon",
+      "category": "Poisons",
+      "source": "Dawn of Defiance",
+      "challengeLevel": "CL 3",
+      "keywords": "Artificial, Contact, Poison",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "All-Temperature Cloak",
+      "category": "Survival Gear",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 100,
+      "weight": 1.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Chain (3 meters)",
+      "category": "Survival Gear",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 25,
+      "weight": 2.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Field Kit",
+      "category": "Survival Gear",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 1000,
+      "weight": 10,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Jet Pack",
+      "category": "Survival Gear",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 300,
+      "weight": 30,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Liquid Cable Dispenser (15 meters)",
+      "category": "Survival Gear",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 10,
+      "weight": 0.2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Ration Pack",
+      "category": "Survival Gear",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 5,
+      "weight": 0.1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Syntherope (45 meters)",
+      "category": "Survival Gear",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 20,
+      "weight": 2.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Mandalorian Jet Pack",
+      "category": "Survival Gear",
+      "source": "Threats of the Galaxy",
+      "cost": null,
+      "weight": 30,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Hush-About Personal Jet Pack",
+      "category": "Survival Gear",
+      "source": "Force Unleashed Campaign Guide",
+      "cost": 3750,
+      "weight": 30,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "ABC Scrambler",
+      "category": "Survival Gear",
+      "source": "Force Unleashed Campaign Guide",
+      "cost": 3000,
+      "weight": 3,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Spacer's Chest",
+      "category": "Survival Gear",
+      "source": "Force Unleashed Campaign Guide",
+      "cost": 200,
+      "weight": 10,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Camouflage Netting",
+      "category": "Survival Gear",
+      "source": "Clone Wars Campaign Guide",
+      "cost": 6000,
+      "weight": 40,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Sith Battle Harness",
+      "category": "Survival Gear",
+      "source": "Jedi Academy Training Manual",
+      "cost": 5000,
+      "weight": 90,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Camouflage Poncho",
+      "category": "Survival Gear",
+      "source": "Galaxy at War",
+      "cost": 125,
+      "weight": 1.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Field Camouflage Netting",
+      "category": "Survival Gear",
+      "source": "Galaxy at War",
+      "cost": 2000,
+      "weight": 5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Field Food Processor",
+      "category": "Survival Gear",
+      "source": "Galaxy at War",
+      "cost": 1500,
+      "weight": 4,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Personal Field Shelter",
+      "category": "Survival Gear",
+      "source": "Galaxy at War",
+      "cost": 500,
+      "weight": 1.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Plasma Bridge",
+      "category": "Survival Gear",
+      "source": "Galaxy at War",
+      "cost": 12500,
+      "weight": 700,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Vacuum Survival Pouch",
+      "category": "Survival Gear",
+      "source": "Galaxy at War",
+      "cost": 800,
+      "weight": 1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Climbing Harness",
+      "category": "Survival Gear",
+      "source": "Unknown Regions",
+      "cost": 45,
+      "weight": 0.7,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Plastent",
+      "category": "Survival Gear",
+      "source": "Unknown Regions",
+      "cost": 300,
+      "weight": 2.7,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Portable Beacon",
+      "category": "Survival Gear",
+      "source": "Unknown Regions",
+      "cost": 1500,
+      "weight": 6.8,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Riding Saddle",
+      "category": "Survival Gear",
+      "source": "Unknown Regions",
+      "cost": 125,
+      "weight": 4,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Subsonic Field Emitter",
+      "category": "Survival Gear",
+      "source": "Unknown Regions",
+      "cost": 120,
+      "weight": 0.2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "War Saddle",
+      "category": "Survival Gear",
+      "source": "Unknown Regions",
+      "cost": 250,
+      "weight": 6,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Binder Cuffs",
+      "category": "Tools",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 50,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Energy Cell",
+      "category": "Tools",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 10,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Fire Extinguisher",
+      "category": "Tools",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 50,
+      "weight": 3,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Mesh Tape",
+      "category": "Tools",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 5,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Power Generator",
+      "category": "Tools",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 750,
+      "weight": 15,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Power Pack",
+      "category": "Tools",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 25,
+      "weight": 0.1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Power Recharger",
+      "category": "Tools",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 100,
+      "weight": 1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Security Kit",
+      "category": "Tools",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 750,
+      "weight": 1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Tool Kit",
+      "category": "Tools",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 250,
+      "weight": 1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Utility Belt (Standard)",
+      "category": "Tools",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 500,
+      "weight": 4,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Utility Belt (Empty)",
+      "category": "Tools",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 55,
+      "weight": 0.3,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Antisecurity Blades",
+      "category": "Tools",
+      "source": "Threats of the Galaxy",
+      "cost": null,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Mechanical Interface Visor",
+      "category": "Tools",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 1250,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Repulsor Pad",
+      "category": "Tools",
+      "source": "Force Unleashed Campaign Guide",
+      "cost": 200,
+      "weight": 6,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Force Cage",
+      "category": "Tools",
+      "source": "Force Unleashed Campaign Guide",
+      "cost": 7000,
+      "weight": 25,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Lock Breaking Kit",
+      "category": "Tools",
+      "source": "Force Unleashed Campaign Guide",
+      "cost": 8000,
+      "weight": 4,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Man Trap",
+      "category": "Tools",
+      "source": "Force Unleashed Campaign Guide",
+      "cost": 8000,
+      "weight": 19,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Biotech Tool Kit",
+      "category": "Tools",
+      "source": "Legacy Era Campaign Guide",
+      "cost": 450,
+      "weight": 1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Force Detector",
+      "category": "Tools",
+      "source": "Jedi Academy Training Manual",
+      "cost": 2000,
+      "weight": 9,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Force Training Aid",
+      "category": "Tools",
+      "source": "Jedi Academy Training Manual",
+      "cost": 25,
+      "weight": 1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Universal Energy Cage",
+      "category": "Tools",
+      "source": "Jedi Academy Training Manual",
+      "cost": 20000,
+      "weight": null,
+      "weightText": "3 Tons",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Droid Diagnostic",
+      "category": "Tools",
+      "source": "Galaxy at War",
+      "cost": 400,
+      "weight": 2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Plasma Cutter",
+      "category": "Tools",
+      "source": "Galaxy at War",
+      "cost": 10000,
+      "weight": 110,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Redirection Crystal",
+      "category": "Tools",
+      "source": "Galaxy of Intrigue",
+      "cost": 500,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Shield Cage",
+      "category": "Tools",
+      "source": "Galaxy of Intrigue",
+      "cost": 10000,
+      "weight": 20,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Fire Paste",
+      "category": "Tools",
+      "source": "Unknown Regions",
+      "cost": 15,
+      "weight": 0.1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Fire Rod",
+      "category": "Tools",
+      "source": "Unknown Regions",
+      "cost": 25,
+      "weight": 0.1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Microlab",
+      "category": "Tools",
+      "source": "Unknown Regions",
+      "cost": 1800,
+      "weight": 0.8,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Personal Multitool",
+      "category": "Tools",
+      "source": "Unknown Regions",
+      "cost": 100,
+      "weight": 0.2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Personal Translator",
+      "category": "Tools",
+      "source": "Unknown Regions",
+      "cost": 2000,
+      "weight": 0.1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Repulsor Boots",
+      "category": "Tools",
+      "source": "Unknown Regions",
+      "cost": 200,
+      "weight": 2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Repulsor Hitch",
+      "category": "Tools",
+      "source": "Unknown Regions",
+      "cost": 100,
+      "weight": 3,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Water Extractor",
+      "category": "Tools",
+      "source": "Unknown Regions",
+      "cost": 400,
+      "weight": 3.2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Bandolier",
+      "category": "Weapon and Armor Accessories",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 100,
+      "weight": 2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Helmet Package",
+      "category": "Weapon and Armor Accessories",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 4000,
+      "weight": 1,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Holster (Concealed)",
+      "category": "Weapon and Armor Accessories",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 50,
+      "weight": 0.2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Holster (Hip)",
+      "category": "Weapon and Armor Accessories",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 25,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Targeting Scope (Standard)",
+      "category": "Weapon and Armor Accessories",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 100,
+      "weight": 0.2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Targeting Scope (Enhanced Low-Light)",
+      "category": "Weapon and Armor Accessories",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 1000,
+      "weight": 1.2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Armor Reinforcement",
+      "category": "Weapon and Armor Accessories",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 3000,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Beam Splitter",
+      "category": "Weapon and Armor Accessories",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 1200,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Durasteel Bonding",
+      "category": "Weapon and Armor Accessories",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 2000,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Enhanced Energy Projector",
+      "category": "Weapon and Armor Accessories",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 3000,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Hair Trigger",
+      "category": "Weapon and Armor Accessories",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 1200,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Improved Energy Cell",
+      "category": "Weapon and Armor Accessories",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 4000,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Mesh Underlay",
+      "category": "Weapon and Armor Accessories",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 2500,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Tremor Cell",
+      "category": "Weapon and Armor Accessories",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 1000,
+      "weight": null,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Computerized Interface Scope",
+      "category": "Weapon and Armor Accessories",
+      "source": "Rebellion Era Campaign Guide",
+      "cost": 2000,
+      "weight": 0.5,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Flash Suppressor/Silencer",
+      "category": "Weapon and Armor Accessories",
+      "source": "Galaxy of Intrigue",
+      "cost": 400,
+      "weight": 0.2,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Night Vision Device",
+      "category": "Weapon and Armor Accessories",
+      "source": "Homebrew",
+      "cost": 3000,
+      "weight": 0.6,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "BioTech Borg Construct AJ-6",
+      "category": "Advanced Cybernetics",
+      "source": "Saga Edition Core Rulebook",
+      "rejectionAttackBonus": 14,
+      "cost": 80000,
+      "surgeryCost": "70000",
+      "availability": [
+        "Restricted"
+      ]
+    },
+    {
+      "type": "Equipment",
+      "name": "Infrared Sensor Eye",
+      "category": "Advanced Cybernetics",
+      "source": "Saga Edition Core Rulebook",
+      "rejectionAttackBonus": 14,
+      "cost": 300,
+      "surgeryCost": "2250",
+      "availability": [
+        "Restricted"
+      ]
+    },
+    {
+      "type": "Equipment",
+      "name": "Sensory Enhancement",
+      "category": "Advanced Cybernetics",
+      "source": "Saga Edition Core Rulebook",
+      "rejectionAttackBonus": 14,
+      "cost": 800,
+      "surgeryCost": "3000",
+      "availability": [
+        "Restricted"
+      ]
+    },
+    {
+      "type": "Equipment",
+      "name": "Skeletal Reinforcement",
+      "category": "Advanced Cybernetics",
+      "source": "Saga Edition Core Rulebook",
+      "rejectionAttackBonus": 12,
+      "cost": 10000,
+      "surgeryCost": "50000",
+      "availability": [
+        "Restricted"
+      ]
+    },
+    {
+      "type": "Equipment",
+      "name": "Subcutaneous Comlink",
+      "category": "Advanced Cybernetics",
+      "source": "Saga Edition Core Rulebook",
+      "rejectionAttackBonus": 3,
+      "cost": 4000,
+      "surgeryCost": "3000",
+      "availability": [
+        "Restricted"
+      ]
+    },
+    {
+      "type": "Equipment",
+      "name": "Targeting Eye",
+      "category": "Advanced Cybernetics",
+      "source": "Saga Edition Core Rulebook",
+      "rejectionAttackBonus": 16,
+      "cost": 500,
+      "surgeryCost": "3750",
+      "availability": [
+        "Military"
+      ]
+    },
+    {
+      "type": "Equipment",
+      "name": "Telescopic Eye",
+      "category": "Advanced Cybernetics",
+      "source": "Saga Edition Core Rulebook",
+      "rejectionAttackBonus": 9,
+      "cost": 500,
+      "surgeryCost": "3750",
+      "availability": [
+        "Restricted"
+      ]
+    },
+    {
+      "type": "Equipment",
+      "name": "Tremor Sensor",
+      "category": "Advanced Cybernetics",
+      "source": "Saga Edition Core Rulebook",
+      "rejectionAttackBonus": 7,
+      "cost": 400,
+      "surgeryCost": "3750",
+      "availability": [
+        "Restricted"
+      ]
+    },
+    {
+      "type": "Equipment",
+      "name": "BIO-IMPLANT",
+      "category": "Bio-Implants",
+      "source": "Saga Edition Core Rulebook",
+      "cost": null,
+      "costText": "COST",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Body Spikes",
+      "category": "Bio-Implants",
+      "source": "Legacy Era Campaign Guide",
+      "cost": 1400,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Natural Weapon",
+      "category": "Bio-Implants",
+      "source": "Legacy Era Campaign Guide",
+      "cost": 4000,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Cosmetic Enhancements",
+      "category": "Bio-Implants",
+      "source": "Legacy Era Campaign Guide",
+      "cost": 200,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Poison Filter",
+      "category": "Bio-Implants",
+      "source": "Legacy Era Campaign Guide",
+      "cost": 2500,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Enhanced Vision",
+      "category": "Bio-Implants",
+      "source": "Legacy Era Campaign Guide",
+      "cost": 1900,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Replacement Body Part",
+      "category": "Bio-Implants",
+      "source": "Legacy Era Campaign Guide",
+      "cost": 2000,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Natural Armor",
+      "category": "Bio-Implants",
+      "source": "Legacy Era Campaign Guide",
+      "cost": 7000,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "IMPLANT",
+      "category": "Implants",
+      "source": "Saga Edition Core Rulebook",
+      "cost": null,
+      "costText": "COST",
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Bio-Stabilizer Implant",
+      "category": "Implants",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 1750,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Nerve Reinforcement Implant",
+      "category": "Implants",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 5000,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Cardio Implant",
+      "category": "Implants",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 4000,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Regenerative Implant",
+      "category": "Implants",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 4250,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Combat Implant",
+      "category": "Implants",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 5000,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Sensory Implant",
+      "category": "Implants",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 2500,
+      "availability": []
+    },
+    {
+      "type": "Equipment",
+      "name": "Memory Implant",
+      "category": "Implants",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 2000,
+      "availability": []
     }
   ]
 }

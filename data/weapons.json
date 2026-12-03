@@ -1,0 +1,4119 @@
+{
+  "format": "Saga Edition equipment catalog",
+  "version": 1,
+  "source": "Saga Edition weapons repository XML export",
+  "entries": [
+    {
+      "type": "Weapon",
+      "name": "Vibrodagger",
+      "category": "Advanced Melee Weapons",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Tiny",
+      "cost": 200,
+      "damage": "2d4",
+      "stunSetting": "NO",
+      "weight": 1,
+      "damageType": "Slashing or Piercing",
+      "availability": [],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR",
+      "benefit": "Can be thrown."
+    },
+    {
+      "type": "Weapon",
+      "name": "Vibroblade",
+      "category": "Advanced Melee Weapons",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Small",
+      "cost": 250,
+      "damage": "2d6",
+      "stunSetting": "NO",
+      "weight": 1.8,
+      "damageType": "Slashing or Piercing",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Vibrobayonet",
+      "category": "Advanced Melee Weapons",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Medium",
+      "cost": 350,
+      "damage": "2d6",
+      "stunSetting": "NO",
+      "weight": 1,
+      "damageType": "Piercing",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Force Pike",
+      "category": "Advanced Melee Weapons",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Medium",
+      "cost": 500,
+      "damage": "2d8",
+      "stunSetting": "YES",
+      "weight": 2,
+      "damageType": "Piercing and Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Electrostaff",
+      "category": "Advanced Melee Weapons",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Large",
+      "cost": 3000,
+      "damage": "2d6/2d6",
+      "stunSetting": "YES",
+      "weight": 2,
+      "damageType": "Bludgeoning and Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Vibro-Axe",
+      "category": "Advanced Melee Weapons",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Large",
+      "cost": 500,
+      "damage": "2d10",
+      "stunSetting": "NO",
+      "weight": 6,
+      "damageType": "Slashing",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Dire Vibroblade",
+      "category": "Advanced Melee Weapons",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Medium",
+      "cost": 60,
+      "damage": "2d6",
+      "stunSetting": "NO",
+      "weight": 2,
+      "damageType": "Slashing or Piercing",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Double Vibroblade",
+      "category": "Advanced Melee Weapons",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Large",
+      "cost": 550,
+      "damage": "2d6/2d6",
+      "stunSetting": "NO",
+      "weight": 4,
+      "damageType": "Slashing",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Shockstaff",
+      "category": "Advanced Melee Weapons",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Large",
+      "cost": 3500,
+      "damage": "2d6/2d6",
+      "stunSetting": "YES",
+      "weight": 3,
+      "damageType": "Bludgeoning and Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Power Hammer",
+      "category": "Advanced Melee Weapons",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Large",
+      "cost": 1500,
+      "damage": "2d12",
+      "stunSetting": "NO",
+      "weight": 10,
+      "damageType": "Bludgeoning",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Vibrosword",
+      "category": "Advanced Melee Weapons",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Large",
+      "cost": 450,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "weight": 3,
+      "damageType": "Slashing or Piercing",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Vibroknucklers",
+      "category": "Advanced Melee Weapons",
+      "source": "Clone Wars Campaign Guide",
+      "size": "Special",
+      "cost": 200,
+      "damage": "+3",
+      "stunSetting": "NO",
+      "weight": null,
+      "weightText": "Special",
+      "damageType": "Slashing",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Vibrorapier",
+      "category": "Advanced Melee Weapons",
+      "source": "Clone Wars Campaign Guide",
+      "size": "Medium",
+      "cost": 500,
+      "damage": "2d6",
+      "stunSetting": "NO",
+      "weight": 1.4,
+      "damageType": "Slashing",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Shock Whip",
+      "category": "Advanced Melee Weapons",
+      "source": "Legacy Era Campaign Guide",
+      "size": "Small",
+      "cost": 1200,
+      "damage": "1d6 (Special)",
+      "stunSetting": "NO",
+      "weight": 2.3,
+      "damageType": "Bludgeoning",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "San-Ni Staff",
+      "category": "Advanced Melee Weapons",
+      "source": "Jedi Academy Training Manual",
+      "size": "Large",
+      "cost": 4500,
+      "damage": "2d6/2d6",
+      "stunSetting": "YES",
+      "weight": 2.2,
+      "damageType": "Energy and Bludgeoning",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Energy Lance",
+      "category": "Advanced Melee Weapons",
+      "source": "Rebellion Era Campaign Guide",
+      "size": "Large",
+      "cost": 3500,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "weight": 5,
+      "damageType": "Piercing and Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Power Lance",
+      "category": "Advanced Melee Weapons",
+      "source": "Rebellion Era Campaign Guide",
+      "size": "Large",
+      "cost": 2500,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "weight": 5,
+      "damageType": "Bludgeoning and Energy",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Shock Stick",
+      "category": "Advanced Melee Weapons",
+      "source": "Galaxy at War",
+      "size": "Large",
+      "cost": 450,
+      "damage": "-",
+      "stunSetting": "YES (Only, 3d6)",
+      "weight": 1.4,
+      "damageType": "Energy",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Static Pike",
+      "category": "Advanced Melee Weapons",
+      "source": "Galaxy at War",
+      "size": "Large",
+      "cost": 300,
+      "damage": "2d6",
+      "stunSetting": "YES",
+      "weight": 1.8,
+      "damageType": "Energy and Piercing",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Vibrolance",
+      "category": "Advanced Melee Weapons",
+      "source": "Galaxy at War",
+      "size": "Large",
+      "cost": 500,
+      "damage": "2d10",
+      "stunSetting": "NO",
+      "weight": 2,
+      "damageType": "Piercing or Slashing",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Electropole",
+      "category": "Advanced Melee Weapons",
+      "source": "Unknown Regions",
+      "size": "Medium",
+      "cost": 1500,
+      "damage": "2d8",
+      "stunSetting": "YES",
+      "weight": 1.3,
+      "damageType": "Bludgeoning and Energy",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Stun Bayonet",
+      "category": "Advanced Melee Weapons",
+      "source": "Unknown Regions",
+      "size": "Medium",
+      "cost": 500,
+      "damage": "1d6",
+      "stunSetting": "YES (2d8)",
+      "weight": 2,
+      "damageType": "Bludgeoning and Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Devastator Vibroblade",
+      "category": "Advanced Melee Weapons",
+      "source": "Homebrew",
+      "size": "Small",
+      "cost": 350,
+      "damage": "2d6",
+      "stunSetting": "NO",
+      "weight": 1,
+      "damageType": "Slashing and Piercing",
+      "availability": [],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Vibroarbir Blade",
+      "category": "Advanced Melee Weapons",
+      "source": "Homebrew",
+      "size": "Small",
+      "cost": 300,
+      "damage": "2d6",
+      "stunSetting": "NO",
+      "weight": 1.6,
+      "damageType": "Slashing",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Advanced Melee Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Grenade Launcher",
+      "category": "Heavy Weapons",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Medium",
+      "cost": 500,
+      "damage": "Special",
+      "stunSetting": "Special",
+      "rateOfFire": "S",
+      "weight": 5,
+      "damageType": "Varies",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Heavy Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Heavy Repeating Blaster",
+      "category": "Heavy Weapons",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Large",
+      "cost": 4000,
+      "damage": "3d10",
+      "stunSetting": "NO",
+      "rateOfFire": "A",
+      "weight": 12,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Heavy Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Blaster Cannon",
+      "category": "Heavy Weapons",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Large",
+      "cost": 3000,
+      "damage": "3d12",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 18,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Heavy Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Missile Launcher",
+      "category": "Heavy Weapons",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Large",
+      "cost": 1500,
+      "damage": "6d6",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 10,
+      "damageType": "Slashing",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Heavy Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "E-Web Repeating Blaster",
+      "category": "Heavy Weapons",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Huge",
+      "cost": 8000,
+      "damage": "3d12",
+      "stunSetting": "NO",
+      "rateOfFire": "A",
+      "weight": 38,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Heavy Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Light Concussion Missile Launcher",
+      "category": "Heavy Weapons",
+      "source": "Threats of the Galaxy",
+      "size": "Large",
+      "cost": 4000,
+      "damage": "4d10x2",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 18,
+      "damageType": "Slashing",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Heavy Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Carbonite Rifle",
+      "category": "Heavy Weapons",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Large",
+      "cost": 1200,
+      "damage": "-",
+      "stunSetting": "YES (Only, 3d10)",
+      "rateOfFire": "S",
+      "weight": 6,
+      "damageType": "Energy",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Heavy Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "E-Web Missile Launcher",
+      "category": "Heavy Weapons",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Huge",
+      "cost": 9500,
+      "damage": "6d6",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 42,
+      "damageType": "Slashing",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Heavy Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Electronet",
+      "category": "Heavy Weapons",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Medium",
+      "cost": 2000,
+      "damage": "-",
+      "stunSetting": "YES (Only, 3d8)",
+      "rateOfFire": "S",
+      "weight": 5,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Heavy Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Heavy Blaster Cannon",
+      "category": "Heavy Weapons",
+      "source": "Legacy Era Campaign Guide",
+      "size": "Huge",
+      "cost": 4200,
+      "damage": "4d12",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 22,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Heavy Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "PLX-2M Portable Missile Launcher",
+      "category": "Heavy Weapons",
+      "source": "Rebellion Era Campaign Guide",
+      "size": "Large",
+      "cost": 2250,
+      "damage": "8d6",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 48,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Heavy Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Miniature Proton Torpedo Launcher",
+      "category": "Heavy Weapons",
+      "source": "Rebellion Era Campaign Guide",
+      "size": "Large",
+      "cost": 1500,
+      "damage": "6d10",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 8,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Heavy Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Flame Cannon",
+      "category": "Heavy Weapons",
+      "source": "Galaxy at War",
+      "size": "Huge",
+      "cost": 3000,
+      "damage": "5d6 (Fire)",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 15,
+      "damageType": "Fire",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Heavy Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Mortar Launcher",
+      "category": "Heavy Weapons",
+      "source": "Galaxy at War",
+      "size": "Large",
+      "cost": 2500,
+      "damage": "Varies",
+      "stunSetting": "Varies",
+      "rateOfFire": "S",
+      "weight": 20,
+      "damageType": "Slashing",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Heavy Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Rotary Blaster Cannon",
+      "category": "Heavy Weapons",
+      "source": "Galaxy at War",
+      "size": "Large",
+      "cost": 5500,
+      "damage": "3d10",
+      "stunSetting": "NO",
+      "rateOfFire": "A",
+      "weight": 16,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Heavy Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Tactical Tractor Beam",
+      "category": "Heavy Weapons",
+      "source": "Galaxy at War",
+      "size": "Huge",
+      "cost": 8000,
+      "damage": "Special",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 25,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Heavy Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "HH-15 Projectile Launcher",
+      "category": "Heavy Weapons",
+      "source": "Galaxy at War",
+      "size": "Large",
+      "cost": 2000,
+      "damage": "6d6",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 12,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Heavy Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Anti-Materiel Slugthrower",
+      "category": "Heavy Weapons",
+      "source": "Homebrew",
+      "size": "Large",
+      "cost": 900,
+      "damage": "2d12",
+      "stunSetting": "NO",
+      "rateOfFire": "Single-Shot",
+      "weight": 16,
+      "damageType": "Piercing or Slashing",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Heavy Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Heavy Anti-Materiel Slugthrower",
+      "category": "Heavy Weapons",
+      "source": "Homebrew",
+      "size": "Huge",
+      "cost": 1260,
+      "damage": "3d12",
+      "stunSetting": "NO",
+      "rateOfFire": "Single-Shot",
+      "weight": 19.5,
+      "damageType": "Piercing or Slashing",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Heavy Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Lightsaber",
+      "category": "Lightsabers",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Medium",
+      "cost": 3000,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "weight": 1,
+      "damageType": "Energy and Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Lightsabers",
+      "attackAbility": "STR",
+      "benefit": "Ignores Damage Reduction."
+    },
+    {
+      "type": "Weapon",
+      "name": "Short Lightsaber",
+      "category": "Lightsabers",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Small",
+      "cost": 2500,
+      "damage": "2d6",
+      "stunSetting": "NO",
+      "weight": 0.5,
+      "damageType": "Energy and Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Lightsabers",
+      "attackAbility": "STR",
+      "benefit": "Ignores Damage Reduction."
+    },
+    {
+      "type": "Weapon",
+      "name": "Double-Bladed Lightsaber",
+      "category": "Lightsabers",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Large",
+      "cost": 7000,
+      "damage": "2d8/2d8",
+      "stunSetting": "NO",
+      "weight": 2,
+      "damageType": "Energy and Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Lightsabers",
+      "attackAbility": "STR",
+      "benefit": "Ignores Damage Reduction."
+    },
+    {
+      "type": "Weapon",
+      "name": "Lightfoil",
+      "category": "Lightsabers",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Medium",
+      "cost": 4500,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "weight": 0.5,
+      "damageType": "Energy and Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Lightsabers",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Archaic Lightfoil",
+      "category": "Lightsabers",
+      "source": "Jedi Academy Training Manual",
+      "size": "Medium",
+      "cost": 4500,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "weight": 0.5,
+      "damageType": "Energy and Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Lightsabers",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Archaic Lightsaber",
+      "category": "Lightsabers",
+      "source": "Jedi Academy Training Manual",
+      "size": "Medium",
+      "cost": 2000,
+      "damage": "2d6",
+      "stunSetting": "NO",
+      "weight": 1,
+      "damageType": "Energy and Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Lightsabers",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Crossguard Lightsaber",
+      "category": "Lightsabers",
+      "source": "Jedi Academy Training Manual",
+      "size": "Medium",
+      "cost": 4000,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "weight": 0.7,
+      "damageType": "Energy and Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Lightsabers",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Dual-Phase Lightsaber",
+      "category": "Lightsabers",
+      "source": "Jedi Academy Training Manual",
+      "size": "Medium",
+      "cost": 6000,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "weight": 0.5,
+      "damageType": "Energy and Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Lightsabers",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Dueling Lightsaber",
+      "category": "Lightsabers",
+      "source": "Jedi Academy Training Manual",
+      "size": "Medium",
+      "cost": 3000,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "weight": 0.3,
+      "damageType": "Energy and Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Lightsabers",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Great Lightsaber",
+      "category": "Lightsabers",
+      "source": "Jedi Academy Training Manual",
+      "size": "Large",
+      "cost": 5000,
+      "damage": "2d10",
+      "stunSetting": "NO",
+      "weight": 5,
+      "damageType": "Energy and Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Lightsabers",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Guard Shoto",
+      "category": "Lightsabers",
+      "source": "Jedi Academy Training Manual",
+      "size": "Small",
+      "cost": 7000,
+      "damage": "2d4",
+      "stunSetting": "NO",
+      "weight": 1,
+      "damageType": "Energy and Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Lightsabers",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Lightsaber Pike",
+      "category": "Lightsabers",
+      "source": "Jedi Academy Training Manual",
+      "size": "Large",
+      "cost": 4000,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "weight": 2,
+      "damageType": "Energy and Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Lightsabers",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Lightwhip",
+      "category": "Lightsabers",
+      "source": "Jedi Academy Training Manual",
+      "size": "Medium",
+      "cost": 5000,
+      "damage": "2d4",
+      "stunSetting": "NO",
+      "weight": 1,
+      "damageType": "Energy and Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Lightsabers",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Long-Handle Lightsaber",
+      "category": "Lightsabers",
+      "source": "Jedi Academy Training Manual",
+      "size": "Large",
+      "cost": 4500,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "weight": 2,
+      "damageType": "Energy and Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Lightsabers",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Modern Lightfoil",
+      "category": "Lightsabers",
+      "source": "Jedi Academy Training Manual",
+      "size": "Medium",
+      "cost": 2500,
+      "damage": "2d6",
+      "stunSetting": "NO",
+      "weight": 0.5,
+      "damageType": "Energy and Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Lightsabers",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Retrosaber",
+      "category": "Lightsabers",
+      "source": "Jedi Academy Training Manual",
+      "size": "Medium",
+      "cost": 4000,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "weight": 0.8,
+      "damageType": "Energy and Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Lightsabers",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Inquisitorius Lightsaber",
+      "category": "Lightsabers",
+      "source": "Homebrew",
+      "size": "Large",
+      "cost": 9000,
+      "damage": "2d8/2d8",
+      "stunSetting": "NO",
+      "weight": 2.2,
+      "damageType": "Energy and Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Lightsabers",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Blaster Pistol",
+      "category": "Pistols",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Small",
+      "cost": 500,
+      "damage": "3d6",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 1,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX",
+      "benefit": "Has a stun setting."
+    },
+    {
+      "type": "Weapon",
+      "name": "Heavy Blaster Pistol",
+      "category": "Pistols",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Medium",
+      "cost": 750,
+      "damage": "3d8",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 1.3,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX",
+      "benefit": "Has a stun setting."
+    },
+    {
+      "type": "Weapon",
+      "name": "Hold-Out Blaster Pistol",
+      "category": "Pistols",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Tiny",
+      "cost": 300,
+      "damage": "3d4",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 0.5,
+      "damageType": "Energy",
+      "availability": [
+        "Illegal"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Ion Pistol",
+      "category": "Pistols",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Small",
+      "cost": 250,
+      "damage": "3d6",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 1,
+      "damageType": "Ion",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Sporting Blaster Pistol",
+      "category": "Pistols",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Small",
+      "cost": 300,
+      "damage": "3d4",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 1,
+      "damageType": "Energy",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX",
+      "benefit": "Accurate; has a stun setting."
+    },
+    {
+      "type": "Weapon",
+      "name": "Slugthrower Pistol",
+      "category": "Pistols",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Small",
+      "cost": 250,
+      "damage": "2d6",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 1.4,
+      "damageType": "Piercing",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Sonic Stunner",
+      "category": "Pistols",
+      "source": "Threats of the Galaxy",
+      "size": "Tiny",
+      "cost": 450,
+      "damage": "-",
+      "stunSetting": "ONLY (3d6)",
+      "rateOfFire": "S",
+      "weight": 1,
+      "damageType": "Energy",
+      "availability": [
+        "Illegal"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Heavy Sonic Pistol",
+      "category": "Pistols",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Medium",
+      "cost": 1250,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 1,
+      "damageType": "Sonic",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Needler",
+      "category": "Pistols",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Small",
+      "cost": 650,
+      "damage": "2d4",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 1,
+      "damageType": "Piercing",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Pulse-Wave Pistol",
+      "category": "Pistols",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Small",
+      "cost": 200,
+      "damage": "2d6",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 1,
+      "damageType": "Energy",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Ripper",
+      "category": "Pistols",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Small",
+      "cost": 750,
+      "damage": "2d4",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 1,
+      "damageType": "Slashing",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Sonic Disruptor",
+      "category": "Pistols",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Small",
+      "cost": 1000,
+      "damage": "2d6",
+      "stunSetting": "NO",
+      "rateOfFire": "Special",
+      "weight": 1,
+      "damageType": "Sonic",
+      "availability": [
+        "Illegal"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Sonic Pistol",
+      "category": "Pistols",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Small",
+      "cost": 900,
+      "damage": "2d6",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 1,
+      "damageType": "Sonic",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Bryar Pistol",
+      "category": "Pistols",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Medium",
+      "cost": 1350,
+      "damage": "3d4",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 3,
+      "damageType": "Energy",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Disruptor Pistol",
+      "category": "Pistols",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Medium",
+      "cost": 3000,
+      "damage": "3d6",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 3,
+      "damageType": "Energy",
+      "availability": [
+        "Illegal"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Subrepeating Blaster",
+      "category": "Pistols",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Medium",
+      "cost": 750,
+      "damage": "3d6",
+      "stunSetting": "NO",
+      "rateOfFire": "A",
+      "weight": 2,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Adjudicator Slugthrower",
+      "category": "Pistols",
+      "source": "Clone Wars Campaign Guide",
+      "size": "Tiny",
+      "cost": 325,
+      "damage": "2d4",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 0.5,
+      "damageType": "Piercing",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Defender MicroBlaster",
+      "category": "Pistols",
+      "source": "Clone Wars Campaign Guide",
+      "size": "Tiny",
+      "cost": 400,
+      "damage": "3d4",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 0.25,
+      "damageType": "Energy",
+      "availability": [
+        "Illegal"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "DH-23 Blaster Pistol",
+      "category": "Pistols",
+      "source": "Clone Wars Campaign Guide",
+      "size": "Small",
+      "cost": 500,
+      "damage": "3d6",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 1,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "DT-12 Heavy Blaster",
+      "category": "Pistols",
+      "source": "Clone Wars Campaign Guide",
+      "size": "Medium",
+      "cost": 900,
+      "damage": "4d6",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 2,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Model 434 DeathHammer",
+      "category": "Pistols",
+      "source": "Clone Wars Campaign Guide",
+      "size": "Medium",
+      "cost": 650,
+      "damage": "3d8",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 1.2,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Bluebolt Blaster Pistol",
+      "category": "Pistols",
+      "source": "Legacy Era Campaign Guide",
+      "size": "Medium",
+      "cost": 850,
+      "damage": "3d8",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 1.6,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Snap-Shot Blaster Pistol",
+      "category": "Pistols",
+      "source": "Legacy Era Campaign Guide",
+      "size": "Tiny",
+      "cost": 250,
+      "damage": "3d6",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 1,
+      "damageType": "Energy",
+      "availability": [
+        "Illegal"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Ascension Gun",
+      "category": "Pistols",
+      "source": "Galaxy at War",
+      "size": "Medium",
+      "cost": 1200,
+      "damage": "3d8",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 2,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Sidearm Blaster Pistol",
+      "category": "Pistols",
+      "source": "Galaxy at War",
+      "size": "Small",
+      "cost": 400,
+      "damage": "3d6",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 1,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Snare Pistol",
+      "category": "Pistols",
+      "source": "Galaxy of Intrigue",
+      "size": "Medium",
+      "cost": 600,
+      "damage": "-",
+      "stunSetting": "ONLY (1d4)",
+      "rateOfFire": "S",
+      "weight": 2,
+      "damageType": "Bludgeoning",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Wrist Blaster",
+      "category": "Pistols",
+      "source": "Galaxy of Intrigue",
+      "size": "Tiny",
+      "cost": 800,
+      "damage": "3d4",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 0.5,
+      "damageType": "Energy",
+      "availability": [
+        "Illegal"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Black-Powder Pistol",
+      "category": "Pistols",
+      "source": "Unknown Regions",
+      "size": "Small",
+      "cost": 200,
+      "damage": "2d4",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 1.4,
+      "damageType": "Piercing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Heavy Slugthrower Pistol",
+      "category": "Pistols",
+      "source": "Unknown Regions",
+      "size": "Medium",
+      "cost": 400,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 2.1,
+      "damageType": "Piercing",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Stun Pistol",
+      "category": "Pistols",
+      "source": "Unknown Regions",
+      "size": "Small",
+      "cost": 550,
+      "damage": "-",
+      "stunSetting": "ONLY (3d6)",
+      "rateOfFire": "S",
+      "weight": 1,
+      "damageType": "Energy",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "S-5 Heavy Blaster Pistol",
+      "category": "Pistols",
+      "source": "Unknown Regions",
+      "size": "Medium",
+      "cost": 1000,
+      "damage": "3d8 or 1d2",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 1.3,
+      "damageType": "Energy or Piercing",
+      "availability": [
+        "Military",
+        "Rare"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "WESTAR-34 Blaster Pistol",
+      "category": "Pistols",
+      "source": "Homebrew",
+      "size": "Medium",
+      "cost": 3850,
+      "damage": "3d8",
+      "stunSetting": "NO",
+      "rateOfFire": "Single-Shot",
+      "weight": 1.2,
+      "damageType": "Energy",
+      "availability": [
+        "Military",
+        "Rare"
+      ],
+      "proficiency": "Pistols",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Blaster Carbine",
+      "category": "Rifles",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Medium",
+      "cost": 900,
+      "damage": "3d8",
+      "stunSetting": "YES",
+      "rateOfFire": "S, A",
+      "weight": 2.2,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX",
+      "benefit": "Inaccurate; has a stun setting."
+    },
+    {
+      "type": "Weapon",
+      "name": "Blaster Rifle",
+      "category": "Rifles",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Medium",
+      "cost": 1000,
+      "damage": "3d8",
+      "stunSetting": "YES",
+      "rateOfFire": "S, A",
+      "weight": 4.5,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX",
+      "benefit": "Has a stun setting."
+    },
+    {
+      "type": "Weapon",
+      "name": "Sporting Blaster Rifle",
+      "category": "Rifles",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Medium",
+      "cost": 800,
+      "damage": "3d6",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 4,
+      "damageType": "Energy",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX",
+      "benefit": "Accurate; has a stun setting."
+    },
+    {
+      "type": "Weapon",
+      "name": "Ion Rifle",
+      "category": "Rifles",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Medium",
+      "cost": 800,
+      "damage": "3d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 3.1,
+      "damageType": "Ion",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Slugthrower Rifle",
+      "category": "Rifles",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Medium",
+      "cost": 300,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S, A",
+      "weight": 4,
+      "damageType": "Piercing",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Light Repeating Blaster",
+      "category": "Rifles",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Large",
+      "cost": 1200,
+      "damage": "3d8",
+      "stunSetting": "NO",
+      "rateOfFire": "A",
+      "weight": 6,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Heavy Blaster Rifle",
+      "category": "Rifles",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Large",
+      "cost": 2000,
+      "damage": "3d10",
+      "stunSetting": "YES",
+      "rateOfFire": "S, A",
+      "weight": 6,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX",
+      "benefit": "Inaccurate; has a stun setting."
+    },
+    {
+      "type": "Weapon",
+      "name": "Assault Blaster Rifle",
+      "category": "Rifles",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Large",
+      "cost": 1750,
+      "damage": "3d8",
+      "stunSetting": "YES",
+      "rateOfFire": "S, A",
+      "weight": 5,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Commando Special Rifle",
+      "category": "Rifles",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Medium",
+      "cost": 1250,
+      "damage": "3d10",
+      "stunSetting": "NO",
+      "rateOfFire": "S, A",
+      "weight": 3.3,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Ion Carbine",
+      "category": "Rifles",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Medium",
+      "cost": 800,
+      "damage": "3d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S, A",
+      "weight": 3,
+      "damageType": "Ion",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Pulse-Wave Rifle",
+      "category": "Rifles",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Medium",
+      "cost": 550,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S, A",
+      "weight": 4,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Repeating Blaster Carbine",
+      "category": "Rifles",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Large",
+      "cost": 2000,
+      "damage": "3d10",
+      "stunSetting": "YES",
+      "rateOfFire": "A",
+      "weight": 6,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Sonic Rifle",
+      "category": "Rifles",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Medium",
+      "cost": 900,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S, A",
+      "weight": 5,
+      "damageType": "Sonic",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Bryar Rifle",
+      "category": "Rifles",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Medium",
+      "cost": 1350,
+      "damage": "3d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 3,
+      "damageType": "Energy",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Disruptor Rifle",
+      "category": "Rifles",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Medium",
+      "cost": 3500,
+      "damage": "3d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 6,
+      "damageType": "Energy",
+      "availability": [
+        "Illegal"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Flechette Launcher",
+      "category": "Rifles",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Large",
+      "cost": 1100,
+      "damage": "3d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 5,
+      "damageType": "Piercing",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Incinerator Rifle",
+      "category": "Rifles",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Medium",
+      "cost": 3500,
+      "damage": "3d6",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 5,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Rail Detonator Gun",
+      "category": "Rifles",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Large",
+      "cost": 1900,
+      "damage": "3d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 5,
+      "damageType": "Piercing",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Stokhli Spray Stick",
+      "category": "Rifles",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Medium",
+      "cost": 14000,
+      "damage": "-",
+      "stunSetting": "ONLY (3d8)",
+      "rateOfFire": "S",
+      "weight": 4,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Micro Grenade Launcher",
+      "category": "Rifles",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Medium",
+      "cost": 2500,
+      "damage": "Special",
+      "stunSetting": "Special",
+      "rateOfFire": "S",
+      "weight": 3,
+      "damageType": "Varies",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Snare Rifle",
+      "category": "Rifles",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Medium",
+      "cost": 1200,
+      "damage": "-",
+      "stunSetting": "1d6",
+      "rateOfFire": "S",
+      "weight": 5,
+      "damageType": "Bludgeoning",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Sniper Blaster Rifle",
+      "category": "Rifles",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Large",
+      "cost": 2000,
+      "damage": "3d10",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 8,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "DLT-20A Longblaster",
+      "category": "Rifles",
+      "source": "Clone Wars Campaign Guide",
+      "size": "Large",
+      "cost": 1300,
+      "damage": "3d10",
+      "stunSetting": "NO",
+      "rateOfFire": "S, A",
+      "weight": 6.7,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Adventurer Slugthrower",
+      "category": "Rifles",
+      "source": "Clone Wars Campaign Guide",
+      "size": "Medium",
+      "cost": 360,
+      "damage": "2d10",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 4,
+      "damageType": "Piercing",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Firelance Blaster Rifle",
+      "category": "Rifles",
+      "source": "Clone Wars Campaign Guide",
+      "size": "Medium",
+      "cost": 1200,
+      "damage": "3d8",
+      "stunSetting": "YES (4d6)",
+      "rateOfFire": "S, A",
+      "weight": 2.5,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "ARC-9965 Blaster",
+      "category": "Rifles",
+      "source": "Legacy Era Campaign Guide",
+      "size": "Medium",
+      "cost": 1400,
+      "damage": "3d8",
+      "stunSetting": "YES",
+      "rateOfFire": "S, A",
+      "weight": 5,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Double-Barreled Blaster Carbine",
+      "category": "Rifles",
+      "source": "Legacy Era Campaign Guide",
+      "size": "Medium",
+      "cost": 1200,
+      "damage": "3d8",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 1.9,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Heavy Assault Blaster",
+      "category": "Rifles",
+      "source": "Legacy Era Campaign Guide",
+      "size": "Large",
+      "cost": 3000,
+      "damage": "3d10",
+      "stunSetting": "NO",
+      "rateOfFire": "A",
+      "weight": 7,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Hunting Blaster Carbine",
+      "category": "Rifles",
+      "source": "Legacy Era Campaign Guide",
+      "size": "Medium",
+      "cost": 1000,
+      "damage": "3d8",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 2.1,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Sporting Blaster Carbine",
+      "category": "Rifles",
+      "source": "Legacy Era Campaign Guide",
+      "size": "Medium",
+      "cost": 1000,
+      "damage": "3d8",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 2.6,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "ESPO 500 Riot Gun",
+      "category": "Rifles",
+      "source": "Rebellion Era Campaign Guide",
+      "size": "Medium",
+      "cost": 1200,
+      "damage": "3d8",
+      "stunSetting": "YES",
+      "rateOfFire": "S, A",
+      "weight": 2.2,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "SG-4 Blaster Rifle",
+      "category": "Rifles",
+      "source": "Rebellion Era Campaign Guide",
+      "size": "Medium",
+      "cost": 400,
+      "damage": "3d8 or 2d6",
+      "stunSetting": "Special",
+      "rateOfFire": "S, A or S",
+      "weight": 5,
+      "damageType": "Energy or Piercing",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Interchangeable Weapon System",
+      "category": "Rifles",
+      "source": "Galaxy at War",
+      "size": "Medium",
+      "cost": 4500,
+      "damage": "Varies",
+      "stunSetting": "Varies",
+      "rateOfFire": "Varies",
+      "weight": 5,
+      "damageType": "Varies",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Scattergun",
+      "category": "Rifles",
+      "source": "Galaxy at War",
+      "size": "Medium",
+      "cost": 275,
+      "damage": "3d8 or 2d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 4,
+      "damageType": "Piercing",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Variable Blaster",
+      "category": "Rifles",
+      "source": "Galaxy at War",
+      "size": "Medium",
+      "cost": 1300,
+      "damage": "Special",
+      "stunSetting": "YES",
+      "rateOfFire": "S, A",
+      "weight": 5,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Heavy Variable Blaster",
+      "category": "Rifles",
+      "source": "Galaxy at War",
+      "size": "Large",
+      "cost": 2250,
+      "damage": "Special",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 6.5,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Xerrol Nightstinger",
+      "category": "Rifles",
+      "source": "Galaxy of Intrigue",
+      "size": "Medium",
+      "cost": 1500,
+      "damage": "3d6",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 4.5,
+      "damageType": "Energy",
+      "availability": [
+        "Illegal"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Concussion Rifle",
+      "category": "Rifles",
+      "source": "Unknown Regions",
+      "size": "Large",
+      "cost": 1800,
+      "damage": "2d10",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 2.1,
+      "damageType": "Sonic",
+      "availability": [
+        "Restricted",
+        "Rare"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Targeting Blaster Rifle",
+      "category": "Rifles",
+      "source": "Unknown Regions",
+      "size": "Medium",
+      "cost": 1000,
+      "damage": "3d6 or 3d8",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 4,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Stealth Blaster Carbine",
+      "category": "Rifles",
+      "source": "Dawn of Defiance",
+      "size": "Medium",
+      "cost": 3500,
+      "damage": "3d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 5,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Black-Powder Rifle",
+      "category": "Rifles",
+      "source": "Homebrew",
+      "size": "Medium",
+      "cost": 250,
+      "damage": "2d6",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 4,
+      "damageType": "Piercing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "HB-9 Blaster Rifle",
+      "category": "Rifles",
+      "source": "Homebrew",
+      "size": "Large",
+      "cost": 1200,
+      "damage": "2d8",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 6.5,
+      "damageType": "Energy",
+      "availability": [
+        "Licensed",
+        "Rare"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Krykna Rifle",
+      "category": "Rifles",
+      "source": "Homebrew",
+      "size": "Large",
+      "cost": 5000,
+      "damage": "3d10",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 10,
+      "damageType": "Bludgeoning and Piercing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Wawaatt Arms Slugthrower Rifle",
+      "category": "Rifles",
+      "source": "Homebrew",
+      "size": "Large",
+      "cost": 500,
+      "damage": "3d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 6.5,
+      "damageType": "Piercing",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "WESTAR-M5 Blaster Rifle",
+      "category": "Rifles",
+      "source": "Homebrew",
+      "size": "Large",
+      "cost": 1900,
+      "damage": "3d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S, A",
+      "weight": 5,
+      "damageType": "Energy",
+      "availability": [
+        "Military",
+        "Rare"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "X-1 Disruptor Rifle",
+      "category": "Rifles",
+      "source": "Homebrew",
+      "size": "Large",
+      "cost": 4500,
+      "damage": "3d10",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 8.5,
+      "damageType": "Energy",
+      "availability": [
+        "Illegal",
+        "Rare"
+      ],
+      "proficiency": "Rifles",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Frag Grenade",
+      "category": "Grenades",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Tiny",
+      "cost": 200,
+      "damage": "4d6",
+      "stunSetting": "NO",
+      "weight": 0.5,
+      "damageType": "Slashing",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX",
+      "benefit": "Area attack; thrown weapon."
+    },
+    {
+      "type": "Weapon",
+      "name": "Ion Grenade",
+      "category": "Grenades",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Tiny",
+      "cost": 250,
+      "damage": "4d6 (Ion)",
+      "stunSetting": "NO",
+      "weight": 0.5,
+      "damageType": "Energy (Ion)",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Stun Grenade",
+      "category": "Grenades",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Tiny",
+      "cost": 250,
+      "damage": "-",
+      "stunSetting": "YES (Only, 4d6)",
+      "weight": 0.5,
+      "damageType": "Energy (Stun)",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX",
+      "benefit": "Stun only; area attack; thrown weapon."
+    },
+    {
+      "type": "Weapon",
+      "name": "Thermal Detonator",
+      "category": "Grenades",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Tiny",
+      "cost": 2000,
+      "damage": "8d6",
+      "stunSetting": "NO",
+      "weight": 1,
+      "damageType": "Energy",
+      "availability": [
+        "Illegal"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX",
+      "benefit": "Area attack; thrown weapon."
+    },
+    {
+      "type": "Weapon",
+      "name": "Adhesive Grenade",
+      "category": "Grenades",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Tiny",
+      "cost": 200,
+      "damage": "-",
+      "stunSetting": "NO",
+      "weight": 0.5,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "CryoBan Grenade",
+      "category": "Grenades",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Tiny",
+      "cost": 500,
+      "damage": "3d6",
+      "stunSetting": "NO",
+      "weight": 0.5,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Remote Grenade",
+      "category": "Grenades",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Tiny",
+      "cost": 300,
+      "damage": "4d6",
+      "stunSetting": "NO",
+      "weight": 1,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "EMP Grenade",
+      "category": "Grenades",
+      "source": "Clone Wars Campaign Guide",
+      "size": "Small",
+      "cost": 500,
+      "damage": "3d6 (Ion)",
+      "stunSetting": "NO",
+      "weight": 0.5,
+      "damageType": "Energy (Ion)",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Flash Canister",
+      "category": "Grenades",
+      "source": "Jedi Academy Training Manual",
+      "size": "Tiny",
+      "cost": 100,
+      "damage": "Special",
+      "stunSetting": "NO",
+      "weight": 0.5,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Concussion Grenade",
+      "category": "Grenades",
+      "source": "Rebellion Era Campaign Guide",
+      "size": "Tiny",
+      "cost": 400,
+      "damage": "8d6",
+      "stunSetting": "NO",
+      "weight": 0.5,
+      "damageType": "Bludgeoning",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Gas Grenade",
+      "category": "Grenades",
+      "source": "Rebellion Era Campaign Guide",
+      "size": "Tiny",
+      "cost": 250,
+      "damage": "-",
+      "stunSetting": "NO",
+      "weight": 0.5,
+      "damageType": "None",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Radiation Grenade",
+      "category": "Grenades",
+      "source": "Galaxy at War",
+      "size": "Tiny",
+      "cost": 500,
+      "damage": "3d8",
+      "stunSetting": "NO",
+      "weight": 0.5,
+      "damageType": "Energy",
+      "availability": [
+        "Illegal"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Smoke Grenade",
+      "category": "Grenades",
+      "source": "Galaxy at War",
+      "size": "Tiny",
+      "cost": 100,
+      "damage": "-",
+      "stunSetting": "-",
+      "weight": 0.5,
+      "damageType": "None",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Pulse Grenade",
+      "category": "Grenades",
+      "source": "Homebrew",
+      "size": "Small",
+      "cost": 1200,
+      "damage": "4d6",
+      "stunSetting": "NO",
+      "weight": 1,
+      "damageType": "Ion",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Bayonet",
+      "category": "Simple Weapons (Melee)",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Medium",
+      "cost": 50,
+      "damage": "1d8",
+      "stunSetting": "NO",
+      "weight": 1,
+      "damageType": "Piercing",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Club/Baton",
+      "category": "Simple Weapons (Melee)",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Small",
+      "cost": 15,
+      "damage": "1d6",
+      "stunSetting": "NO",
+      "weight": 0.5,
+      "damageType": "Bludgeoning",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Combat Gloves",
+      "category": "Simple Weapons (Melee)",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Special",
+      "cost": null,
+      "costText": "Special",
+      "damage": "+1",
+      "stunSetting": "NO",
+      "weight": null,
+      "weightText": "Special",
+      "damageType": "Bludgeoning",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Knife",
+      "category": "Simple Weapons (Melee)",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Tiny",
+      "cost": 25,
+      "damage": "1d4",
+      "stunSetting": "NO",
+      "weight": 1,
+      "damageType": "Slashing or Piercing",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR",
+      "benefit": "Can be thrown."
+    },
+    {
+      "type": "Weapon",
+      "name": "Mace",
+      "category": "Simple Weapons (Melee)",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Medium",
+      "cost": 50,
+      "damage": "1d8",
+      "stunSetting": "NO",
+      "weight": 2.5,
+      "damageType": "Bludgeoning",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Quarterstaff",
+      "category": "Simple Weapons (Melee)",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Large",
+      "cost": 65,
+      "damage": "1d6/1d6",
+      "stunSetting": "NO",
+      "weight": 1.8,
+      "damageType": "Bludgeoning",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Spear",
+      "category": "Simple Weapons (Melee)",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Medium",
+      "cost": 60,
+      "damage": "1d8",
+      "stunSetting": "NO",
+      "weight": 1.5,
+      "damageType": "Piercing",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR",
+      "benefit": "Can be thrown."
+    },
+    {
+      "type": "Weapon",
+      "name": "Stun Baton",
+      "category": "Simple Weapons (Melee)",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Small",
+      "cost": 15,
+      "damage": "1d6",
+      "stunSetting": "YES (2d6)",
+      "weight": 0.5,
+      "damageType": "Bludgeoning or Energy (Stun)",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR",
+      "benefit": "Stun setting deals 2d6."
+    },
+    {
+      "type": "Weapon",
+      "name": "Datadagger",
+      "category": "Simple Weapons (Melee)",
+      "source": "Threats of the Galaxy",
+      "size": "Tiny",
+      "cost": 500,
+      "damage": "1d4",
+      "stunSetting": "NO",
+      "weight": 0.1,
+      "damageType": "Piercing",
+      "availability": [
+        "Illegal"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Riot Shield",
+      "category": "Simple Weapons (Melee)",
+      "source": "Threats of the Galaxy",
+      "size": "Medium",
+      "cost": 500,
+      "damage": "1d6",
+      "stunSetting": "YES (2d6)",
+      "weight": 6,
+      "damageType": "Bludgeoning or Energy (Stun)",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Sith Sword",
+      "category": "Simple Weapons (Melee)",
+      "source": "Threats of the Galaxy",
+      "size": "Medium",
+      "cost": 3000,
+      "damage": "1d8",
+      "stunSetting": "NO",
+      "weight": 3,
+      "damageType": "Slashing or Piercing",
+      "availability": [
+        "Illegal",
+        "Rare"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Dire Sword",
+      "category": "Simple Weapons (Melee)",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Large",
+      "cost": 100,
+      "damage": "1d10",
+      "stunSetting": "NO",
+      "weight": 4,
+      "damageType": "Slashing or Piercing",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Double-Bladed Sword",
+      "category": "Simple Weapons (Melee)",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Large",
+      "cost": 120,
+      "damage": "1d6/1d6",
+      "stunSetting": "NO",
+      "weight": 2,
+      "damageType": "Slashing or Piercing",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Mythosaur Axe",
+      "category": "Simple Weapons (Melee)",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Large",
+      "cost": 1000,
+      "damage": "1d12",
+      "stunSetting": "NO",
+      "weight": 10,
+      "damageType": "Slashing",
+      "availability": [
+        "Restricted",
+        "Rare"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Short Sword",
+      "category": "Simple Weapons (Melee)",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Small",
+      "cost": 40,
+      "damage": "1d6",
+      "stunSetting": "NO",
+      "weight": 1.5,
+      "damageType": "Slashing or Piercing",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Stunning Gauntlet",
+      "category": "Simple Weapons (Melee)",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Special",
+      "cost": null,
+      "costText": "Special",
+      "damage": "-",
+      "stunSetting": "+1 (ONLY)",
+      "weight": null,
+      "weightText": "Special",
+      "damageType": "Energy (Stun)",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "War Sword",
+      "category": "Simple Weapons (Melee)",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Medium",
+      "cost": 50,
+      "damage": "1d8",
+      "stunSetting": "NO",
+      "weight": 2,
+      "damageType": "Slashing or Piercing",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Snap Baton",
+      "category": "Simple Weapons (Melee)",
+      "source": "Clone Wars Campaign Guide",
+      "size": "Small",
+      "cost": 100,
+      "damage": "2d4",
+      "stunSetting": "YES",
+      "weight": 1,
+      "damageType": "Bludgeoning",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Wan-Shen",
+      "category": "Simple Weapons (Melee)",
+      "source": "Jedi Academy Training Manual",
+      "size": "Large",
+      "cost": 1000,
+      "damage": "2d6/2d6",
+      "stunSetting": "NO",
+      "weight": 2,
+      "damageType": "Slashing and Bludgeoning",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Axe",
+      "category": "Simple Weapons (Melee)",
+      "source": "Rebellion Era Campaign Guide",
+      "size": "Medium",
+      "cost": 35,
+      "damage": "1d8",
+      "stunSetting": "NO",
+      "weight": 2,
+      "damageType": "Slashing",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Gaderffii",
+      "category": "Simple Weapons (Melee)",
+      "source": "Rebellion Era Campaign Guide",
+      "size": "Large",
+      "cost": 60,
+      "damage": "2d4/2d4",
+      "stunSetting": "NO",
+      "weight": 5,
+      "damageType": "Bludgeoning and Slashing",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Entrenching Tool",
+      "category": "Simple Weapons (Melee)",
+      "source": "Galaxy at War",
+      "size": "Small",
+      "cost": 50,
+      "damage": "1d6",
+      "stunSetting": "NO",
+      "weight": 1,
+      "damageType": "Slashing or Piercing",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Fire Blade",
+      "category": "Simple Weapons (Melee)",
+      "source": "Galaxy at War",
+      "size": "Small",
+      "cost": 200,
+      "damage": "2d4",
+      "stunSetting": "NO",
+      "weight": 1,
+      "damageType": "Energy and Slashing",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Shockboxing Gloves",
+      "category": "Simple Weapons (Melee)",
+      "source": "Galaxy at War",
+      "size": "Special",
+      "cost": null,
+      "costText": "Special",
+      "damage": "+1",
+      "stunSetting": "YES",
+      "weight": null,
+      "weightText": "Special",
+      "damageType": "Bludgeoning and Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Contact Stunner",
+      "category": "Simple Weapons (Melee)",
+      "source": "Unknown Regions",
+      "size": "Small",
+      "cost": 700,
+      "damage": "1d4",
+      "stunSetting": "YES (2d8)",
+      "weight": 1.1,
+      "damageType": "Bludgeoning or Energy",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Survival Knife",
+      "category": "Simple Weapons (Melee)",
+      "source": "Unknown Regions",
+      "size": "Small",
+      "cost": 100,
+      "damage": "1d6",
+      "stunSetting": "NO",
+      "weight": 1.4,
+      "damageType": "Slashing",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Gamorrean Warmace",
+      "category": "Simple Weapons (Melee)",
+      "source": "Homebrew",
+      "size": "Large",
+      "cost": 100,
+      "damage": "1d10",
+      "stunSetting": "NO",
+      "weight": 9,
+      "damageType": "Bludgeoning or Piercing",
+      "availability": [
+        "Licensed",
+        "Rare"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Hook Blade",
+      "category": "Simple Weapons (Melee)",
+      "source": "Homebrew",
+      "size": "Tiny",
+      "cost": 500,
+      "damage": "1d4",
+      "stunSetting": "NO",
+      "weight": 1,
+      "damageType": "Slashing",
+      "availability": [
+        "Restricted",
+        "Rare"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Ionizing Gauntlet",
+      "category": "Simple Weapons (Melee)",
+      "source": "Homebrew",
+      "size": "Special",
+      "cost": null,
+      "costText": "Special",
+      "damage": "+1 (Ion)",
+      "stunSetting": "NO",
+      "weight": null,
+      "weightText": "Special",
+      "damageType": "Energy (Ion)",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Rope Spike",
+      "category": "Simple Weapons (Melee)",
+      "source": "Homebrew",
+      "size": "Small",
+      "cost": 200,
+      "damage": "1d6",
+      "stunSetting": "NO",
+      "weight": 0.5,
+      "damageType": "Slashing and Piercing",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Slaver Blade",
+      "category": "Simple Weapons (Melee)",
+      "source": "Homebrew",
+      "size": "Medium",
+      "cost": 175,
+      "damage": "1d10",
+      "stunSetting": "NO",
+      "weight": 4,
+      "damageType": "Slashing",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Spiked Flail",
+      "category": "Simple Weapons (Melee)",
+      "source": "Homebrew",
+      "size": "Medium",
+      "cost": 80,
+      "damage": "1d8",
+      "stunSetting": "NO",
+      "weight": 2.5,
+      "damageType": "Bludgeoning and Piercing",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Throwing Knife",
+      "category": "Simple Weapons (Melee)",
+      "source": "Homebrew",
+      "size": "Tiny",
+      "cost": 75,
+      "damage": "1d4",
+      "stunSetting": "NO",
+      "weight": 0.8,
+      "damageType": "Piercing",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Bow",
+      "category": "Simple Weapons (Ranged)",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Medium",
+      "cost": 300,
+      "damage": "1d6",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 1.4,
+      "damageType": "Piercing",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Energy Ball",
+      "category": "Simple Weapons (Ranged)",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Tiny",
+      "cost": 20,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 0.25,
+      "damageType": "Energy",
+      "availability": [
+        "Licensed",
+        "Rare"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Net",
+      "category": "Simple Weapons (Ranged)",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Large",
+      "cost": 25,
+      "damage": "-",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 4.5,
+      "damageType": "None",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Sling",
+      "category": "Simple Weapons (Ranged)",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Small",
+      "cost": 35,
+      "damage": "1d4",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 0.3,
+      "damageType": "Bludgeoning",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Saberdart Launcher",
+      "category": "Simple Weapons (Ranged)",
+      "source": "Threats of the Galaxy",
+      "size": "Tiny",
+      "cost": null,
+      "damage": "1d4",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": null,
+      "damageType": "Piercing",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Battering Ram",
+      "category": "Simple Weapons (Ranged)",
+      "source": "Threats of the Galaxy",
+      "size": "Large",
+      "cost": 3500,
+      "damage": "5d10",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 10,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Razor Bug",
+      "category": "Simple Weapons (Ranged)",
+      "source": "Legacy Era Campaign Guide",
+      "size": "Small",
+      "cost": 800,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 0.5,
+      "damageType": "Slashing",
+      "availability": [
+        "Illegal",
+        "Rare"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Thud Bug",
+      "category": "Simple Weapons (Ranged)",
+      "source": "Legacy Era Campaign Guide",
+      "size": "Small",
+      "cost": 800,
+      "damage": "2d8",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 0.5,
+      "damageType": "Bludgeoning",
+      "availability": [
+        "Illegal",
+        "Rare"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Repeating Crossbow",
+      "category": "Simple Weapons (Ranged)",
+      "source": "Galaxy at War",
+      "size": "Medium",
+      "cost": 400,
+      "damage": "1d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 1.2,
+      "damageType": "Piercing",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Targeting Laser",
+      "category": "Simple Weapons (Ranged)",
+      "source": "Galaxy at War",
+      "size": "Tiny",
+      "cost": 50,
+      "damage": "-",
+      "stunSetting": "-",
+      "rateOfFire": "S",
+      "weight": 0.1,
+      "damageType": "Energy",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Darter²",
+      "category": "Simple Weapons (Ranged)",
+      "source": "Galaxy of Intrigue",
+      "size": "Medium",
+      "cost": 150,
+      "damage": "1",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 3,
+      "damageType": "Piercing",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Crossbow",
+      "category": "Simple Weapons (Ranged)",
+      "source": "Unknown Regions",
+      "size": "Medium",
+      "cost": 300,
+      "damage": "1d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 1.8,
+      "damageType": "Piercing",
+      "availability": [],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Pulley Bow",
+      "category": "Simple Weapons (Ranged)",
+      "source": "Homebrew",
+      "size": "Large",
+      "cost": 2000,
+      "damage": "1d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 2,
+      "damageType": "Piercing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Simple Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Atlatl",
+      "category": "Exotic Weapons (Melee)",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Medium",
+      "cost": 50,
+      "damage": "2d4",
+      "stunSetting": "NO",
+      "weight": 1.5,
+      "damageType": "Bludgeoning",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Amphistaff",
+      "category": "Exotic Weapons (Melee)",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Large",
+      "cost": null,
+      "damage": "1d6/1d6 or 1d8 or 1d4",
+      "stunSetting": "NO",
+      "weight": 2,
+      "damageType": "Bludgeoning or Piercing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Cesta",
+      "category": "Exotic Weapons (Melee)",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Large",
+      "cost": 100,
+      "damage": "2d4",
+      "stunSetting": "NO",
+      "weight": 1.8,
+      "damageType": "Bludgeoning",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Arg'garok",
+      "category": "Exotic Weapons (Melee)",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Large",
+      "cost": 150,
+      "damage": "2d12",
+      "stunSetting": "NO",
+      "weight": 2,
+      "damageType": "Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Fira",
+      "category": "Exotic Weapons (Melee)",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Medium",
+      "cost": 100,
+      "damage": "1d8",
+      "stunSetting": "NO",
+      "weight": 2,
+      "damageType": "Slashing or Piercing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Shyarn",
+      "category": "Exotic Weapons (Melee)",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Tiny",
+      "cost": 40,
+      "damage": "3d4",
+      "stunSetting": "NO",
+      "weight": 1,
+      "damageType": "Slashing or Piercing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Zhaboka",
+      "category": "Exotic Weapons (Melee)",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Large",
+      "cost": 165,
+      "damage": "2d6/2d6",
+      "stunSetting": "NO",
+      "weight": 2,
+      "damageType": "Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Felucian Skullblade",
+      "category": "Exotic Weapons (Melee)",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Small",
+      "cost": 1500,
+      "damage": "2d6",
+      "stunSetting": "NO",
+      "weight": 0.5,
+      "damageType": "Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Neuronic Whip",
+      "category": "Exotic Weapons (Melee)",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Medium",
+      "cost": 500,
+      "damage": "-",
+      "stunSetting": "YES (Only, 2d8)",
+      "weight": 0.5,
+      "damageType": "Bludgeoning and Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Ryyk Blade",
+      "category": "Exotic Weapons (Melee)",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Medium",
+      "cost": 500,
+      "damage": "2d10",
+      "stunSetting": "NO",
+      "weight": 1.5,
+      "damageType": "Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Garrote",
+      "category": "Exotic Weapons (Melee)",
+      "source": "Clone Wars Campaign Guide",
+      "size": "Small",
+      "cost": 50,
+      "damage": "1d6",
+      "stunSetting": "NO",
+      "weight": 0.5,
+      "damageType": "Slashing",
+      "availability": [],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Tehk'la Blade",
+      "category": "Exotic Weapons (Melee)",
+      "source": "Legacy Era Campaign Guide",
+      "size": "Tiny",
+      "cost": 8500,
+      "damage": "2d6",
+      "stunSetting": "NO",
+      "weight": 0.5,
+      "damageType": "Piercing and Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Darkstick",
+      "category": "Exotic Weapons (Melee)",
+      "source": "Galaxy at War",
+      "size": "Small",
+      "cost": 1000,
+      "damage": "1d6 or 2d8",
+      "stunSetting": "NO",
+      "weight": 1.5,
+      "damageType": "Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Blastsword",
+      "category": "Exotic Weapons (Melee)",
+      "source": "Unknown Regions",
+      "size": "Medium",
+      "cost": 600,
+      "damage": "3d6",
+      "stunSetting": "NO",
+      "weight": 2.1,
+      "damageType": "Energy",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Vibro-Saw",
+      "category": "Exotic Weapons (Melee)",
+      "source": "Unknown Regions",
+      "size": "Large",
+      "cost": 400,
+      "damage": "2d10",
+      "stunSetting": "NO",
+      "weight": 10,
+      "damageType": "Slashing",
+      "availability": [
+        "Licensed"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Cortosis Staff",
+      "category": "Exotic Weapons (Melee)",
+      "source": "Homebrew",
+      "size": "Large",
+      "cost": 12000,
+      "damage": "1d8 / 1d6",
+      "stunSetting": "NO",
+      "weight": 4,
+      "damageType": "Energy and Slashing or Bludgeoning",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Wingblade",
+      "category": "Exotic Weapons (Melee)",
+      "source": "Homebrew",
+      "size": "Medium",
+      "cost": 500,
+      "damage": "2d10",
+      "stunSetting": "NO",
+      "weight": 2,
+      "damageType": "Slashing or Piercing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "STR"
+    },
+    {
+      "type": "Weapon",
+      "name": "Flamethrower",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Medium",
+      "cost": 1000,
+      "damage": "3d6",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 7,
+      "damageType": "Fire",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Bowcaster",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Saga Edition Core Rulebook",
+      "size": "Large",
+      "cost": 1500,
+      "damage": "3d10",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 8,
+      "damageType": "Energy and Piercing",
+      "availability": [
+        "Licensed",
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Aurial Blaster",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Medium",
+      "cost": 2500,
+      "damage": "3d6",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 1,
+      "damageType": "Sonic",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Massassi Lanvarok",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Large",
+      "cost": 250,
+      "damage": "3d4 or 1d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 9.8,
+      "damageType": "Bludgeoning",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Sith Lanvarok",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "size": "Medium",
+      "cost": 4000,
+      "damage": "3d4",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 5.8,
+      "damageType": "Bludgeoning",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "CR-1 Blast Cannon",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Large",
+      "cost": 2000,
+      "damage": "3d8 (Special)",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 6,
+      "damageType": "Energy",
+      "availability": [
+        "Military"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Deck Sweeper",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Large",
+      "cost": 5000,
+      "damage": "-",
+      "stunSetting": "ONLY (3d6)",
+      "rateOfFire": "S",
+      "weight": 4.5,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Neural Inhibitor",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Medium",
+      "cost": 4200,
+      "damage": "1d6",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 1,
+      "damageType": "Piercing",
+      "availability": [
+        "Illegal"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Pulse Rifle",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Force Unleashed Campaign Guide",
+      "size": "Medium",
+      "cost": 5000,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 2.5,
+      "damageType": "Energy",
+      "availability": [
+        "Illegal"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Wrist Rocket Launcher",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Clone Wars Campaign Guide",
+      "size": "Small",
+      "cost": 2500,
+      "damage": "Varies",
+      "stunSetting": "Varies",
+      "rateOfFire": "S",
+      "weight": 1,
+      "damageType": "Varies",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Concealed Dart Launcher",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Legacy Era Campaign Guide",
+      "size": "Small",
+      "cost": 1900,
+      "damage": "-",
+      "stunSetting": "3d8",
+      "rateOfFire": "S",
+      "weight": 0.5,
+      "damageType": "Piercing",
+      "availability": [
+        "Illegal"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Discblade",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Jedi Academy Training Manual",
+      "size": "Small",
+      "cost": 2000,
+      "damage": "2d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 1.25,
+      "damageType": "Slashing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Siang Lance",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Rebellion Era Campaign Guide",
+      "size": "Medium",
+      "cost": 2000,
+      "damage": "3d8",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 4,
+      "damageType": "Energy",
+      "availability": [
+        "Illegal",
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Magna Caster",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Unknown Regions",
+      "size": "Medium",
+      "cost": 2000,
+      "damage": "3d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 4,
+      "damageType": "Piercing",
+      "availability": [
+        "Restricted"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Squib Tensor Rifle",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Unknown Regions",
+      "size": "Medium",
+      "cost": 10000,
+      "damage": "3d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 7.2,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted",
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Verpine Shattergun",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Unknown Regions",
+      "size": "Medium",
+      "cost": 15000,
+      "damage": "3d10",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 1,
+      "damageType": "Energy",
+      "availability": [
+        "Illegal",
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Blast Cannon",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Unknown Regions",
+      "size": "Large",
+      "cost": 2000,
+      "damage": "3d8 (Special)",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 6,
+      "damageType": "Energy",
+      "availability": [
+        "Military",
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Bo-Rifle",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Homebrew",
+      "size": "Medium",
+      "cost": 5000,
+      "damage": "2d6/2d6 or 3d8",
+      "stunSetting": "YES",
+      "rateOfFire": "S",
+      "weight": 8,
+      "damageType": "Energy",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Energy Bow",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Homebrew",
+      "size": "Medium",
+      "cost": 2000,
+      "damage": "3d8",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 4,
+      "damageType": "Energy and Piercing",
+      "availability": [
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    },
+    {
+      "type": "Weapon",
+      "name": "Wawaatt Arms Long-Gun",
+      "category": "Exotic Weapons (Ranged)",
+      "source": "Homebrew",
+      "size": "Large",
+      "cost": 2000,
+      "damage": "3d12",
+      "stunSetting": "NO",
+      "rateOfFire": "S",
+      "weight": 7,
+      "damageType": "Energy",
+      "availability": [
+        "Restricted",
+        "Rare"
+      ],
+      "proficiency": "Exotic Weapons",
+      "attackAbility": "DEX"
+    }
+  ]
+}

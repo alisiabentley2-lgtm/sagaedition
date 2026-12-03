@@ -1,0 +1,1338 @@
+{
+  "format": "Saga Edition equipment catalog",
+  "version": 1,
+  "source": "Saga Edition armor repository XML export",
+  "entries": [
+    {
+      "type": "Armor",
+      "name": "Armored Flight Suit",
+      "category": "Light",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 4000,
+      "armorBonus": 5,
+      "equipmentBonus": 2,
+      "maxDexBonus": 3,
+      "weight": 10,
+      "availability": [
+        "Licensed"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Blast Helmet and Vest",
+      "category": "Light",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 500,
+      "armorBonus": 2,
+      "equipmentBonus": 0,
+      "maxDexBonus": 5,
+      "weight": 3,
+      "availability": [],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Combat Jumpsuit",
+      "category": "Light",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 1500,
+      "armorBonus": 4,
+      "equipmentBonus": 0,
+      "maxDexBonus": 4,
+      "weight": 8,
+      "availability": [
+        "Licensed"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Padded Flight Suit",
+      "category": "Light",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 2000,
+      "armorBonus": 3,
+      "equipmentBonus": 1,
+      "maxDexBonus": 4,
+      "weight": 5,
+      "availability": [],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Stormtrooper Armor",
+      "category": "Light",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 8000,
+      "armorBonus": 6,
+      "equipmentBonus": 2,
+      "maxDexBonus": 3,
+      "weight": 10,
+      "availability": [
+        "Military",
+        "Rare"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Vonduun Crabshell",
+      "category": "Light",
+      "source": "Saga Edition Core Rulebook",
+      "cost": null,
+      "armorBonus": 5,
+      "equipmentBonus": 5,
+      "maxDexBonus": 4,
+      "weight": 5,
+      "availability": [
+        "Rare"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Energy Shields, Light",
+      "category": "Light",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": null,
+      "costText": "Varies",
+      "armorBonus": null,
+      "equipmentBonus": 0,
+      "maxDexBonus": 4,
+      "weight": 1,
+      "availability": [],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)",
+      "benefit": "Cost varies."
+    },
+    {
+      "type": "Armor",
+      "name": "Fiber Armor",
+      "category": "Light",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 3000,
+      "armorBonus": 4,
+      "equipmentBonus": 1,
+      "maxDexBonus": 2,
+      "weight": 10,
+      "availability": [
+        "Licensed"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Light Battle Armor",
+      "category": "Light",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 3500,
+      "armorBonus": 5,
+      "equipmentBonus": 2,
+      "maxDexBonus": 3,
+      "weight": 10,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Light Powered Battle Armor",
+      "category": "Light",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 6500,
+      "armorBonus": 4,
+      "equipmentBonus": 2,
+      "maxDexBonus": 3,
+      "weight": 12,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Mandalorian Combat Suit",
+      "category": "Light",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": null,
+      "armorBonus": 4,
+      "equipmentBonus": 1,
+      "maxDexBonus": 5,
+      "weight": 8,
+      "availability": [
+        "Military",
+        "Rare"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Neo-Crusader Light Armor",
+      "category": "Light",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": null,
+      "armorBonus": 6,
+      "equipmentBonus": 2,
+      "maxDexBonus": 3,
+      "weight": 42,
+      "availability": [
+        "Rare"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Republic Light Armor",
+      "category": "Light",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": null,
+      "armorBonus": 4,
+      "equipmentBonus": 1,
+      "maxDexBonus": 3,
+      "weight": 7,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Half-Vest",
+      "category": "Light",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 250,
+      "armorBonus": 1,
+      "equipmentBonus": 0,
+      "maxDexBonus": 5,
+      "weight": 2,
+      "availability": [
+        "Restricted"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Light Beskar'gam",
+      "category": "Light",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 33500,
+      "armorBonus": 5,
+      "equipmentBonus": 2,
+      "maxDexBonus": 3,
+      "weight": 10,
+      "availability": [
+        "Licensed",
+        "Rare"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Shadowsuit",
+      "category": "Light",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 600,
+      "armorBonus": 1,
+      "equipmentBonus": 1,
+      "maxDexBonus": 5,
+      "weight": 2,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Thinsuit",
+      "category": "Light",
+      "source": "Clone Wars Campaign Guide",
+      "cost": 900,
+      "armorBonus": null,
+      "equipmentBonus": 0,
+      "maxDexBonus": 6,
+      "weight": 1,
+      "availability": [],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Tracker Utility Vest",
+      "category": "Light",
+      "source": "Clone Wars Campaign Guide",
+      "cost": 300,
+      "armorBonus": 1,
+      "equipmentBonus": 0,
+      "maxDexBonus": 5,
+      "weight": 0.5,
+      "availability": [],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Galactic Alliance Armor",
+      "category": "Light",
+      "source": "Legacy Era Campaign Guide",
+      "cost": 6000,
+      "armorBonus": 4,
+      "equipmentBonus": 1,
+      "maxDexBonus": 3,
+      "weight": 9,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Blinding Helmet",
+      "category": "Light",
+      "source": "Jedi Academy Training Manual",
+      "cost": 200,
+      "armorBonus": 0,
+      "equipmentBonus": 0,
+      "maxDexBonus": null,
+      "weight": 2,
+      "availability": [
+        "Rare"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Light Dark Armor",
+      "category": "Light",
+      "source": "Jedi Academy Training Manual",
+      "cost": 10000,
+      "armorBonus": 4,
+      "equipmentBonus": 3,
+      "maxDexBonus": 3,
+      "weight": 10,
+      "availability": [
+        "Rare"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Light Jedi Battle Armor",
+      "category": "Light",
+      "source": "Jedi Academy Training Manual",
+      "cost": 4000,
+      "armorBonus": 3,
+      "equipmentBonus": 3,
+      "maxDexBonus": 4,
+      "weight": 6,
+      "availability": [
+        "Rare"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "KZZ Riot Armor",
+      "category": "Light",
+      "source": "Rebellion Era Campaign Guide",
+      "cost": 2500,
+      "armorBonus": 2,
+      "equipmentBonus": 2,
+      "maxDexBonus": 5,
+      "weight": 6,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Seatrooper Armor",
+      "category": "Light",
+      "source": "Rebellion Era Campaign Guide",
+      "cost": 6750,
+      "armorBonus": 4,
+      "equipmentBonus": 2,
+      "maxDexBonus": 2,
+      "weight": 14,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Shield Gauntlet",
+      "category": "Light",
+      "source": "Rebellion Era Campaign Guide",
+      "cost": 1500,
+      "armorBonus": null,
+      "equipmentBonus": 0,
+      "maxDexBonus": null,
+      "weight": 1,
+      "availability": [
+        "Rare"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Marine Armor",
+      "category": "Light",
+      "source": "Galaxy at War",
+      "cost": 5000,
+      "armorBonus": 5,
+      "equipmentBonus": 2,
+      "maxDexBonus": 3,
+      "weight": 12,
+      "availability": [
+        "Restricted"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Microbe Armor",
+      "category": "Light",
+      "source": "Galaxy at War",
+      "cost": 4000,
+      "armorBonus": 2,
+      "equipmentBonus": 0,
+      "maxDexBonus": 3,
+      "weight": 6,
+      "availability": [
+        "Licensed"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Stun Cloak",
+      "category": "Light",
+      "source": "Galaxy at War",
+      "cost": 3500,
+      "armorBonus": 1,
+      "equipmentBonus": 0,
+      "maxDexBonus": 5,
+      "weight": 2,
+      "availability": [
+        "Licensed"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Light Pressure Suit",
+      "category": "Light",
+      "source": "Galaxy at War",
+      "cost": 4000,
+      "armorBonus": 5,
+      "equipmentBonus": 2,
+      "maxDexBonus": 3,
+      "weight": 10,
+      "availability": [
+        "Rare"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Clone Trooper Armor, Light",
+      "category": "Light",
+      "source": "Homebrew",
+      "cost": 6000,
+      "armorBonus": 3,
+      "equipmentBonus": 1,
+      "maxDexBonus": 4,
+      "weight": 6,
+      "availability": [
+        "Military",
+        "Rare"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Clone Trooper Armor, Phase I",
+      "category": "Light",
+      "source": "Homebrew",
+      "cost": 8000,
+      "armorBonus": 5,
+      "equipmentBonus": 2,
+      "maxDexBonus": 1,
+      "weight": 38,
+      "availability": [
+        "Military",
+        "Rare"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "ICE Trooper Armor",
+      "category": "Light",
+      "source": "Homebrew",
+      "cost": 5500,
+      "armorBonus": 3,
+      "equipmentBonus": 1,
+      "maxDexBonus": 5,
+      "weight": 7,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Mon Calamari Body Armor",
+      "category": "Light",
+      "source": "Homebrew",
+      "cost": 4000,
+      "armorBonus": 4,
+      "equipmentBonus": 0,
+      "maxDexBonus": 4,
+      "weight": 12,
+      "availability": [
+        "Rare"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Reinforced Leather Armor",
+      "category": "Light",
+      "source": "Homebrew",
+      "cost": 750,
+      "armorBonus": 3,
+      "equipmentBonus": 1,
+      "maxDexBonus": 2,
+      "weight": 4,
+      "availability": [],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Red Guard Armor",
+      "category": "Light",
+      "source": "Homebrew",
+      "cost": 16000,
+      "armorBonus": 6,
+      "equipmentBonus": 2,
+      "maxDexBonus": 4,
+      "weight": 16,
+      "availability": [
+        "Military",
+        "Rare"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Storm Commando Armor",
+      "category": "Light",
+      "source": "Homebrew",
+      "cost": 8500,
+      "armorBonus": 4,
+      "equipmentBonus": 2,
+      "maxDexBonus": 3,
+      "weight": 9,
+      "availability": [
+        "Military",
+        "Rare"
+      ],
+      "armorCheckPenalty": -2,
+      "speed6": 6,
+      "speed4": 4,
+      "proficiency": "Armor Proficiency (Light)"
+    },
+    {
+      "type": "Armor",
+      "name": "Battle Armor",
+      "category": "Medium",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 7000,
+      "armorBonus": 8,
+      "equipmentBonus": 2,
+      "maxDexBonus": 2,
+      "weight": 16,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Ceremonial Armor",
+      "category": "Medium",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 5000,
+      "armorBonus": 7,
+      "equipmentBonus": 0,
+      "maxDexBonus": 2,
+      "weight": 13,
+      "availability": [
+        "Restricted"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Corellian Powersuit",
+      "category": "Medium",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 10000,
+      "armorBonus": 7,
+      "equipmentBonus": 0,
+      "maxDexBonus": 3,
+      "weight": 20,
+      "availability": [
+        "Restricted"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Energy Shields, Medium",
+      "category": "Medium",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": null,
+      "costText": "Varies",
+      "armorBonus": null,
+      "equipmentBonus": 0,
+      "maxDexBonus": 3,
+      "weight": 1,
+      "availability": [],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)",
+      "benefit": "Cost varies."
+    },
+    {
+      "type": "Armor",
+      "name": "Mandalorian Battle Armor",
+      "category": "Medium",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": null,
+      "armorBonus": 8,
+      "equipmentBonus": 2,
+      "maxDexBonus": 2,
+      "weight": 18,
+      "availability": [
+        "Rare"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Mesh Armor",
+      "category": "Medium",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 6000,
+      "armorBonus": 6,
+      "equipmentBonus": 2,
+      "maxDexBonus": 2,
+      "weight": 13,
+      "availability": [
+        "Restricted"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Powered Battle Armor",
+      "category": "Medium",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 11000,
+      "armorBonus": 7,
+      "equipmentBonus": 2,
+      "maxDexBonus": 2,
+      "weight": 17,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Republic Combat Armor",
+      "category": "Medium",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": null,
+      "armorBonus": 6,
+      "equipmentBonus": 2,
+      "maxDexBonus": 2,
+      "weight": 14,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Weave Armor",
+      "category": "Medium",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 5000,
+      "armorBonus": 6,
+      "equipmentBonus": 2,
+      "maxDexBonus": 3,
+      "weight": 15,
+      "availability": [
+        "Restricted"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Medium Beskar'gam",
+      "category": "Medium",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 37000,
+      "armorBonus": 8,
+      "equipmentBonus": 2,
+      "maxDexBonus": 2,
+      "weight": 17,
+      "availability": [
+        "Restricted",
+        "Rare"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Model 210 Personal Armor",
+      "category": "Medium",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 16300,
+      "armorBonus": 7,
+      "equipmentBonus": 1,
+      "maxDexBonus": 3,
+      "weight": 17,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "AV-1S Scout Armor",
+      "category": "Medium",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 15000,
+      "armorBonus": 7,
+      "equipmentBonus": 2,
+      "maxDexBonus": 2,
+      "weight": 18,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Camo Armor",
+      "category": "Medium",
+      "source": "Clone Wars Campaign Guide",
+      "cost": 6000,
+      "armorBonus": 5,
+      "equipmentBonus": 0,
+      "maxDexBonus": 3,
+      "weight": 6,
+      "availability": [
+        "Restricted"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Cortosis Gauntlet",
+      "category": "Medium",
+      "source": "Legacy Era Campaign Guide",
+      "cost": 1500,
+      "armorBonus": null,
+      "equipmentBonus": 0,
+      "maxDexBonus": null,
+      "weight": 1,
+      "availability": [
+        "Rare"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Imperial Knight Armor",
+      "category": "Medium",
+      "source": "Legacy Era Campaign Guide",
+      "cost": 7000,
+      "armorBonus": 8,
+      "equipmentBonus": 2,
+      "maxDexBonus": 3,
+      "weight": 16,
+      "availability": [
+        "Rare"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Knighthunter Armor",
+      "category": "Medium",
+      "source": "Legacy Era Campaign Guide",
+      "cost": 6000,
+      "armorBonus": 7,
+      "equipmentBonus": 2,
+      "maxDexBonus": 3,
+      "weight": 13,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Dark Armor",
+      "category": "Medium",
+      "source": "Jedi Academy Training Manual",
+      "cost": 15000,
+      "armorBonus": 7,
+      "equipmentBonus": 4,
+      "maxDexBonus": 2,
+      "weight": 16,
+      "availability": [
+        "Rare"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Jedi Battle Armor",
+      "category": "Medium",
+      "source": "Jedi Academy Training Manual",
+      "cost": 6000,
+      "armorBonus": 5,
+      "equipmentBonus": 5,
+      "maxDexBonus": 3,
+      "weight": 12,
+      "availability": [
+        "Rare"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Biohazard Suit",
+      "category": "Medium",
+      "source": "Galaxy at War",
+      "cost": 4000,
+      "armorBonus": null,
+      "equipmentBonus": 3,
+      "maxDexBonus": 0,
+      "weight": 9,
+      "availability": [
+        "Licensed"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Camo Scout Armor",
+      "category": "Medium",
+      "source": "Galaxy at War",
+      "cost": 6000,
+      "armorBonus": 6,
+      "equipmentBonus": 2,
+      "maxDexBonus": 3,
+      "weight": 12,
+      "availability": [
+        "Licensed"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Katarn-Class Commando Armor",
+      "category": "Medium",
+      "source": "Galaxy at War",
+      "cost": 30000,
+      "armorBonus": 9,
+      "equipmentBonus": 4,
+      "maxDexBonus": 1,
+      "weight": 20,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "M1-10 Stalker Armor",
+      "category": "Medium",
+      "source": "Galaxy at War",
+      "cost": 7500,
+      "armorBonus": 7,
+      "equipmentBonus": 0,
+      "maxDexBonus": 3,
+      "weight": 10,
+      "availability": [
+        "Licensed"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Medium Pressure Suit",
+      "category": "Medium",
+      "source": "Galaxy at War",
+      "cost": 7000,
+      "armorBonus": 8,
+      "equipmentBonus": 2,
+      "maxDexBonus": 2,
+      "weight": 16,
+      "availability": [
+        "Rare"
+      ],
+      "armorCheckPenalty": -5,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Medium)"
+    },
+    {
+      "type": "Armor",
+      "name": "Armored Space Suit",
+      "category": "Heavy",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 12000,
+      "armorBonus": 9,
+      "equipmentBonus": 3,
+      "maxDexBonus": 1,
+      "weight": 35,
+      "availability": [
+        "Restricted"
+      ],
+      "armorCheckPenalty": -10,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Heavy)"
+    },
+    {
+      "type": "Armor",
+      "name": "Heavy Battle Armor",
+      "category": "Heavy",
+      "source": "Saga Edition Core Rulebook",
+      "cost": 15000,
+      "armorBonus": 10,
+      "equipmentBonus": 4,
+      "maxDexBonus": 1,
+      "weight": 30,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -10,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Heavy)"
+    },
+    {
+      "type": "Armor",
+      "name": "Energy Shields, Heavy",
+      "category": "Heavy",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": null,
+      "costText": "Varies",
+      "armorBonus": null,
+      "equipmentBonus": 0,
+      "maxDexBonus": 2,
+      "weight": 1,
+      "availability": [],
+      "armorCheckPenalty": -10,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Heavy)",
+      "benefit": "Cost varies."
+    },
+    {
+      "type": "Armor",
+      "name": "Heavy Powered Battle Armor",
+      "category": "Heavy",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 19000,
+      "armorBonus": 9,
+      "equipmentBonus": 4,
+      "maxDexBonus": 1,
+      "weight": 32,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -10,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Heavy)"
+    },
+    {
+      "type": "Armor",
+      "name": "Matrix Armor",
+      "category": "Heavy",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 9000,
+      "armorBonus": 9,
+      "equipmentBonus": 3,
+      "maxDexBonus": 1,
+      "weight": 25,
+      "availability": [
+        "Restricted"
+      ],
+      "armorCheckPenalty": -10,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Heavy)"
+    },
+    {
+      "type": "Armor",
+      "name": "Neo-Crusader Assault Armor",
+      "category": "Heavy",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": null,
+      "armorBonus": 10,
+      "equipmentBonus": 4,
+      "maxDexBonus": 1,
+      "weight": 65,
+      "availability": [
+        "Military",
+        "Rare"
+      ],
+      "armorCheckPenalty": -10,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Heavy)"
+    },
+    {
+      "type": "Armor",
+      "name": "Republic Heavy Armor",
+      "category": "Heavy",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": null,
+      "armorBonus": 8,
+      "equipmentBonus": 3,
+      "maxDexBonus": 1,
+      "weight": 26,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -10,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Heavy)"
+    },
+    {
+      "type": "Armor",
+      "name": "AV-1C Combat Armor",
+      "category": "Heavy",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 25000,
+      "armorBonus": 9,
+      "equipmentBonus": 4,
+      "maxDexBonus": 1,
+      "weight": 25,
+      "availability": [
+        "Restricted",
+        "Rare"
+      ],
+      "armorCheckPenalty": -10,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Heavy)"
+    },
+    {
+      "type": "Armor",
+      "name": "Heavy Beskar'gam",
+      "category": "Heavy",
+      "source": "Knights of the Old Republic Campaign Guide",
+      "cost": 45000,
+      "armorBonus": 10,
+      "equipmentBonus": 4,
+      "maxDexBonus": 1,
+      "weight": 32,
+      "availability": [
+        "Restricted",
+        "Rare"
+      ],
+      "armorCheckPenalty": -10,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Heavy)"
+    },
+    {
+      "type": "Armor",
+      "name": "Vacuum Pod",
+      "category": "Heavy",
+      "source": "Clone Wars Campaign Guide",
+      "cost": 15000,
+      "armorBonus": 4,
+      "equipmentBonus": 1,
+      "maxDexBonus": 0,
+      "weight": 35,
+      "availability": [],
+      "armorCheckPenalty": -10,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Heavy)"
+    },
+    {
+      "type": "Armor",
+      "name": "Venom Assault Armor",
+      "category": "Heavy",
+      "source": "Legacy Era Campaign Guide",
+      "cost": 17000,
+      "armorBonus": 10,
+      "equipmentBonus": 4,
+      "maxDexBonus": 1,
+      "weight": 38,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -10,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Heavy)"
+    },
+    {
+      "type": "Armor",
+      "name": "Heavy Dark Armor",
+      "category": "Heavy",
+      "source": "Jedi Academy Training Manual",
+      "cost": 25000,
+      "armorBonus": 8,
+      "equipmentBonus": 5,
+      "maxDexBonus": 1,
+      "weight": 30,
+      "availability": [
+        "Rare"
+      ],
+      "armorCheckPenalty": -10,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Heavy)"
+    },
+    {
+      "type": "Armor",
+      "name": "Orbalisk Armor",
+      "category": "Heavy",
+      "source": "Jedi Academy Training Manual",
+      "cost": null,
+      "armorBonus": 10,
+      "equipmentBonus": 2,
+      "maxDexBonus": 1,
+      "weight": 26,
+      "availability": [
+        "Rare"
+      ],
+      "armorCheckPenalty": -10,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Heavy)"
+    },
+    {
+      "type": "Armor",
+      "name": "Zero-Gravity Stormtrooper Armor",
+      "category": "Heavy",
+      "source": "Rebellion Era Campaign Guide",
+      "cost": 21000,
+      "armorBonus": 9,
+      "equipmentBonus": 3,
+      "maxDexBonus": 0,
+      "weight": 38,
+      "availability": [
+        "Military"
+      ],
+      "armorCheckPenalty": -10,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Heavy)"
+    },
+    {
+      "type": "Armor",
+      "name": "Heavy Pressure Suit",
+      "category": "Heavy",
+      "source": "Rebellion Era Campaign Guide",
+      "cost": 12000,
+      "armorBonus": 9,
+      "equipmentBonus": 3,
+      "maxDexBonus": 1,
+      "weight": 35,
+      "availability": [
+        "Rare"
+      ],
+      "armorCheckPenalty": -10,
+      "speed6": 4,
+      "speed4": 3,
+      "proficiency": "Armor Proficiency (Heavy)"
+    }
+  ]
+}

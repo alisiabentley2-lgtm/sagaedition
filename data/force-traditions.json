@@ -1,0 +1,346 @@
+{
+  "source": "https://swse.fandom.com/wiki/Force_traditions",
+  "license": "CC BY-SA 3.0",
+  "entries": [
+    {
+      "id": "the-jedi",
+      "name": "The Jedi",
+      "description": "Main Articles: The Jedi (The Old Republic Era), The Jedi (The Rise of the Empire Era), Jedi During The Dark Times (The Dark Times), The Jedi (The Legacy Era), Jedi Organizations There is no emotion; there is peace. There is no ignorance; there is knowledge. There is no passion; there is serenity. There is no death; there is The Force. -From The Jedi Code For centuries, the group of philosophers that would eventually become The Jedi contemplated the mysteries of the energy field known as The Force. Eventually, some of the group's members mastered The Force. After that, they dedicated themselves to using their newfound skills and powers for goo",
+      "membership": "Any character with the Force Sensitivity feat can become a member of The Jedi Order by being accepted as an apprentice by a Jedi Knight or Jedi Master.",
+      "masterLinkAvailable": true,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Jedi",
+      "contributor": "LilLiteralist",
+      "revisionId": "97834"
+    },
+    {
+      "id": "the-sith",
+      "name": "The Sith",
+      "description": "Main Articles: The Sith (The Old Republic Era), The Sith (The Legacy Era), Behind the Threat: The Sith Peace is a lie, there is only passion. Through passion, I gain strength. Through strength, I gain power. Through power, I gain victory. Through victory, my chains are broken. The Force shall free me. -From The Sith Code An ancient order of Force-users devoted to The Dark Side and determined to destroy The Jedi, The Sith have existed in many forms throughout the history of the galaxy. The original Sith were a Near-Human population on Korriban, subjected and ruled by outcast Dark Jedi several thousand years before the Battle of Yavin. The name",
+      "membership": "Any character with the Force Sensitivity feat can become a member of The Sith by being accepted as an apprentice by a Sith Lord. During The Rise of the Empire Era, there can only be one Sith Lord and one Sith Apprentice. Thus, the only way to join The Sith during this era is to wait (or arrange) for one of the two Sith to die.",
+      "masterLinkAvailable": true,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Sith",
+      "contributor": "Chellewalker",
+      "revisionId": "102675"
+    },
+    {
+      "id": "the-jensaarai",
+      "name": "The Jensaarai",
+      "description": "The Jensaarai sect of Force-users came into existence near the end of the Clone Wars and is relatively young compared to other Force Traditions. Founded by an Anzati Dark Jedi, Nikkos Tyris, The Jensaarai blend teachings of Jedi and Sith philosophy to form something altogether different. Unfortunately, a short time after Tyris and a band of rogue Jedi split off to form their movement, the Jedi Council dispatched several Jedi Knights to put an end to their rebellion. The Jedi accomplished their mission, killing Tyris and his comrades, but unknowingly leaving behind the families and students of the new Jensaarai Tradition. The surviving Jensaar",
+      "membership": "Any character with the Force Sensitivity feat can become a member of the Jensaarai Tradition by being accepted as an apprentice by a Force Adept or Force Disciple who is a member of The Jensaarai. In addition, any character with the Force Sensitivity feat who is native to the Suarbi System (during The Rise of the Empire Era and onward) is likely a member of The Jensaarai.",
+      "masterLinkAvailable": true,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Jensaarai",
+      "contributor": "LilLiteralist",
+      "revisionId": "97837"
+    },
+    {
+      "id": "the-witches-of-dathomir",
+      "name": "The Witches of Dathomir",
+      "description": "Native to the planet of Dathomir, The Witches of Dathomir were the first non-Jedi Force-users encountered by Luke Skywalker during his quest to rebuild The Jedi Order. Some 600 years before the Clone Wars, The Jedi Order banished a Jedi named Allya to the primitive planet of Dathomir. In exile, she founded her own sect of Force Adepts, selectively breeding with a group of exiled arms dealers, and within decades had created a Force-using society to rule. Though ruthless, Allya maintained a strict rule of law (even authoring a tome called the Book of Law for her followers to use as an example). After Allya's death, the society fragmented into s",
+      "membership": "Only female natives of Dathomir (from The Rise of the Empire Era onward) with the Force Sensitivity feat can be members of The Witches of Dathomir.",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Witches_of_Dathomir",
+      "contributor": "LilLiteralist",
+      "revisionId": "98050"
+    },
+    {
+      "id": "the-jal-shey",
+      "name": "The Jal Shey",
+      "description": "The Jal Shey is one of the oldest known Force Traditions, and one of the most wide-ranging. Unlike other Force Traditions, the Jal Shey study The Force from an intellectual, scientific point of view, rather than a spiritual journey. The Jal Shey are regarded as effective and sincere diplomats, on par with the greatest Jedi negotiators. Unlike the Jedi, the Jal Shey spend less effort on physical pursuits, even when The Force is involved. But their understanding of The Force is considerable, enabling them to create items that improve their abilities simply by wearing them. Force-users from other Force Traditions are able to imbue The Force into",
+      "membership": "Any character who has the Force Sensitivity feat can become a member of The Jal Shey by being accepted as an apprentice by a Force Adept or Force Disciple who is already a member of this Force Tradition.",
+      "masterLinkAvailable": true,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Jal_Shey",
+      "contributor": "131.236.130.72",
+      "revisionId": "104111"
+    },
+    {
+      "id": "the-keetael",
+      "name": "The Keetael",
+      "description": "Reference Book: Star Wars Saga Edition Knights of the Old Republic Campaign Guide On the Draethos homeworld of Thosa, warriors and hunters dominate the culture. Unsurprisingly, the Draethos Force Tradition of Keetael uses The Force to increase fighting and hunting prowess. The Keetael do not teach strict adherence to using either The Light Side or The Dark Side of The Force. Instead, they use aspects of each to improve their combat, hunting, and fighting abilities. The Keetael recognize the Light and Dark Side of The Force, but counsel against following either exclusively. Following solely the Light Side might prevent victory in battle, and e",
+      "membership": "Any Draethos who has the Force Sensitivity feat can become a member of The Keetael by being accepted as an apprentice by a Force Adept or Force Disciple who is already a member of this Force Tradition. Additionally, any Draethos who has the Force Sensitivity feat and is living on Thosa can be a member of The Keetael.",
+      "masterLinkAvailable": true,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Keetael",
+      "contributor": "LilLiteralist",
+      "revisionId": "97847"
+    },
+    {
+      "id": "the-krath",
+      "name": "The Krath",
+      "description": "The Krath are a Sith-inspired organization created by the cousins Satal and Aleema Keto, heirs to the Empress Teta System (formally the Koros System of the Unification Wars). The two cousins and a number of other rich and spoiled aristocrats taught themselves a bit of Sith magic from artifacts recovered by Jedi Master Odan-Urr during The Great Hyperspace War a thousand years earlier. The group calls themselves The Krath, a name based on the fearsome creature of legend. After recovering a book of Sith secrets from a museum on Coruscant, the cousins proceeded to the planet Onderon, which was in the midst of a revolt by supporters of the ancient",
+      "membership": "Any character who has the Force Sensitivity feat can become a member of The Krath by being accepted as an apprentice by a Force Adept or Force Disciple who is already a member of this Force Tradition. Additionally, any character who has the Force Sensitivity feat and is living on Empress Teta can be a member of The Krath.",
+      "masterLinkAvailable": true,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Krath",
+      "contributor": "LilLiteralist",
+      "revisionId": "97840"
+    },
+    {
+      "id": "the-luka-sene",
+      "name": "The Luka Sene",
+      "description": "Connection to The Force is far more common among Miraluka than other Species. Miraluka also rely on The Force more than others because they depend on The Force to sense their surroundings in lieu of their lost eyesight. Thus, Miraluka do not regard being with The Force as seers or mystics, and mystically based Force Traditions have few supporters in Miraluka society. However, some Miraluka do present an increased aptitude with the sense-based aspects of The Force. Once identified, Miraluka educators and leaders encourage such individual to join The Luka Sene, a formal organization, with meditation and education chambers in most cities on thei",
+      "membership": "Any Miraluka who has the Force Sensitivity feat can become a member of The Luka Sene by being accepted as an apprentice by a Force Adept or Force Disciple who is already a member of this Force Tradition. Additionally, any Miraluka who has the Force Sensitivity feat and is living on Alpheridies can be a member of The Luka Sene.",
+      "masterLinkAvailable": true,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Luka_Sene",
+      "contributor": "LilLiteralist",
+      "revisionId": "97851"
+    },
+    {
+      "id": "the-order-of-shasa",
+      "name": "The Order of Shasa",
+      "description": "The Order of Shasa is a new Force Tradition, formed just after the end of The Jedi Civil War. Named for its founder, the Order is exclusive to the planet Manaan and its native Species, the Selkath. Toward the end of The Jedi Civil War, Shasa and a number of other young Selkath are lured to the Sith Embassy, where they receive Sith training. Their training is short-lived. Revan intervenes, proving to Shasa and the others that The Sith are distorting the truth and setting them up to serve as a puppet government under Sith control. After the war ends, Shasa realizes that if Manaan is to remain truly neutral in the coming years, the Selkath must ",
+      "membership": "Only Selkath who posses the Force Sensitivity feat and live on Manaan can become a member of The Order of Shasa, by being accepted as an apprentice by a Force Adept or Force Disciple who is already a member of this Force Tradition.",
+      "masterLinkAvailable": true,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Order_of_Shasa",
+      "contributor": "LilLiteralist",
+      "revisionId": "97968"
+    },
+    {
+      "id": "the-agents-of-ossus",
+      "name": "The Agents of Ossus",
+      "description": "One of the few Force Traditions to actually grow during The Dark Times, The Agents of Ossus were Force-sensitive citizens of the galaxy who grew up during the prominent years of the Empire. During Darth Vader's assault on the Jedi Temple, a young Jedi Padawan named Jin-Lo Rayce hid in the archives in the hope of avoiding detection by the newly named Sith Lord and his Clone Troopers. Rayce, who as a boy had been fascinated by the intricacies of Jedi history, had spent many long nights in the archives and was apprenticed to Jedi Knight Jocasta Nu as her most recent Padawan. As Lord Vader stormed through the Jedi Temple, Jocasta Nu went to face ",
+      "membership": "Any character who has the Force Sensitivity feat can become a member of The Agents of Ossus by being accepted as an apprentice by a Force Adept or Force Disciple who is already a member of this Force Tradition. Additionally, any character who has the Force Sensitivity feat and is living on an urbanized world in The Inner Rim or The Core can be a member of The Agents of Ossus.",
+      "masterLinkAvailable": true,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Agents_of_Ossus",
+      "contributor": "LilLiteralist",
+      "revisionId": "97640"
+    },
+    {
+      "id": "the-felucian-shamans",
+      "name": "The Felucian Shamans",
+      "description": "Native to the Force-rich world of Felucia, The Felucian Shamans are among the most talented natural Force-users in the galaxy. The world of Felucia is tied intimately to The Living Force, and as such the world's flora and fauna, including the Felucians themselves, can be influenced by the presence of strong agents of The Force, both light and dark. The members of the Shaman caste of Felucia, aware of this potential danger, always ensure that any of their brethren who fall to The Dark Side are immediately executed in the Ancient Abyss- the resting place of one of the largest Sarlaccs in the galaxy. The Shamans fear, and rightly so, that allowi",
+      "membership": "Only Felucians who are Trained in the Use the Force skill are accepted into the ranks of The Felucian Shamans.",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Felucian_Shamans",
+      "contributor": "LilLiteralist",
+      "revisionId": "97716"
+    },
+    {
+      "id": "the-inquisitorius",
+      "name": "The Inquisitorius",
+      "description": "Imperial Inquisitors are the latest, secret addition to Imperial Intelligence. At the request of the Emperor, a special division has been created called The Inquisitorius, which specializes in scouring the galaxy for Force-users of all types and eliminating them. Led by a Grand Inquisitor, these Dark Side Force-users seek out surviving Jedi, adepts, primitive shamans, and all students of The Force who are not aligned with the Emperor. The Inquisitors are ruthless and effective even when not using The Dark Side. Rumors of their methods and existence are slowly spreading throughout the intelligence services, making them among the most feared op",
+      "membership": "",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Inquisitorius",
+      "contributor": "LilLiteralist",
+      "revisionId": "97818"
+    },
+    {
+      "id": "the-sable-dawn",
+      "name": "The Sable Dawn",
+      "description": "The smallest, yet perhaps most dangerous, of Point Nadir's criminal groups is known as The Sable Dawn. Though The Sable Dawn supports fewer than one hundred members, they maintain a toehold in Point Nadir's bureaucracy through secrecy. Of their membership, only a small number are known to the public at large. The rest are shadowy agents posing as typical citizens, holding down regular jobs on any number of planets throughout The Mid Rim and The Outer Rim. The Sable Dawn's stock in trade is murder- plain and simple. Whether assassination, collecting high-stakes bounties, or supporting terrorist operations, The Sable Dawn has done it all. They ",
+      "membership": "",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Sable_Dawn",
+      "contributor": "LilLiteralist",
+      "revisionId": "97998"
+    },
+    {
+      "id": "the-bando-gora",
+      "name": "The Bando Gora",
+      "description": "Tucked away in The Inner Rim, near the Hydian Way, is an ancient burial moon named Kholma, located in the Bogden System. It's presence in the galaxy would have gone unnoticed for the most part, if not for the emergence of a band of ruthless, Force-sensitive criminals calling themselves The Bando Gora. Shortly after the Battle of Galidraan, The Bando Gora gains the attention of the Galactic Republic, which swiftly requests Jedi intervention against the criminal faction. Even the mighty Jedi Order underestimates the sect's power and loses nearly every member they send against The Bando Gora. The only known survivor is Komari Vosa, who abandons ",
+      "membership": "Anyone with the Force Sensitivity feat and a Dark Side Score of 1 or higher can become a member of The Bando Gora.",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Bando_Gora",
+      "contributor": "LilLiteralist",
+      "revisionId": "97655"
+    },
+    {
+      "id": "the-believers",
+      "name": "The Believers",
+      "description": "Rising to prominence shortly after the Battle of Naboo, The Believers, based in the Cularin System, are a cult of Force-sensitive beings. Members devote their energies to studying and embracing The Dark Side of The Force, with the intent of following the doctrines and customs of the ancient Sith that existed before Darth Bane. Rejecting Bane's Rule of Two, The Believers seek to expand their numbers to eventually challenge the Jedi directly and usher in a new age for the Sith. All Believers can be recognized by a distinctive tattoo, a shape that resembles the spire of the Sith fortress on Almas with a broken lightsaber at its base. At first, t",
+      "membership": "Anyone with the Force Sensitivity feat and a Dark Side Score of 1 or higher is welcome to join The Believers by being accepted as an apprentice by a Force Adept or Force Disciple member of the cult.",
+      "masterLinkAvailable": true,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Believers",
+      "contributor": "LilLiteralist",
+      "revisionId": "97651"
+    },
+    {
+      "id": "the-korunnai",
+      "name": "The Korunnai",
+      "description": "The Korunnai are a nomadic \"Tribe\" of Humans from the uplands of the planet Haruun Kal, the sole planet of the Al'Har System. Not so much a formalized Force Tradition like The Jedi, The Korunnai live in the harsh jungles that grow above the layers of lethal gases that fill the planet's lowlands. They maintain their existence by following herd animals called Grassers, which provide them with sustenance and the materials they needed to survive. In addition to their keen survival skills, members of The Korunnai have a strong connection to The Force. Life is not so simple for The Korunnai, as they also fight a bloody war against the planet's othe",
+      "membership": "True members of The Korunnai are the natives of Haruun Kal who roam the world's highlands. Others who join their tribe have the Force Sensitivity feat and embrace the concept of Pelekotan.",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Korunnai",
+      "contributor": "LilLiteralist",
+      "revisionId": "97841"
+    },
+    {
+      "id": "the-disciples-of-twilight",
+      "name": "The Disciples of Twilight",
+      "description": "The Disciples of Twilight have little influence beyond Dyspeth, a habitable moon that perpetually falls in the shadow of a remote and unremarkable Outer Rim planet. Dyspeth's original colonists were Humans who sought to break away from The Old Republic just over nine hundred years prior to the Battle of Yavin. The colonists, quickly forgotten, were rediscovered by a Republic survey team after five hundred years of peaceful settlement. Though wary of the Republic's motives, the people of Dyspeth reentered the galactic community, albeit as quiet merchants and traders. The Disciples of Twilight formed shortly after Dyspeth was originally coloniz",
+      "membership": "The membership of The Disciples of Twilight consist largely of natives of Dyspeth. Despite this, the movement has gained several new members since the moon's discovery by the Republic, and anyone with the Force Sensitivity feat and a taste for shadowy justice is welcome to join.",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Disciples_of_Twilight",
+      "contributor": "LilLiteralist",
+      "revisionId": "97698"
+    },
+    {
+      "id": "the-ember-of-vahl",
+      "name": "The Ember of Vahl",
+      "description": "The Ember of Vahl is a cult that worships Vahl, a goddess of fiery destruction. The membership of the cult is primarily made up of the Vahla, a nomadic Near-Human Species that plies the galaxy in an endless search for their homeworld. The ancestors of the cult were decadent and twisted beings that lived only to serve their goddess. Because of their destructive tendencies and devotion to The Dark Side, they were decimated by the Jedi Knights several thousand years ago. In the millennia since, their descendants have eked out an existence as interstellar vagabonds. Small-scale piracy and petty theft is used to fuel the limited economy of the Vah",
+      "membership": "Not surprisingly, most members of The Ember of Vahl are of the Vahla Species. On the rare occasion that they accept non-Vahla into their ranks, the individual must possess the Force Sensitivity feat and must demonstrate their faith through a number of dangerous and fiery trials. Despite the fact that all Vahla are born Force-sensitive, not all of them become members of The Ember of Vahl.",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Ember_of_Vahl",
+      "contributor": "LilLiteralist",
+      "revisionId": "97701"
+    },
+    {
+      "id": "the-imperial-knights",
+      "name": "The Imperial Knights",
+      "description": "The Imperial Knights are a small organization that serves Emperor Roan Fel. Trained in the Jedi arts, The Imperial Knights are far more than mere bodyguards and agents. They are charged with protecting the most wanted individual in the galaxy from Darth Krayt, the self-proclaimed ruler of The Galactic Empire. The Imperial Knights must not only protect their leader physically but also protect his secrecy and keep him from being located by those who would hunt him down. It is the goal of every Imperial Knight to see Roan Fel safely returned to his rightful place as Emperor of the galaxy. Though The Imperial Knights are trained in many of the sa",
+      "membership": "",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Imperial_Knights",
+      "contributor": "LilLiteralist",
+      "revisionId": "97819"
+    },
+    {
+      "id": "the-aing-tii-monks",
+      "name": "The Aing-Tii Monks",
+      "description": "Main Article: The Aing-Tii Monks Patrolling the area of space near the Kathol Rift in large, organic ships and wielding advanced weaponry is a mysterious race known as the Aing-Tii. Their homeworld is hidden somewhere within the Rift, and many people believe that the entire race is sensitive to The Force, since the rest of the galaxy has only encountered Force-using members of the race. In truth, not all of the Aing-Tii are Force-sensitive, but they do have a higher percentage of Force-users compared with other Species. Members of The Aing-Tii Monks Force Tradition can select Talents from the Aing-Tii Monk Talent Tree.",
+      "membership": "Only a few beings who are not members of the Aing-Tii Species have been indoctrinated by The Aing-Tii Monks, but they are nevertheless part of this Force Tradition. Those who are not Aing-Tii must demonstrate a willingness to learn the \"True nature of The Force\" and demonstrate that they have something to teach the Monks as well.",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Aing-Tii_Monks",
+      "contributor": "LilLiteralist",
+      "revisionId": "97638"
+    },
+    {
+      "id": "the-baran-do-sages",
+      "name": "The Baran Do Sages",
+      "description": "Main Article: The Baran Do Sages The Baran Do Sages are an obscure group of Kel Dor seers and mystics who engage in deep contemplation with The Force to look into the future and assist their people. They empty their minds to allow The Force to provide it's wisdom and secrets. These quiet masters of The Force sit in silence, listening to the ebb and flow of The Force, before leaping into action. Although humble and introspective, The Baran Do Sages are full of confidence, relying on The Force to guide their deeds. Members of The Baran Do Sages Force Tradition can select Talents from the Baran Do Sage Talent Tree.",
+      "membership": "Any Kel Dor with the Force Sensitivity feat is eligible to join The Baran Do Sages.",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Baran_Do_Sages",
+      "contributor": "LilLiteralist",
+      "revisionId": "97653"
+    },
+    {
+      "id": "the-blackguard",
+      "name": "The Blackguard",
+      "description": "The Blackguard is a Dark Side cult that seeks to increase its knowledge and power by searching for secrets held by Force Traditions all over the galaxy.thumb|220x220px Shortly before the Battle of Ruusan, a dark apprentice of Kaan named Vulta Daanat comes to the belief that The Force not only serves as a source of personal power but also a means to understand the universe. Kaan disagrees, intent on exterminating The Jedi and conquering The Old Republic. Their disagreement turns physical, and the subsequent Lightsaber duel leaves Daanat badly injured, and Kaan leaves him for dead. Daanat nurses his wounds and escapes from the Brotherhood of Da",
+      "membership": "Prior to the leadership of San'sii the Kursk, only individuals who possess the Force Sensitivity feat can become a member of The Blackguard by being recruited into the cult as a Minion. Under San'sii the Kursk the group recruits non-Force-sensitive people into the cult's ranks to act as soldiers.",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Blackguard",
+      "contributor": "Chellewalker",
+      "revisionId": "103763"
+    },
+    {
+      "id": "the-fallanassi",
+      "name": "The Fallanassi",
+      "description": "Main Article: The Fallanassi Every Force Tradition in the galaxy has its own way of looking at The Force and how to channel it's energies. The Fallanassi is unique among these traditions, for its members believe that The Force is not The Force at all. Instead, members of The Fallanassi believe in the White Current, an energy field strikingly similar to The Force to those untrained in their ways. To The Fallanassi, however, the White Current differs from The Force in many ways. Where other Force Traditions tap into The Force and use its power, The Fallanassi approach it from the other direction by immersing themselves in the White Current. The",
+      "membership": "The Fallanassi are insular, but they do occasionally cross paths with other cultures and members of other Force Traditions. It's conceivable, however unlikely, that an outsider might be indoctrinated into the ranks of The Fallanassi, but only under exceptional circumstances, and only if the White Current guides The Fallanassi to do so.",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Fallanassi",
+      "contributor": "LilLiteralist",
+      "revisionId": "97711"
+    },
+    {
+      "id": "the-iron-knights",
+      "name": "The Iron Knights",
+      "description": "Main Article: The Iron Knights The Iron Knights is a highly unusual Force Tradition comprised solely of a race of silicon-based creatures called Shards. The Shards are both sentient and Force-sensitive. The Iron Knights are Shards that have placed themselves inside of Droid bodies, allowing them to interact with their surroundings much like other sentients would. The Iron Knights use the combination of The Force and their Droid bodies to pursue their agendas, which are very much in line with The Jedi. Despite persecution and the occasional misunderstanding, The Iron Knights prove to be stalwart and loyal defenders of peace and justice. Member",
+      "membership": "Only Shards can become Iron Knights.",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Iron_Knights",
+      "contributor": "LilLiteralist",
+      "revisionId": "97827"
+    },
+    {
+      "id": "the-matukai",
+      "name": "The Matukai",
+      "description": "Main Article: The Matukai Throughout the galaxy, many Force-users rely on something to focus their minds and power. Usually, the focal object is a piece of jewelry or a weapon, such as a Lightsaber. The Matukai are different in that the objects through which they focus The Force are their own bodies. Members of The Matukai Force Tradition can select Talents from the Matukai Adept Talent Tree.",
+      "membership": "Any character with the Force Sensitivity feat can become a member of The Matukai by being accepted as the pupil of a Matukai Adept.",
+      "masterLinkAvailable": true,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Matukai",
+      "contributor": "LilLiteralist",
+      "revisionId": "97870"
+    },
+    {
+      "id": "the-prophets-of-the-dark-side",
+      "name": "The Prophets of the Dark Side",
+      "description": "It is a common misconception within the greater galactic community that all of The Jedi are wiped out by the infamous Order 66. While this eliminates the bulk of The Jedi Order, the Sith Lord known as Darth Sidious knows that he cannot wipe out The Jedi with a single decisive blow. He plots the extermination of the remaining Jedi by forming a group he calls The Prophets of the Dark Side. Palpatine uses various agents to seek out disgruntled Force-users tempted by The Dark Side. He eliminates the ones that could become rivals but spares the handful who demonstrate an aptitude for prophecy or Farseeing. He gathers these Force-sensitive fortune ",
+      "membership": "Only individuals who possess the Force Sensitivity feat and possess either the Visions Talent or Farseeing Force Power can become a member of The Prophets of the Dark Side, by being initiated by an elder Prophet.",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Prophets_of_the_Dark_Side",
+      "contributor": "LilLiteralist",
+      "revisionId": "97981"
+    },
+    {
+      "id": "the-seyugi-dervishes",
+      "name": "The Seyugi Dervishes",
+      "description": "Main Article: The Seyugi Dervishes Not every Force Tradition teaches peace and serenity. The Seyugi Dervishes train in the arts of unarmed combat, stealth, and subterfuge. However, it is their mastery of The Force that makes them deadly assassins. They terrorize the Core Worlds, hiring themselves out as contract killers specializing in eliminating nobles, corporate heads, and other important individuals. Seyugi Dervishes are so named for their confusing, whirling movements, which rare survivors would proclaim a \"Beautiful Dance of Death.\" Clad in red robes and white masks, unarmed Seyugi Dervishes can slip unnoticed into heavily defended comp",
+      "membership": "Anyone can be a Seyugi Dervish, provided he or she has the Force Sensitivity feat. Initiates are abducted and indoctrinated at a young age so that they become fanatic in their devotion to the Seyugi tradition.",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Seyugi_Dervishes",
+      "contributor": "LilLiteralist",
+      "revisionId": "98003"
+    },
+    {
+      "id": "the-shapers-of-kro-var",
+      "name": "The Shapers of Kro Var",
+      "description": "Main Article: The Shapers of Kro Var Some Force Traditions view The Force as a form of magic or power that comes from deities. The Shapers of Kro Var represent one such group, channeling The Force into showy displays of power that are keyed to the four classic elements of nature- air, earth, fire, and water. Master Shapers can evoke huge windstorms, earthquakes, or bursts of flame to destroy their enemies. Although primitive and superstitious, The Shapers of Kro Var are dangerous opponents who wield The Force like a blunt weapon. Members of The Shapers of Kro Var Force Tradition can select Talents from the Shaper of Kro Var Talent Tree.",
+      "membership": "Any native of Kro Var can become a Shaper provided he or she has the Force Sensitivity feat. It's also possible for non-natives to become Shapers by studying under a Master Shaper who travels abroad.",
+      "masterLinkAvailable": true,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Shapers_of_Kro_Var",
+      "contributor": "LilLiteralist",
+      "revisionId": "98002"
+    },
+    {
+      "id": "the-tyia",
+      "name": "The Tyia",
+      "description": "Main Article: The Tyia The practitioners of Tyia, a relatively peaceful sect of Force-users have only been widely known in the galaxy since the rise of Palpatine's Galactic Empire. One of the few Force Traditions to practice openly during the reign of the Empire, Tyia adepts spread their beliefs in the space lanes through peaceful discourse and meditation. Unlike many Force Traditions, practitioners of Tyia rarely come into conflict with the Empire, prolonging their freedom from the Emperor's Jedi hunters. Members of The Tyia Force Tradition can select Talents from the Tyia Adept Talent Tree.",
+      "membership": "Although practitioners of Tyia are usually Revwien, Force-sensitive members of other Species can embrace the philosophies of The Tyia and become practitioners of this Force Tradition as well.",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Tyia",
+      "contributor": "LilLiteralist",
+      "revisionId": "98036"
+    },
+    {
+      "id": "the-wardens-of-the-sky",
+      "name": "The Wardens of the Sky",
+      "description": "Main Article: The Wardens of the Sky Attached to no planet, system, or sector, The Wardens of the Sky are a small group of Force-users who have made it their goal to keep the space lanes safe for travelers. They are found in spaceports and cantinas from The Deep Core to The Unknown Regions, walking silently among the travelers and acting as subtle guardians to protect those who cannot protect themselves. Scattered and with little in the way of organization, The Wardens of the Sky are almost a myth, the subject of stories told by spacers in seedy shadowports over a drink. They speak of chance encounters with guardians that slip away into the m",
+      "membership": "Anyone from any Species can become a Warden of the Sky. A candidate must have the Force Sensitivity feat, and he or she must be trained by another Warden of the Sky. Once the training is complete, the new Warden must rely on his or her own wits to survive; there is no organization, per se, that exists to support the Wardens in times of need.",
+      "masterLinkAvailable": true,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Wardens_of_the_Sky",
+      "contributor": "LilLiteralist",
+      "revisionId": "98043"
+    },
+    {
+      "id": "the-zeison-sha",
+      "name": "The Zeison Sha",
+      "description": "Main Article: The Zeison Sha Although many sects claim to have endured rough times throughout their history, none have as much truth to their claim as The Zeison Sha. However, they learned to adapt, becoming rugged and self-sufficient through their training and self-reliances. In addition, The Zeison Sha vehemently opposes The Jedi Order, viewing them as cold and indifferent to the population of the galaxy. The Zeison Sha are masters of telekinetic powers. As a result, their training in these powers far surpasses the training the typical Jedi receives. The extent of their superior training becomes evident when they use their Discblades, a uni",
+      "membership": "The Zeison Sha accept members from any Species, provided they are Force-sensitive and have some connection to the Force Tradition, either through the bonds of family or friendship.",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Zeison_Sha",
+      "contributor": "LilLiteralist",
+      "revisionId": "98053"
+    },
+    {
+      "id": "the-kilian-rangers",
+      "name": "The Kilian Rangers",
+      "description": "The Kilia System lies in an area of space marked \"Unknown\" on most astrogation charts. Over a thousand years ago, Humans colonized Kilia IV, the sole habitable planet in the system, bringing with them only the basic requirements to begin an agricultural colony. Since that time, the Kilians' technology has faded. They have only a handful of functioning technological devices, and their society has adapted to their situation. Kilians live in a basic feudal system, with a noble class ruling over the common working class of farmers and other merchants. Though Kilia IV has no Jedi, it does have Force-sensitive inhabitants. Perhaps guided by what li",
+      "membership": "A Kilian who has the Force Sensitivity feat can become a member of this Force Tradition by being accepted as a Squire to an existing Kilian Lord or Ranger. The candidate will be accepted only if there are fewer than five current Kilian Rangers (Squires, Rangers, and Lords combined).",
+      "masterLinkAvailable": true,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Kilian_Rangers",
+      "contributor": "LilLiteralist",
+      "revisionId": "97844"
+    },
+    {
+      "id": "the-blazing-chain",
+      "name": "The Blazing Chain",
+      "description": "Main Article: The Blazing Chain The Blazing Chain is a group of nomadic raiders who ply their way through The Unknown Regions in search of poorly defended settlements and Starships from which they can plunder whatever they need. Blazing Chain ships are painted with variations of a fiery chain wrapping across the vessel, an intimidating and fearsome symbol. Though many call them pirates, the members of The Blazing Chain prefer quick raids, living on the spoils for long periods of time. Unlike typical raider groups, however, The Blazing Chain uses The Force to gain the upper hand. The Blazing Chain does not adhere to a single philosophy of Forc",
+      "membership": "About 80 percent of The Blazing Chain's members are born into the fleet. However, The Blazing Chain accepts nearly any roguish Force-user into its ranks, as long as the fleet can be persuaded that the candidate adds to the group's power and will not betray the fleet to opposing forces or rival Blazing Chain fleets. Non-Force-users are also admitted, although most find themselves at a distinct disadvantage and unable to rise through the ranks. A Force-user who has clearly turned to The Dark Side is considered risky and is closely watched, especially after the fall of the Blackshackle Fleet.",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Blazing_Chain",
+      "contributor": "LilLiteralist",
+      "revisionId": "97645"
+    },
+    {
+      "id": "the-sorcerers-of-tund",
+      "name": "The Sorcerers of Tund",
+      "description": "The secret of the universe- its professed possession is no small claim. But beyond Republic space, an entire people allege just that. Even though the original Sith were steeped in sortilege, sentient sacrifices, and wars, they lived spiritually serene lives, never doubting conflict's integral role to existence. Only with their introduction to methodic Rakatan malice did these Sith truly embrace The Dark Side. However, Sith priests interpreted the death of their Sith'ari in the Rakatan conflict as a sign to reject this concept. These heretics were banished from the Sith homeworld, following their instincts to the Force-soaked world Tund. This ",
+      "membership": "Unsurprisingly, the sorcerers are reticent in accepting outlanders, believing that only true Sith (see Sith Offshoot) can grasp their truth. On one occasion, however, they welcome the few remaining Massassi and Kissai, descended from outcasts much like themselves.",
+      "masterLinkAvailable": false,
+      "sourcePage": "https://swse.fandom.com/wiki/The_Sorcerers_of_Tund",
+      "contributor": "LilLiteralist",
+      "revisionId": "98011"
+    }
+  ]
+}

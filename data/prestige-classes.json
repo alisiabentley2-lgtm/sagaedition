@@ -1,0 +1,3727 @@
+{
+  "schemaVersion": 1,
+  "source": "Converted from the user-provided prestige-class XML; narrative text omitted.",
+  "classes": [
+    {
+      "name": "Ace Pilot",
+      "source": "User-provided prestige class XML",
+      "hitDie": 8,
+      "defenseBonuses": {
+        "fortitude": 2,
+        "reflex": 4,
+        "will": 0
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Pilot"
+        ],
+        "feats": [
+          "Vehicular Combat"
+        ],
+        "featAlternatives": [],
+        "talentRequirements": [],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Expert Pilot Talent Tree",
+        "Gunner Talent Tree",
+        "Spacer Talent Tree",
+        "Squadron Leader Talent Tree",
+        "Blockade Runner Talent Tree",
+        "Wingman Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 0,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 1,
+          "features": [
+            "Vehicle Dodge +1"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 2,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 3,
+          "features": [
+            "Vehicle Dodge +2"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 4,
+          "features": [
+            "Vehicle Dodge +3"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 6,
+          "features": [
+            "Vehicle Dodge +4"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 6,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 7,
+          "features": [
+            "Vehicle Dodge +5"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Assassin",
+      "source": "User-provided prestige class XML",
+      "hitDie": 10,
+      "defenseBonuses": {
+        "fortitude": 2,
+        "reflex": 4,
+        "will": 0
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Stealth"
+        ],
+        "feats": [
+          "Sniper"
+        ],
+        "featAlternatives": [],
+        "talentRequirements": [],
+        "requiredTalents": [
+          "Dastardly Strike"
+        ],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Misfortune Talent Tree",
+        "Malkite Poisoner Talent Tree",
+        "Assassin Talent Tree",
+        "GenoHaradan Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 1,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 2,
+          "features": [
+            "Mark +1"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 4,
+          "features": [
+            "Mark +2"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 6,
+          "features": [
+            "Mark +3"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 7,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 8,
+          "features": [
+            "Mark +4"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 9,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 10,
+          "features": [
+            "Mark +5"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Bounty Hunter",
+      "source": "User-provided prestige class XML",
+      "hitDie": 10,
+      "defenseBonuses": {
+        "fortitude": 2,
+        "reflex": 4,
+        "will": 0
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Survival"
+        ],
+        "feats": [],
+        "featAlternatives": [],
+        "talentRequirements": [
+          {
+            "count": 2,
+            "trees": [
+              "Awareness"
+            ]
+          }
+        ],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Awareness Talent Tree",
+        "Bounty Hunter Talent Tree",
+        "Misfortune Talent Tree",
+        "Gand Findsman Talent Tree",
+        "Force Hunter Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 1,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 2,
+          "features": [
+            "Familiar Foe +1"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 4,
+          "features": [
+            "Familiar Foe +2"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 6,
+          "features": [
+            "Familiar Foe +3"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 7,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 8,
+          "features": [
+            "Familiar Foe +4"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 9,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 10,
+          "features": [
+            "Familiar Foe +5"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Charlatan",
+      "source": "User-provided prestige class XML",
+      "hitDie": 8,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 2,
+        "will": 4
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Deception",
+          "Persuasion"
+        ],
+        "feats": [],
+        "featAlternatives": [],
+        "talentRequirements": [
+          {
+            "count": 1,
+            "trees": [
+              "Disgrace",
+              "Influence",
+              "Lineage"
+            ]
+          }
+        ],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Disgrace Talent Tree",
+        "Trickery Talent Tree",
+        "Provocateur Talent Tree",
+        "Influence Talent Tree",
+        "Lineage Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 0,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 1,
+          "features": [
+            "Score"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 2,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 3,
+          "features": [
+            "Swindle"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 4,
+          "features": [
+            "Swindle +1"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 6,
+          "features": [
+            "Swindle +2"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 6,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 7,
+          "features": [
+            "Swindle +5"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Corporate Agent",
+      "source": "User-provided prestige class XML",
+      "hitDie": 8,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 2,
+        "will": 4
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Gather Information",
+          "Knowledge (Bureaucracy)"
+        ],
+        "feats": [
+          "Skill Focus (Knowledge (Bureaucracy))"
+        ],
+        "featAlternatives": [],
+        "talentRequirements": [],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [
+          "Special: Must be employed by a major interstellar corporation"
+        ],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Leadership Talent Tree",
+        "Lineage Talent Tree",
+        "Corporate Power Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 0,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 1,
+          "features": [
+            "Executive Leadership (1/Encounter)"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 2,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 3,
+          "features": [
+            "Executive Leadership (2/Encounter)"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 4,
+          "features": [
+            "Executive Leadership (3/Encounter)"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 6,
+          "features": [
+            "Executive Leadership (4/Encounter)"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 6,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 7,
+          "features": [
+            "Executive Leadership (5/Encounter)"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Crime Lord",
+      "source": "User-provided prestige class XML",
+      "hitDie": 8,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 2,
+        "will": 4
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Deception",
+          "Persuasion"
+        ],
+        "feats": [],
+        "featAlternatives": [],
+        "talentRequirements": [
+          {
+            "count": 1,
+            "trees": [
+              "Fortune",
+              "Lineage",
+              "Misfortune"
+            ]
+          }
+        ],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Infamy Talent Tree",
+        "Influence Talent Tree",
+        "Mastermind Talent Tree",
+        "Fortune Talent Tree",
+        "Lineage Talent Tree",
+        "Misfortune Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 0,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 1,
+          "features": [
+            "Command Cover +1",
+            "Talent"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 2,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 3,
+          "features": [
+            "Command Cover +2",
+            "Talent"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 4,
+          "features": [
+            "Command Cover +3",
+            "Talent"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 6,
+          "features": [
+            "Command Cover +4",
+            "Talent"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 6,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 7,
+          "features": [
+            "Command Cover +5",
+            "Talent"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "Droid Commander",
+      "source": "User-provided prestige class XML",
+      "hitDie": 10,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 2,
+        "will": 0
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Knowledge (Tactics)",
+          "Use Computer"
+        ],
+        "feats": [],
+        "featAlternatives": [],
+        "talentRequirements": [
+          {
+            "count": 1,
+            "trees": [
+              "Leadership",
+              "Commando"
+            ]
+          }
+        ],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "heroicLevel": 7,
+        "droid": true
+      },
+      "talentTrees": [
+        "Inspiration Talent Tree",
+        "Leadership Talent Tree",
+        "Droid Commander Talent Tree",
+        "Override Talent Tree",
+        "Commando Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 1,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 2,
+          "features": [
+            "Networked Mind (1 Droid Ally)"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 4,
+          "features": [
+            "Networked Mind (2 Droid Allies)"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 6,
+          "features": [
+            "Networked Mind (3 Droid Allies)"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 7,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 8,
+          "features": [
+            "Networked Mind (4 Droid Allies)"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 9,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 10,
+          "features": [
+            "Networked Mind (5 Droid Allies)"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Elite Trooper",
+      "source": "User-provided prestige class XML",
+      "hitDie": 12,
+      "defenseBonuses": {
+        "fortitude": 4,
+        "reflex": 2,
+        "will": 0
+      },
+      "prerequisites": {
+        "trainedSkills": [],
+        "feats": [
+          "Armor Proficiency (Light)",
+          "Armor Proficiency (Medium)",
+          "Martial Arts I"
+        ],
+        "featAlternatives": [
+          [
+            "Point-Blank Shot",
+            "Flurry"
+          ]
+        ],
+        "talentRequirements": [
+          {
+            "count": 1,
+            "trees": [
+              "Armor Specialist",
+              "Commando",
+              "Mercenary",
+              "Weapon Specialist"
+            ]
+          }
+        ],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "baseAttackBonus": 7
+      },
+      "talentTrees": [
+        "Camouflage Talent Tree",
+        "Commando Talent Tree",
+        "Weapon Master Talent Tree",
+        "Master of Teräs Käsi Talent Tree",
+        "Mandalorian Warrior Talent Tree",
+        "Critical Master Talent Tree",
+        "Melee Specialist Talent Tree",
+        "Republic Commando Talent Tree",
+        "Squad Leader Talent Tree",
+        "Protection Talent Tree",
+        "Armor Specialist Talent Tree",
+        "Mercenary Talent Tree",
+        "Weapon Specialist Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 1,
+          "features": [
+            "Defense Bonuses",
+            "Delay Damage",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 2,
+          "features": [
+            "Damage Reduction 1"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 4,
+          "features": [
+            "Damage Reduction 2"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 6,
+          "features": [
+            "Damage Reduction 3"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 7,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 8,
+          "features": [
+            "Damage Reduction 4"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 9,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 10,
+          "features": [
+            "Damage Reduction 5"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Enforcer",
+      "source": "User-provided prestige class XML",
+      "hitDie": 8,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 4,
+        "will": 2
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Gather Information",
+          "Perception"
+        ],
+        "feats": [],
+        "featAlternatives": [],
+        "talentRequirements": [
+          {
+            "count": 1,
+            "trees": [
+              "Survivor"
+            ]
+          }
+        ],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [
+          "Special: Must belong to a law enforcement or similar security organization"
+        ],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Survivor Talent Tree",
+        "Enforcement Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 0,
+          "features": [
+            "Defense Bonuses",
+            "Resources",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 1,
+          "features": [
+            "Resources",
+            "Targeted Suspect +1"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 2,
+          "features": [
+            "Resources",
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 3,
+          "features": [
+            "Resources",
+            "Targeted Suspect +2"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 3,
+          "features": [
+            "Resources",
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 4,
+          "features": [
+            "Resources",
+            "Targeted Suspect +3"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 5,
+          "features": [
+            "Resources",
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 6,
+          "features": [
+            "Resources",
+            "Targeted Suspect +4"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 6,
+          "features": [
+            "Resources",
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 7,
+          "features": [
+            "Resources",
+            "Targeted Suspect +5"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Force Adept",
+      "source": "User-provided prestige class XML",
+      "hitDie": 8,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 2,
+        "will": 4
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Use the Force"
+        ],
+        "feats": [
+          "Force Sensitivity"
+        ],
+        "featAlternatives": [],
+        "talentRequirements": [
+          {
+            "count": 3,
+            "trees": [
+              "Dark Side Devotee Talent Tree",
+              "Force Adept Talent Tree",
+              "Force Item Talent Tree",
+              "Jedi Consular Talent Tree",
+              "Jedi Guardian Talent Tree",
+              "Jedi Sentinel Talent Tree",
+              "Sith Talent Tree",
+              "Jedi Battlemaster Talent Tree",
+              "Jedi Shadow Talent Tree",
+              "Jedi Watchman Talent Tree",
+              "Enforcement Talent Tree",
+              "Jedi Archivist Talent Tree",
+              "Jedi Healer Talent Tree",
+              "Force Hunter Talent Tree",
+              "Jedi Refugee Talent Tree",
+              "Sith Commander Talent Tree",
+              "Jedi Artisan Talent Tree",
+              "Jedi Instructor Talent Tree",
+              "Jedi Investigator Talent Tree",
+              "Jedi Weapon Master Talent Tree",
+              "Sith Alchemy Talent Tree"
+            ],
+            "category": "Force Talents"
+          }
+        ],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Dark Side Devotee Talent Tree",
+        "Force Adept Talent Tree",
+        "Force Item Talent Tree",
+        "Imperial Inquisitor Talent Tree",
+        "Beastwarden Talent Tree",
+        "Mystic Talent Tree",
+        "Telepath Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 0,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 1,
+          "features": [
+            "Force Technique"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 2,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 3,
+          "features": [
+            "Force Technique"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 4,
+          "features": [
+            "Force Technique"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 6,
+          "features": [
+            "Force Technique"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 6,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 7,
+          "features": [
+            "Force Technique"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Force Disciple",
+      "source": "User-provided prestige class XML",
+      "hitDie": 8,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 3,
+        "will": 6
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Use the Force"
+        ],
+        "feats": [
+          "Force Sensitivity"
+        ],
+        "featAlternatives": [],
+        "talentRequirements": [
+          {
+            "count": 2,
+            "trees": [
+              "Dark Side Devotee",
+              "Force Adept",
+              "Force Item"
+            ]
+          }
+        ],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [
+          "Force Powers: Farseeing",
+          "Force Techniques: At least one"
+        ],
+        "heroicLevel": 12
+      },
+      "talentTrees": [
+        "Force Adept Talent Tree",
+        "Dark Side Devotee Talent Tree",
+        "Force Item Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 0,
+          "features": [
+            "Defense Bonuses",
+            "Indomitable",
+            "Prophet",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 1,
+          "features": [
+            "Force Secret",
+            "Prophet"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 2,
+          "features": [
+            "Force Secret",
+            "Prophet",
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 3,
+          "features": [
+            "Force Secret",
+            "Prophet"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 3,
+          "features": [
+            "Force Secret",
+            "Prophet",
+            "Talent"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "name": "Gladiator",
+      "source": "User-provided prestige class XML",
+      "hitDie": 10,
+      "defenseBonuses": {
+        "fortitude": 2,
+        "reflex": 4,
+        "will": 0
+      },
+      "prerequisites": {
+        "trainedSkills": [],
+        "feats": [
+          "Improved Damage Threshold",
+          "Weapon Proficiency (Advanced Melee Weapons)"
+        ],
+        "featAlternatives": [],
+        "talentRequirements": [],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "heroicLevel": 7,
+        "baseAttackBonus": 7
+      },
+      "talentTrees": [
+        "Armor Specialist Talent Tree",
+        "Awareness Talent Tree",
+        "Gladiatorial Combat Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 1,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 2,
+          "features": [
+            "Unflinching (1/Encounter)"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 4,
+          "features": [
+            "Unflinching (2/Encounter)"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 6,
+          "features": [
+            "Unflinching (3/Encounter)"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 7,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 8,
+          "features": [
+            "Unflinching (4/Encounter)"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 9,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 10,
+          "features": [
+            "Unflinching (5/Encounter)"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Gunslinger",
+      "source": "User-provided prestige class XML",
+      "hitDie": 8,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 4,
+        "will": 2
+      },
+      "prerequisites": {
+        "trainedSkills": [],
+        "feats": [
+          "Point-Blank Shot",
+          "Precise Shot",
+          "Quick Draw",
+          "Weapon Proficiency (Pistols)"
+        ],
+        "featAlternatives": [],
+        "talentRequirements": [],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Awareness Talent Tree",
+        "Fortune Talent Tree",
+        "Gunslinger Talent Tree",
+        "Pistoleer Talent Tree",
+        "Carbineer Talent Tree",
+        "Sharpshooter Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 1,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 2,
+          "features": [
+            "Trusty Sidearm +1"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 4,
+          "features": [
+            "Trusty Sidearm +2"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 6,
+          "features": [
+            "Trusty Sidearm +3"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 7,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 8,
+          "features": [
+            "Trusty Sidearm +4"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 9,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 10,
+          "features": [
+            "Trusty Sidearm +5"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Imperial Knight",
+      "source": "User-provided prestige class XML",
+      "hitDie": 10,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 0,
+        "will": 2
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Use the Force"
+        ],
+        "feats": [
+          "Armor Proficiency (Light)",
+          "Armor Proficiency (Medium)",
+          "Force Sensitivity",
+          "Weapon Proficiency (Lightsabers)"
+        ],
+        "featAlternatives": [],
+        "talentRequirements": [],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [
+          "Special: Must be a sworn defender of Emperor Roan Fel"
+        ],
+        "baseAttackBonus": 7
+      },
+      "talentTrees": [
+        "Armor Specialist Talent Tree",
+        "Duelist Talent Tree",
+        "Lightsaber Combat Talent Tree",
+        "Knight's Armor Talent Tree",
+        "Knight's Resolve Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 1,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 2,
+          "features": [
+            "Force Technique"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 4,
+          "features": [
+            "Force Technique"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 6,
+          "features": [
+            "Force Technique"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 7,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 8,
+          "features": [
+            "Force Technique"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 9,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 10,
+          "features": [
+            "Force Technique"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Improviser",
+      "source": "User-provided prestige class XML",
+      "hitDie": 8,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 2,
+        "will": 4
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Mechanics",
+          "Use Computer"
+        ],
+        "feats": [
+          "Skill Focus (Mechanics)"
+        ],
+        "featAlternatives": [],
+        "talentRequirements": [],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Outlaw Tech Talent Tree",
+        "Improviser Talent Tree",
+        "Procurement Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 0,
+          "features": [
+            "Defense Bonuses",
+            "No Tools Required",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 1,
+          "features": [
+            "Contraband (2",
+            "000 credits)"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 2,
+          "features": [
+            "Contraband (3",
+            "000 credits)",
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 3,
+          "features": [
+            "Contraband (4",
+            "000 credits)"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 3,
+          "features": [
+            "Contraband (5",
+            "000 credits)",
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 4,
+          "features": [
+            "Contraband (6",
+            "000 credits)"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 5,
+          "features": [
+            "Contraband (7",
+            "000 credits)",
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 6,
+          "features": [
+            "Contraband (8",
+            "000 credits)"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 6,
+          "features": [
+            "Contraband (9",
+            "000 credits)",
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 7,
+          "features": [
+            "Contraband (10",
+            "000 credits)"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Independent Droid",
+      "source": "User-provided prestige class XML",
+      "hitDie": 12,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 2,
+        "will": 4
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Use Computer"
+        ],
+        "feats": [],
+        "featAlternatives": [],
+        "talentRequirements": [],
+        "requiredTalents": [],
+        "droidSystems": [
+          "Heuristic Processor"
+        ],
+        "species": [],
+        "manualApproval": [],
+        "heroicLevel": 3,
+        "droid": true
+      },
+      "talentTrees": [
+        "Autonomy Talent Tree",
+        "Specialized Droid Talent Tree",
+        "Elite Droid Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 0,
+          "features": [
+            "Defense Bonuses",
+            "Sapience",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 1,
+          "features": [
+            "Independent Spirit +1"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 2,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 3,
+          "features": [
+            "Independent Spirit +2"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 4,
+          "features": [
+            "Independent Spirit +3"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 6,
+          "features": [
+            "Independent Spirit +4"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 6,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 7,
+          "features": [
+            "Independent Spirit +5"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Infiltrator",
+      "source": "User-provided prestige class XML",
+      "hitDie": 8,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 4,
+        "will": 2
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Perception",
+          "Stealth"
+        ],
+        "feats": [
+          "Skill Focus (Stealth)"
+        ],
+        "featAlternatives": [],
+        "talentRequirements": [
+          {
+            "count": 2,
+            "trees": [
+              "Camouflage",
+              "Spy"
+            ]
+          }
+        ],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Camouflage Talent Tree",
+        "Bothan SpyNet Talent Tree",
+        "Infiltration Talent Tree",
+        "Spy Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 0,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 1,
+          "features": [
+            "Unarmed Stun (+1d_)"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 2,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 3,
+          "features": [
+            "Lead Infiltrator"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 4,
+          "features": [
+            "Unarmed Stun (+2d_)"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 6,
+          "features": [
+            "Lead Infiltrator (x2)"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 6,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 7,
+          "features": [
+            "Unarmed Stun (+3d_)"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Jedi Knight",
+      "source": "User-provided prestige class XML",
+      "hitDie": 10,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 0,
+        "will": 2
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Use the Force"
+        ],
+        "feats": [
+          "Force Sensitivity",
+          "Weapon Proficiency (Lightsabers)"
+        ],
+        "featAlternatives": [],
+        "talentRequirements": [],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [
+          "Special: Must have built their own Lightsaber",
+          "Special: Must be a member of The Jedi Force Tradition"
+        ],
+        "baseAttackBonus": 7
+      },
+      "talentTrees": [
+        "Armor Specialist Talent Tree",
+        "Duelist Talent Tree",
+        "Lightsaber Combat Talent Tree",
+        "Lightsaber Forms Talent Tree",
+        "Jedi Battlemaster Talent Tree",
+        "Jedi Shadow Talent Tree",
+        "Jedi Watchman Talent Tree",
+        "Jedi Archivist Talent Tree",
+        "Jedi Healer Talent Tree",
+        "Jedi Refugee Talent Tree",
+        "Jedi Artisan Talent Tree",
+        "Jedi Instructor Talent Tree",
+        "Jedi Investigator Talent Tree",
+        "Jedi Weapon Master Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 1,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 2,
+          "features": [
+            "Force Technique"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 4,
+          "features": [
+            "Force Technique"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 6,
+          "features": [
+            "Force Technique"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 7,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 8,
+          "features": [
+            "Force Technique"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 9,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 10,
+          "features": [
+            "Force Technique"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Jedi Master",
+      "source": "User-provided prestige class XML",
+      "hitDie": 10,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 0,
+        "will": 3
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Use the Force"
+        ],
+        "feats": [
+          "Force Sensitivity",
+          "Weapon Proficiency (Lightsabers)"
+        ],
+        "featAlternatives": [],
+        "talentRequirements": [],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [
+          "Force Techniques: At least one",
+          "Special: Must be a member of the Jedi Force Tradition"
+        ],
+        "heroicLevel": 12
+      },
+      "talentTrees": [
+        "Duelist Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 1,
+          "features": [
+            "Defense Bonuses",
+            "Fearless",
+            "Serenity",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 2,
+          "features": [
+            "Force Secret"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 3,
+          "features": [
+            "Force Secret",
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 4,
+          "features": [
+            "Force Secret"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 5,
+          "features": [
+            "Force Secret",
+            "Talent"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "name": "Martial Arts Master",
+      "source": "User-provided prestige class XML",
+      "hitDie": 10,
+      "defenseBonuses": {
+        "fortitude": 4,
+        "reflex": 2,
+        "will": 0
+      },
+      "prerequisites": {
+        "trainedSkills": [],
+        "feats": [
+          "Martial Arts I",
+          "Martial Arts II",
+          "Melee Defense"
+        ],
+        "featAlternatives": [
+          [
+            "Echani Training",
+            "Hijkata Training",
+            "K'tara Training",
+            "K'thri Training",
+            "Stava Training",
+            "Tae-Jitsu Training",
+            "Teräs Käsi Training",
+            "Wrruushi Training"
+          ]
+        ],
+        "talentRequirements": [
+          {
+            "count": 1,
+            "trees": [
+              "Brawler",
+              "Survivor"
+            ]
+          }
+        ],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "baseAttackBonus": 7
+      },
+      "talentTrees": [
+        "Awareness Talent Tree",
+        "Master of Teräs Käsi Talent Tree",
+        "Martial Arts Forms Talent Tree",
+        "Unarmed Mastery Talent Tree",
+        "Brawler Talent Tree",
+        "Survivor Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 1,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 2,
+          "features": [
+            "Tough as Durasteel +2"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 4,
+          "features": [
+            "Tough as Durasteel +4"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 6,
+          "features": [
+            "Tough as Durasteel +6"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 7,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 8,
+          "features": [
+            "Tough as Durasteel +8"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 9,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 10,
+          "features": [
+            "Tough as Durasteel +10"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Master Privateer",
+      "source": "User-provided prestige class XML",
+      "hitDie": 10,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 2,
+        "will": 4
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Deception",
+          "Pilot"
+        ],
+        "feats": [
+          "Vehicular Combat"
+        ],
+        "featAlternatives": [],
+        "talentRequirements": [
+          {
+            "count": 2,
+            "trees": [
+              "Misfortune",
+              "Smuggling",
+              "Spacer"
+            ]
+          }
+        ],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Infamy Talent Tree",
+        "Spacer Talent Tree",
+        "Privateer Talent Tree",
+        "Piracy Talent Tree",
+        "Misfortune Talent Tree",
+        "Smuggling Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 1,
+          "features": [
+            "Defense Bonuses",
+            "Lure of Piracy",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 2,
+          "features": [
+            "Veteran Privateer (1/Encounter)"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 4,
+          "features": [
+            "Veteran Privateer (2/Encounter)"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 6,
+          "features": [
+            "Veteran Privateer (3/Encounter)"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 7,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 8,
+          "features": [
+            "Veteran Privateer (4/Encounter)"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 9,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 10,
+          "features": [
+            "Veteran Privateer (5/Encounter)"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Medic",
+      "source": "User-provided prestige class XML",
+      "hitDie": 8,
+      "defenseBonuses": {
+        "fortitude": 4,
+        "reflex": 0,
+        "will": 2
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Knowledge (Life Sciences)",
+          "Treat Injury"
+        ],
+        "feats": [
+          "Surgical Expertise"
+        ],
+        "featAlternatives": [],
+        "talentRequirements": [],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Survivor Talent Tree",
+        "Advanced Medicine Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 0,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 1,
+          "features": [
+            "Medical Secret"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 2,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 3,
+          "features": [
+            "Medical Secret"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 4,
+          "features": [
+            "Medical Secret"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 6,
+          "features": [
+            "Medical Secret"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 6,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 7,
+          "features": [
+            "Medical Secret"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Melee Duelist",
+      "source": "User-provided prestige class XML",
+      "hitDie": 8,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 4,
+        "will": 2
+      },
+      "prerequisites": {
+        "trainedSkills": [],
+        "feats": [
+          "Melee Defense",
+          "Rapid Strike",
+          "Weapon Focus"
+        ],
+        "featAlternatives": [],
+        "talentRequirements": [],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "heroicLevel": 7,
+        "baseAttackBonus": 7
+      },
+      "talentTrees": [
+        "Brawler Talent Tree",
+        "Weapon Specialist Talent Tree",
+        "Melee Duelist Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 1,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 2,
+          "features": [
+            "Master of Movement (1/Encounter)"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 4,
+          "features": [
+            "Master of Movement (2/Encounter)"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 6,
+          "features": [
+            "Master of Movement (3/Encounter)"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 7,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 8,
+          "features": [
+            "Master of Movement (4/Encounter)"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 9,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 10,
+          "features": [
+            "Master of Movement (5/Encounter)"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Military Engineer",
+      "source": "User-provided prestige class XML",
+      "hitDie": 8,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 2,
+        "will": 0
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Mechanics",
+          "Use Computer"
+        ],
+        "feats": [],
+        "featAlternatives": [],
+        "talentRequirements": [],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "baseAttackBonus": 7
+      },
+      "talentTrees": [
+        "Outlaw Tech Talent Tree",
+        "Military Engineer Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 0,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 1,
+          "features": [
+            "Field-Created Weapon +1"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 2,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 3,
+          "features": [
+            "Field-Created Weapon +2"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 4,
+          "features": [
+            "Field-Created Weapon +3"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 6,
+          "features": [
+            "Field-Created Weapon +4"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 6,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 7,
+          "features": [
+            "Field-Created Weapon +5"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Officer",
+      "source": "User-provided prestige class XML",
+      "hitDie": 8,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 2,
+        "will": 4
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Knowledge (Tactics)"
+        ],
+        "feats": [],
+        "featAlternatives": [],
+        "talentRequirements": [
+          {
+            "count": 1,
+            "trees": [
+              "Leadership",
+              "Commando",
+              "Veteran"
+            ]
+          }
+        ],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [
+          "Special: Must belong to an organization with a military or paramilitary division, examples include the Trade Federation, the Galactic Empire, the Rebel Alliance, and the New Republic"
+        ],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Commando Talent Tree",
+        "Leadership Talent Tree",
+        "Military Tactics Talent Tree",
+        "Naval Officer Talent Tree",
+        "Fugitive Commander Talent Tree",
+        "Rebel Recruiter Talent Tree",
+        "Veteran Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 1,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 2,
+          "features": [
+            "Command Cover +1",
+            "Share Talent"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 4,
+          "features": [
+            "Command Cover +2",
+            "Share Talent"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 6,
+          "features": [
+            "Command Cover +3",
+            "Share Talent"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 7,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 8,
+          "features": [
+            "Command Cover +4",
+            "Share Talent"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 9,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 10,
+          "features": [
+            "Command Cover +5",
+            "Share Talent"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Outlaw",
+      "source": "User-provided prestige class XML",
+      "hitDie": 8,
+      "defenseBonuses": {
+        "fortitude": 2,
+        "reflex": 4,
+        "will": 0
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Stealth",
+          "Survival"
+        ],
+        "feats": [],
+        "featAlternatives": [],
+        "talentRequirements": [
+          {
+            "count": 1,
+            "trees": [
+              "Disgrace",
+              "Misfortune"
+            ]
+          }
+        ],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Fringer Talent Tree",
+        "Slicer Talent Tree",
+        "Survivor Talent Tree",
+        "Outlaw Talent Tree",
+        "Disgrace Talent Tree",
+        "Misfortune Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 0,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 1,
+          "features": [
+            "Fugitive +1"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 2,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 3,
+          "features": [
+            "Fugitive +2"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 4,
+          "features": [
+            "Fugitive +3"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 6,
+          "features": [
+            "Fugitive +4"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 6,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 7,
+          "features": [
+            "Fugitive +5"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Pathfinder",
+      "source": "User-provided prestige class XML",
+      "hitDie": 10,
+      "defenseBonuses": {
+        "fortitude": 4,
+        "reflex": 2,
+        "will": 0
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Perception",
+          "Survival"
+        ],
+        "feats": [],
+        "featAlternatives": [],
+        "talentRequirements": [
+          {
+            "count": 2,
+            "trees": [
+              "Awareness",
+              "Camouflage",
+              "Survivor"
+            ]
+          }
+        ],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Awareness Talent Tree",
+        "Survivor Talent Tree",
+        "Pathfinder Talent Tree",
+        "Camouflage Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 0,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 1,
+          "features": [
+            "Create Cover (1 Square)"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 2,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 3,
+          "features": [
+            "Create Cover (2 Squares)"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 4,
+          "features": [
+            "Create Cover (3 Squares)"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 6,
+          "features": [
+            "Create Cover (4 Squares)"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 6,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 7,
+          "features": [
+            "Create Cover (5 Squares)"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Saboteur",
+      "source": "User-provided prestige class XML",
+      "hitDie": 8,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 2,
+        "will": 4
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Deception",
+          "Mechanics",
+          "Use Computer"
+        ],
+        "feats": [],
+        "featAlternatives": [],
+        "talentRequirements": [],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Misfortune Talent Tree",
+        "Slicer Talent Tree",
+        "Sabotage Talent Tree",
+        "Turret Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 0,
+          "features": [
+            "Defense Bonuses",
+            "Talent",
+            "Unexpected Results"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 1,
+          "features": [
+            "Destructive"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 2,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 3,
+          "features": [
+            "Quick Sabotage (Simple Devices)"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 4,
+          "features": [
+            "Quick Sabotage (Tricky Devices)"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 6,
+          "features": [
+            "Quick Sabotage (Complex Devices)"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 6,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 7,
+          "features": [
+            "Master Saboteur"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Shaper",
+      "source": "User-provided prestige class XML",
+      "hitDie": 8,
+      "defenseBonuses": {
+        "fortitude": 2,
+        "reflex": 0,
+        "will": 4
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Knowledge (Life Sciences)",
+          "Treat Injury"
+        ],
+        "feats": [
+          "Biotech Specialist"
+        ],
+        "featAlternatives": [],
+        "talentRequirements": [],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [
+          "Yuuzhan Vong"
+        ],
+        "manualApproval": [],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Advanced Medicine Talent Tree",
+        "Implant Talent Tree",
+        "Shaper Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 0,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 1,
+          "features": [
+            "Shaper Lore +1"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 2,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 3,
+          "features": [
+            "Shaper Lore +2"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 4,
+          "features": [
+            "Shaper Lore +3",
+            "Shaper Hand"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 6,
+          "features": [
+            "Shaper Lore +4"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 6,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 7,
+          "features": [
+            "Shaper Lore +5"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Sith Apprentice",
+      "source": "User-provided prestige class XML",
+      "hitDie": 10,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 0,
+        "will": 2
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Use the Force"
+        ],
+        "feats": [
+          "Force Sensitivity",
+          "Weapon Proficiency (Lightsabers)"
+        ],
+        "featAlternatives": [],
+        "talentRequirements": [],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [
+          "Dark Side Score: Your Dark Side Score must be equal to your Wisdom score",
+          "Special: Must be a member of The Sith"
+        ],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Armor Specialist Talent Tree",
+        "Duelist Talent Tree",
+        "Lightsaber Combat Talent Tree",
+        "Sith Talent Tree",
+        "Sith Commander Talent Tree",
+        "Sith Alchemy Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 1,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 2,
+          "features": [
+            "Force Technique"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 4,
+          "features": [
+            "Force Technique"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 6,
+          "features": [
+            "Force Technique"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 7,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 8,
+          "features": [
+            "Force Technique"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 9,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 10,
+          "features": [
+            "Force Technique"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "Sith Lord",
+      "source": "User-provided prestige class XML",
+      "hitDie": 10,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 0,
+        "will": 3
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Use the Force"
+        ],
+        "feats": [
+          "Force Sensitivity",
+          "Weapon Proficiency (Lightsabers)"
+        ],
+        "featAlternatives": [],
+        "talentRequirements": [],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [
+          "Force Techniques: At least one",
+          "Dark Side Score: Your Dark Side Score must be equal to your Wisdom score",
+          "Special: Must be a member of The Sith"
+        ],
+        "heroicLevel": 12
+      },
+      "talentTrees": [
+        "Sith Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 1,
+          "features": [
+            "Defense Bonuses",
+            "Fearless",
+            "Talent",
+            "Temptation"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 2,
+          "features": [
+            "Force Secret"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 3,
+          "features": [
+            "Force Secret",
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 4,
+          "features": [
+            "Force Secret"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 5,
+          "features": [
+            "Force Secret",
+            "Talent"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "name": "Vanguard",
+      "source": "User-provided prestige class XML",
+      "hitDie": 10,
+      "defenseBonuses": {
+        "fortitude": 0,
+        "reflex": 0,
+        "will": 0
+      },
+      "prerequisites": {
+        "trainedSkills": [
+          "Perception",
+          "Stealth"
+        ],
+        "feats": [],
+        "featAlternatives": [],
+        "talentRequirements": [
+          {
+            "count": 2,
+            "trees": [
+              "Camouflage",
+              "Commando"
+            ]
+          }
+        ],
+        "requiredTalents": [],
+        "droidSystems": [],
+        "species": [],
+        "manualApproval": [],
+        "heroicLevel": 7
+      },
+      "talentTrees": [
+        "Awareness Talent Tree",
+        "Survivor Talent Tree",
+        "Vanguard Talent Tree",
+        "Camouflage Talent Tree",
+        "Commando Talent Tree"
+      ],
+      "progression": [
+        {
+          "level": 1,
+          "baseAttackBonus": 1,
+          "features": [
+            "Defense Bonuses",
+            "Talent"
+          ]
+        },
+        {
+          "level": 2,
+          "baseAttackBonus": 2,
+          "features": [
+            "Surprise Attack +1"
+          ]
+        },
+        {
+          "level": 3,
+          "baseAttackBonus": 3,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 4,
+          "baseAttackBonus": 4,
+          "features": [
+            "Surprise Attack +2"
+          ]
+        },
+        {
+          "level": 5,
+          "baseAttackBonus": 5,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 6,
+          "baseAttackBonus": 6,
+          "features": [
+            "Surprise Attack +3"
+          ]
+        },
+        {
+          "level": 7,
+          "baseAttackBonus": 7,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 8,
+          "baseAttackBonus": 8,
+          "features": [
+            "Surprise Attack +4"
+          ]
+        },
+        {
+          "level": 9,
+          "baseAttackBonus": 9,
+          "features": [
+            "Talent"
+          ]
+        },
+        {
+          "level": 10,
+          "baseAttackBonus": 10,
+          "features": [
+            "Surprise Attack +5"
+          ]
+        }
+      ],
+      "talentLevels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ]
+    }
+  ]
+}

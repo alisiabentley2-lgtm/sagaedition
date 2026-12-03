@@ -1,0 +1,532 @@
+{
+  "format": "Saga Edition Starship Maneuver catalog",
+  "version": 1,
+  "source": "Star Wars Saga Edition Wiki (Fandom)",
+  "sourceUrl": "https://swse.fandom.com/wiki/Starship_Maneuvers",
+  "license": "Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "changes": "Converted from the supplied XML export to structured JSON; wiki markup was normalized to readable text. Each entry retains its source article, contributor, and revision ID.",
+  "entries": [
+    {
+      "name": "Ackbar Slash",
+      "summary": "A starship tactic made famous by the Mon Calamari Admiral Ackbar, the Ackbar Slash involves a ship moving into the midst of enemy forces in order to cause an opponent to strike its own allies.",
+      "action": "Reaction",
+      "targets": "One adjacent opponent.",
+      "categories": [
+        "Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "A starship tactic made famous by the Mon Calamari Admiral Ackbar, the Ackbar Slash involves a ship moving into the midst of enemy forces in order to cause an opponent to strike its own allies.\nTime: Reaction\nTargets: One adjacent opponent.\nMake a Pilot check. When you are the target of an attack made by an adjacent opponent that misses, you may activate this maneuver. The result of the check determines the effects, if any:\n20: The missed attack is instead redirected to a different adjacent opponent of your choice. Compare the original attack roll to the Reflex Defense of the new target; if the attack roll exceeds the target's Reflex Defense, resolve damage as normal.\n25: The missed attack is instead redirected to a different adjacent opponent of your choice. Compare the original attack roll (with a +1 maneuver bonus) to the Reflex Defense of the new target; if the attack roll exceeds the target's Reflex Defense, resolve damage as normal.\n30: The missed attack is instead redirected to a different adjacent opponent of your choice. Compare the original attack roll (with a +2 maneuver bonus) to the Reflex Defense of the new target; if the attack roll exceeds the target's Reflex Defense, resolve damage as normal.\n35: The missed attack is instead redirected to a different adjacent opponent of your choice. Compare the original attack roll (with a +5 maneuver bonus) to the Reflex Defense of the new target; if the attack roll exceeds the target's Reflex Defense, resolve damage as normal.",
+      "sourcePage": "https://swse.fandom.com/wiki/Ackbar_Slash",
+      "contributor": "LilLiteralist",
+      "revisionId": "87844"
+    },
+    {
+      "name": "Afterburn",
+      "summary": "This maneuver allows a Pilot to throttle up and blast past enemies, to avoid becoming entangled in Dogfights.",
+      "action": "Full-Round Action",
+      "targets": "Self",
+      "categories": [
+        "Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This maneuver allows a Pilot to throttle up and blast past enemies, to avoid becoming entangled in Dogfights.\nTime: Full-Round Action\nTargets: Self\nMake a Pilot check. The result of the check determines the effects, if any:\n15: You immediately take the All-Out Movement Action as a Free Action. Additionally, during this Action you gain a +1 maneuver bonus on all Pilot checks made to resist another Pilot initiating a Dogfight.\n20: You immediately take the All-Out Movement Action as a Free Action. Additionally, during this Action you gain a +2 maneuver bonus on all Pilot checks made to resist another Pilot initiating a Dogfight.\n25: You immediately take the All-Out Movement Action as a Free Action. Additionally, during this Action you gain a +5 maneuver bonus on all Pilot checks made to resist another Pilot initiating a Dogfight.\n30: You immediately take the All-Out Movement Action as a Free Action. Additionally, during this Action you gain a +10 maneuver bonus on all Pilot checks made to resist another Pilot initiating a Dogfight.",
+      "sourcePage": "https://swse.fandom.com/wiki/Afterburn",
+      "contributor": "Chellewalker",
+      "revisionId": "52875"
+    },
+    {
+      "name": "Angle Deflector Shields",
+      "summary": "This Attack Pattern focuses deflector shields in a particular direction, making it easier to absorb incoming attacks from a certain angle.",
+      "action": "Swift Action",
+      "targets": "Self (special, see below)",
+      "categories": [
+        "Starship Maneuvers",
+        "Attack Pattern Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This Attack Pattern focuses deflector shields in a particular direction, making it easier to absorb incoming attacks from a certain angle.\n[Attack Pattern]\nTime: Swift Action\nTargets: Self (special, see below)\nMake a Pilot check. If you succeed on a DC 15 Pilot check, you successfully activate this maneuver. While you are engaged in combat, choose a single other Vehicle as the target of Angle Deflector Shields. Your Shield Rating is considered double for the purpose of absorbing attacks originating from that particular target. However, your Shield Rating is considered halved (rounded down) for the purpose of absorbing attacks from all other opponents.\nYou may change the target of this Attack Pattern as a Swift Action.\nSpecial: You must be Piloting a Vehicle that has SR 5 or more to use Angle Deflector Shields.\nYou may choose to deactivate this Attack Pattern with a Swift Action. This maneuver remains spent if you do so.",
+      "sourcePage": "https://swse.fandom.com/wiki/Angle_Deflector_Shields",
+      "contributor": "LilLiteralist",
+      "revisionId": "87845"
+    },
+    {
+      "name": "Attack Formation Zeta Nine",
+      "summary": "This Attack Pattern is typically used to approach Capital Ships or other vessels that have heavy firepower. It emphasizes the role of shields over firepower.",
+      "action": "Swift Action",
+      "targets": "Self",
+      "categories": [
+        "Starship Maneuvers",
+        "Attack Pattern Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This Attack Pattern is typically used to approach Capital Ships or other vessels that have heavy firepower. It emphasizes the role of shields over firepower.\n[Attack Pattern]\nTime: Swift Action\nTargets: Self\nMake a Pilot check. If you succeed on a DC 20 Pilot check, you successfully activate this maneuver. While you are using Attack Formation Zeta Nine as your chosen Attack Pattern, you subtract 1 die of damage from all Vehicle Weapon damage rolls to add +20 to your Vehicle's Shield Rating.\nSpecial: You must be Piloting a Vehicle that has SR 5 or more to use Attack Formation Zeta Nine.\nYou may choose to deactivate this Attack Pattern with a Swift Action. This maneuver remains spent if you do so.",
+      "sourcePage": "https://swse.fandom.com/wiki/Attack_Formation_Zeta_Nine",
+      "contributor": "Chellewalker",
+      "revisionId": "16375"
+    },
+    {
+      "name": "Attack Pattern Delta",
+      "summary": "This Attack Pattern utilizes close-range maneuvering by allied ships to make it more difficult to target and hit an individual vessel. The Attack Pattern typically requires the vessels to fly in a straight line toward their target, shielding the ships to the rear.",
+      "action": "Swift Action",
+      "targets": "Self",
+      "categories": [
+        "Starship Maneuvers",
+        "Attack Pattern Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This Attack Pattern utilizes close-range maneuvering by allied ships to make it more difficult to target and hit an individual vessel. The Attack Pattern typically requires the vessels to fly in a straight line toward their target, shielding the ships to the rear.\n[Attack Pattern]\nTime: Swift Action\nTargets: Self\nMake a Pilot check. If you succeed on a DC 20 Pilot check, you successfully activate this maneuver. While you are using Attack Pattern Delta as your chosen Attack Pattern, you gain a +1 maneuver bonus to your Vehicle's Reflex Defense any time you are adjacent to an allied Starfighter or Airspeeder.\nSpecial: If any adjacent allies are using Attack Pattern Delta as well, your maneuver bonus to Reflex Defense increases to +2.",
+      "sourcePage": "https://swse.fandom.com/wiki/Attack_Pattern_Delta",
+      "contributor": "Chellewalker",
+      "revisionId": "16371"
+    },
+    {
+      "name": "Corellian Slip",
+      "summary": "A teamwork-focused Starfighter tactic, the Corellian Slip maneuver allows a Pilot to destroy an opposing Starship that threatens one of his or her allies by flying at the enemy vessel head-on.",
+      "action": "Full-Round Action",
+      "targets": "One enemy Airspeeder or Starfighter within (2 x your Vehicle's Speed) squares.",
+      "categories": [
+        "Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "A teamwork-focused Starfighter tactic, the Corellian Slip maneuver allows a Pilot to destroy an opposing Starship that threatens one of his or her allies by flying at the enemy vessel head-on.\nTime: Full-Round Action\nTargets: One enemy Airspeeder or Starfighter within (2 x your Vehicle's Speed) squares.\nMake a Pilot check. When you activate this maneuver, you move up to twice your Vehicle's Speed in a straight line through your opponent's square. If something halts your movement before you enter your opponent's square (such as being drawn into a Dogfight), the maneuver fails to activate. When you enter your opponent's square, you make an attack as a Free Action against the target. The result of the check determines the effects, if any:\n15: If you destroy your target with your attack, a Collision does not occur.\n20: You receive a +1 circumstance bonus to your attack roll. Additionally, if you destroy your target with your attack, a Collision does not occur.\n25: You receive a +1 circumstance bonus to your attack roll and deal +1 die of damage. Additionally, if you destroy your target with your attack, a Collision does not occur.\n30: You receive a +2 circumstance bonus to your attack roll and deal +1 die of damage. Additionally, if you destroy your target with your attack, a Collision does not occur.\n35: You receive a +2 circumstance bonus to your attack roll and deal +2 dice of damage. Additionally, if you destroy your target with your attack, a Collision does not occur.",
+      "sourcePage": "https://swse.fandom.com/wiki/Corellian_Slip",
+      "contributor": "LilLiteralist",
+      "revisionId": "87846"
+    },
+    {
+      "name": "Counter",
+      "summary": "This maneuver allows a Pilot to take a quick action while engaged in a Dogfight after being the target of an attack.",
+      "action": "Reaction",
+      "targets": "Self",
+      "categories": [
+        "Starship Maneuvers",
+        "Dogfight Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This maneuver allows a Pilot to take a quick action while engaged in a Dogfight after being the target of an attack.\n[Dogfight]\nTime: Reaction\nTargets: Self\nMake a Pilot check. The result of the check determines the effects, if any:\n20: You may immediately take one Swift Action.\n25: You may immediately take one Move Action.\n30: You may immediately take one Standard Action.",
+      "sourcePage": "https://swse.fandom.com/wiki/Counter",
+      "contributor": "Chellewalker",
+      "revisionId": "87288"
+    },
+    {
+      "name": "Darklighter Spin",
+      "summary": "Originally an improvised combat maneuver, the Darklighter Spin maneuver allows you to attack multiple targets with your Starship's weapons.",
+      "action": "Standard Action",
+      "targets": "Self",
+      "categories": [
+        "Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "Originally an improvised combat maneuver, the Darklighter Spin maneuver allows you to attack multiple targets with your Starship's weapons.\nTime: Standard Action\nTargets: Self\nMake a Pilot check. You may make a Starship Scale Area Attack with a Vehicle Weapon even if it is not normally capable of making Area Attacks at Starship Scale. The Vehicle Weapon must be capable of Autofire. The result of the check determines success of your attack:\n25: You may make an Autofire attack at the normal -5 penalty.\n30: You may make an Autofire attack with a -2 penalty to the attack roll (instead of the normal -5 penalty).\n35: You may make an Autofire attack without penalty.",
+      "sourcePage": "https://swse.fandom.com/wiki/Darklighter_Spin",
+      "contributor": "LilLiteralist",
+      "revisionId": "87847"
+    },
+    {
+      "name": "Devastating Hit",
+      "summary": "This maneuver lets you score an incredibly precise hit on the target, punching holes in vital systems and potentially disabling your target.",
+      "action": "Standard Action",
+      "targets": "A single Vehicle within range.",
+      "categories": [
+        "Starship Maneuvers",
+        "Gunner Starship Maneuvers",
+        "Fleet Maneuvers",
+        "Gunner Fleet Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This maneuver lets you score an incredibly precise hit on the target, punching holes in vital systems and potentially disabling your target.\n[Gunner]\nTime: Standard Action\nTargets: A single Vehicle within range.\nMake an attack roll. The result of the attack roll determines the effects, if any:\nExceeds Target's Reflex Defense: You deal normal weapon damage to the target, +1 extra die of damage.\nExceeds Target's Reflex Defense by 5: You deal normal weapon damage to the target, +2 extra dice of damage.\nExceeds Target's Reflex Defense by 10: You deal normal weapon damage to the target, +3 extra dice of damage.",
+      "sourcePage": "https://swse.fandom.com/wiki/Devastating_Hit",
+      "contributor": "Chellewalker",
+      "revisionId": "52889"
+    },
+    {
+      "name": "Engine Hit",
+      "summary": "This maneuver allows you to target an opponent's engines, slowing them down with a successful hit.",
+      "action": "Reaction",
+      "targets": "One Vehicle that you just attacked.",
+      "categories": [
+        "Starship Maneuvers",
+        "Gunner Starship Maneuvers",
+        "Fleet Maneuvers",
+        "Gunner Fleet Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This maneuver allows you to target an opponent's engines, slowing them down with a successful hit.\n[Gunner]\nTime: Reaction\nTargets: One Vehicle that you just attacked.\nMake an attack roll. If you deal damage to a Vehicle with a Critical Hit or deal damage to a Vehicle that is equal to or greater than its Damage Threshold, you may activate this maneuver as a Reaction. Compare the result of your attack roll to the target's Reflex Defense to determine the effects, if any:\nExceeds Target's Reflex Defense: Target's Speed is reduced by 1 square for the remainder of the encounter. An Engineer aboard the target ship may spend a Full-Round Action to repair the damage to the engines (DC 20 Mechanics check).\nExceeds Target's Reflex Defense by 5: Target's Speed is reduced by 2 squares for the remainder of the encounter. An Engineer aboard the target ship may spend a Full-Round Action to repair the damage to the engines (DC 25 Mechanics check).\nExceeds Target's Reflex Defense by 10: Target's Speed is reduced by 3 squares for the remainder of the encounter. An Engineer aboard the target ship may spend a Full-Round Action to repair the damage to the engines (DC 30 Mechanics check).",
+      "sourcePage": "https://swse.fandom.com/wiki/Engine_Hit",
+      "contributor": "LilLiteralist",
+      "revisionId": "88927"
+    },
+    {
+      "name": "Evasive Action",
+      "summary": "This maneuver allows a Starship to slip free of close pursuit, escaping from a Dogfight more easily.",
+      "action": "Move Action",
+      "targets": "Self",
+      "categories": [
+        "Starship Maneuvers",
+        "Dogfight Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This maneuver allows a Starship to slip free of close pursuit, escaping from a Dogfight more easily.\n[Dogfight]\nTime: Move Action\nTargets: Self\nMake a Pilot check. The result of the check determines the effects, if any:\n15: You immediately attempt to disengage from the Dogfight (no action required). You gain a +2 bonus on your opposed Pilot check to Disengage.\n20: You immediately attempt to disengage from the Dogfight (no action required). You gain a +5 bonus on your opposed Pilot check to Disengage.\n25: You immediately attempt to disengage from the Dogfight (no action required). You gain a +10 bonus on your opposed Pilot check to Disengage.\n30: You immediately attempt to disengage from the Dogfight (no action required). You gain a +20 bonus on your opposed Pilot check to Disengage.",
+      "sourcePage": "https://swse.fandom.com/wiki/Evasive_Action",
+      "contributor": "LilLiteralist",
+      "revisionId": "87848"
+    },
+    {
+      "name": "Explosive Shot",
+      "summary": "You target critical ship systems and fuel cells, causing your target to explode with incredible force.",
+      "action": "Reaction",
+      "targets": "All targets adjacent to a ship you just destroyed.",
+      "categories": [
+        "Starship Maneuvers",
+        "Gunner Starship Maneuvers",
+        "Fleet Maneuvers",
+        "Gunner Fleet Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "You target critical ship systems and fuel cells, causing your target to explode with incredible force.\n[Gunner]\nTime: Reaction\nTargets: All targets adjacent to a ship you just destroyed.\nMake an attack roll. Compare the result of the attack roll to the Reflex Defense of all targets adjacent to a Vehicle you just destroyed. The result of the attack roll determines the effects, if any:\nExceeds Target's Reflex Defense: The target is caught in the explosion of the destroyed ship, dealing 3d10x2 points of damage to the target.\nExceeds Target's Reflex Defense by 5: The target is caught in the explosion of the destroyed ship, dealing 4d10x2 points of damage to the target.\nExceeds Target's Reflex Defense by 10: The target is caught in the explosion of the destroyed ship, dealing 5d10x2 points of damage to the target.\n\nSpecial: You activate this maneuver as a Reaction to making an attack that destroys a Vehicle (that is, reduces the target Vehicle to 0 Hit Points with an attack that deals damage equal to or exceeding the target's Damage Threshold).Category:Starship Maneuvers",
+      "sourcePage": "https://swse.fandom.com/wiki/Explosive_Shot",
+      "contributor": "Polygoncount",
+      "revisionId": "86924"
+    },
+    {
+      "name": "Howlrunner Formation",
+      "summary": "This Attack Pattern divides an attacking force into two or more groups, making it easier to attack an enemy's flanks.",
+      "action": "Swift Action",
+      "targets": "Self",
+      "categories": [
+        "Starship Maneuvers",
+        "Attack Pattern Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This Attack Pattern divides an attacking force into two or more groups, making it easier to attack an enemy's flanks.\n[Attack Pattern]\nTime: Swift Action\nTargets: Self\nMake a Pilot check. If you succeed on a DC 20 Pilot check, you successfully activate this maneuver. While you are using Howlrunner Formation as your chosen Attack Pattern, you gain a +1 maneuver bonus on attack rolls made with Vehicle Weapons while adjacent to any other allied Airspeeder or Starfighter.\nSpecial: If any adjacent allies are using Howlrunner Formation as well, your maneuver bonus on attack rolls increases to +2.",
+      "sourcePage": "https://swse.fandom.com/wiki/Howlrunner_Formation",
+      "contributor": "Chellewalker",
+      "revisionId": "16405"
+    },
+    {
+      "name": "I Have You Now",
+      "summary": "This maneuver allows a ship to close in on its target, striking from short range with devastating effect.",
+      "action": "Swift Action",
+      "targets": "One adjacent Vehicle.",
+      "categories": [
+        "Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This maneuver allows a ship to close in on its target, striking from short range with devastating effect.\nTime: Swift Action\nTargets: One adjacent Vehicle.\nMake a Pilot check. The result of the check determines the effects, if any:\n15: If you successfully damage the target of this maneuver this turn, compare your attack roll to the target's Fortitude Defense. If your attack roll exceeds the target's Fortitude Defense, the target moves -1 step down the Condition Track.\n20: You gain a +1 maneuver bonus to your next attack roll made against the chosen target. Additionally, if you successfully damage the target of this maneuver this turn, compare your attack roll to the target's Fortitude Defense. If your attack roll exceeds the target's Fortitude Defense, the target moves -1 step down the Condition Track.\n25: You gain a +2 maneuver bonus to your next attack roll made against the chosen target. Additionally, if you successfully damage the target of this maneuver this turn, compare your attack roll to the target's Fortitude Defense. If your attack roll exceeds the target's Fortitude Defense, the target moves -1 step down the Condition Track.\n30: You gain a +5 maneuver bonus to your next attack roll made against the chosen target. Additionally, if you successfully damage the target of this maneuver this turn, compare your attack roll to the target's Fortitude Defense. If your attack roll exceeds the target's Fortitude Defense, the target moves -1 step down the Condition Track.",
+      "sourcePage": "https://swse.fandom.com/wiki/I_Have_You_Now",
+      "contributor": "Polygoncount",
+      "revisionId": "66008"
+    },
+    {
+      "name": "Intercept",
+      "summary": "You use The Force to telekinetically hurl a small object in the path of an incoming projectile, preventing it from striking you.",
+      "action": "Reaction",
+      "targets": "One incoming ranged attack targeting you.",
+      "categories": [
+        "Force Powers",
+        "Telekinetic Force Powers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "You use The Force to telekinetically hurl a small object in the path of an incoming projectile, preventing it from striking you.\n[Telekinetic]\nTime: Reaction\nTargets: One incoming ranged attack targeting you.\nMake a Use the Force check. If your Use the Force check equals or exceeds the attack roll result of the incoming ranged attack (including all modifiers), you negate the attack against you.\nSpecial: You can use this Force Power to negate an object being used as a projectile weapon with the Move Light Object application of the Use the Force skill, or the Move Object Force Power. In both cases, the DC for your Use the Force check is equal to the Use the Force check made by the opponent targeting you with the projectile. If you are successful, the object being used as a projectile weapon does not hit you, and deals no damage to you. Additionally, if the object was moved with the Move Object Force Power, the activator of that Force Power can no longer maintain the Move Object Force Power on that object.\nYou can spend a Force Point to use this Force Power to intercept some of the barrage of shots from a ranged weapon set on Autofire. If you succeed on the Use the Force check, you take half damage if the Autofire attack hits, and no damage if the Autofire attack misses.",
+      "sourcePage": "https://swse.fandom.com/wiki/Intercept",
+      "contributor": "LilLiteralist",
+      "revisionId": "86343"
+    },
+    {
+      "name": "Segnor's Loop",
+      "summary": "This maneuver allows a Pilot to accelerate quickly away from an opponent before returning to make an attack.",
+      "action": "Reaction",
+      "targets": "One target within range.",
+      "categories": [
+        "Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This maneuver allows a Pilot to accelerate quickly away from an opponent before returning to make an attack.\nTime: Reaction\nTargets: One target within range.\nMake a Pilot check. If you end your turn further away from your target than when your turn began, you may activate this maneuver as a Reaction to make an immediate Attack Run against that target. The result of your Pilot check determines the penalty to your Reflex Defense imposed by the Attack Run:\n20: The Attack Run imposes a -10 penalty to your Reflex Defense instead of the normal -2.\n25: The Attack Run imposes a -5 penalty to your Reflex Defense instead of the normal -2.\n30: The Attack Run imposes the normal -2 penalty to your Reflex Defense.\n35: The Attack Run imposes a -1 penalty to your Reflex Defense instead of the normal -2.",
+      "sourcePage": "https://swse.fandom.com/wiki/Segnor's_Loop",
+      "contributor": "Chellewalker",
+      "revisionId": "52909"
+    },
+    {
+      "name": "Shield Hit",
+      "summary": "This maneuver allows you to target an opponent's shield generators, reducing their effectiveness with a successful hit.",
+      "action": "Standard Action",
+      "targets": "A single Vehicle within range.",
+      "categories": [
+        "Starship Maneuvers",
+        "Gunner Starship Maneuvers",
+        "Fleet Maneuvers",
+        "Gunner Fleet Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This maneuver allows you to target an opponent's shield generators, reducing their effectiveness with a successful hit.\n[Gunner]\nTime: Standard Action\nTargets: A single Vehicle within range.\nMake an attack roll. If your attack roll exceeds the target's Reflex Defense, you deal normal weapon damage to the target (reduced by Damage Reduction and Shield Rating as normal). Additionally, the target has its shield reduced in power by the attack. The amount by which the target's SR is reduced depends on the result of your attack roll:\nExceeds Target's Reflex Defense: Target's Shield Rating is reduced by 5. A System Operator aboard the target ship may use the Recharge Shields Action to restore the loss to Shield Rating as normal.\nExceeds Target's Reflex Defense by 5: Target's Shield Rating is reduced by 10. A System Operator aboard the target ship may use the Recharge Shields Action to restore the loss to Shield Rating as normal.\nExceeds Target's Reflex Defense by 10: Target's Shield Rating is reduced by 15. A System Operator aboard the target ship may use the Recharge Shields Action to restore the loss to Shield Rating as normal.\n\nSpecial: The damage from your attack is reduced normally by the target's DR and SR; apply the effect of Shield Hit after resolving damage. If your damage exceeds the SR of the target's shields, its Shield Rating is reduced by 5 in addition to any effects from this maneuver.Category:Starship Maneuvers",
+      "sourcePage": "https://swse.fandom.com/wiki/Shield_Hit",
+      "contributor": "LilLiteralist",
+      "revisionId": "88928"
+    },
+    {
+      "name": "Skim the Surface",
+      "summary": "This maneuver allows a Starship to get down beneath a larger ship's shields, dealing damage that bypasses shields and directly impacts on the hull.",
+      "action": "Full-Round Action",
+      "targets": "One Starship of Colossal (Frigate) or larger in size whose Fighting Space you fly through.",
+      "categories": [
+        "Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This maneuver allows a Starship to get down beneath a larger ship's shields, dealing damage that bypasses shields and directly impacts on the hull.\nTime: Full-Round Action\nTargets: One Starship of Colossal (Frigate) or larger in size whose Fighting Space you fly through.\nMake a Pilot check. You may move up to twice your Speed, passing through the target's Fighting Space before ending your turn in an unoccupied square. When you enter the target's Fighting Space, you attempt to dip below the target's shields, allowing you to make a single Vehicle Weapon attack against the target that ignores the target's Shield Rating. You take a penalty on your attack roll while making this attack, determined by the result of your Pilot check:\n20: You take a -10 penalty on your attack roll.\n25: You take a -5 penalty on your attack roll.\n30: You take a -2 penalty on your attack roll.\n35: You take a -1 penalty on your attack roll.\n\nAny Gunners aboard a ship using Skim the Surface that have Readied an Action during the maneuver may take their attacks when the Pilot does. Such attacks ignore SR and take the same penalties on the attack roll as the Pilot does. A Gunner who Readies an Action to attack in this way moves his or her place in the Initiative Order to immediately before the Pilot's, as normal.",
+      "sourcePage": "https://swse.fandom.com/wiki/Skim_the_Surface",
+      "contributor": "LilLiteralist",
+      "revisionId": "87851"
+    },
+    {
+      "name": "Skywalker Loop",
+      "summary": "This maneuver allows a Pilot to loop a Vehicle through the same location it just left, launching a surprise attack on an unsuspecting opponent.",
+      "action": "Reaction",
+      "targets": "One target engaged in a Dogfight with you.",
+      "categories": [
+        "Starship Maneuvers",
+        "Dogfight Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This maneuver allows a Pilot to loop a Vehicle through the same location it just left, launching a surprise attack on an unsuspecting opponent.\n[Dogfight]\nTime: Reaction\nTargets: One target engaged in a Dogfight with you.\nMake a Pilot check. If you are engaged in a Dogfight and an opponent fails their opposed Pilot check to make an attack against you, you may activate this maneuver with a DC 20 Pilot check as a Reaction. If successful, you may make an Attack of Opportunity against that opponent.",
+      "sourcePage": "https://swse.fandom.com/wiki/Skywalker_Loop",
+      "contributor": "Jshguyer",
+      "revisionId": "19774"
+    },
+    {
+      "name": "Snap Roll",
+      "summary": "This maneuver lets a Pilot peel his or her Vehicle away from its current location with incredible speed, causing attackers to fire at where it was just moments ago.",
+      "action": "Reaction",
+      "targets": "Self",
+      "categories": [
+        "Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This maneuver lets a Pilot peel his or her Vehicle away from its current location with incredible speed, causing attackers to fire at where it was just moments ago.\nTime: Reaction\nTargets: Self\nMake a Pilot check. Your Pilot check result replaces your Reflex Defense until the start of your next turn. If your Pilot check result is lower than your normal Reflex Defense, you may choose to retain your normal Reflex Defense.\nSpecial: You use this maneuver as a Reaction to an incoming attack; when you do so, you make your Pilot check and replace your Reflex Defense before the result of that attack is resolved. You must declare that you are using this maneuver before the attack is resolved and damage is rolled.",
+      "sourcePage": "https://swse.fandom.com/wiki/Snap_Roll",
+      "contributor": "Chellewalker",
+      "revisionId": "16451"
+    },
+    {
+      "name": "Strike Formation",
+      "summary": "Pilots who use a Strike Formation Attack Pattern devote themselves to overwhelming an enemy with damage rather than concerning themselves with their own defense.",
+      "action": "Swift Action",
+      "targets": "Self",
+      "categories": [
+        "Starship Maneuvers",
+        "Attack Pattern Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "Pilots who use a Strike Formation Attack Pattern devote themselves to overwhelming an enemy with damage rather than concerning themselves with their own defense.\n[Attack Pattern]\nTime: Swift Action\nTargets: Self\nMake a Pilot check. If you succeed on a DC 20 Pilot check, you activate this maneuver. While you are using Strike Formation as your chosen Attack Pattern, you add +1 die of damage as a maneuver bonus on all damage rolls made with Weapon Systems aboard your ship, but take a -2 penalty to your Reflex Defense as well.\nSpecial: You may choose to deactivate this Attack Pattern at any time with a Swift Action. This maneuver remains spent if you do so.",
+      "sourcePage": "https://swse.fandom.com/wiki/Strike_Formation",
+      "contributor": "Chellewalker",
+      "revisionId": "16460"
+    },
+    {
+      "name": "Tallon Roll",
+      "summary": "This maneuver allows a pursuing Starfighter to stay with a maneuvering opponent even when it's target is attempting to escape.",
+      "action": "Reaction",
+      "targets": "One target engaged in a Dogfight with you.",
+      "categories": [
+        "Starship Maneuvers",
+        "Dogfight Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This maneuver allows a pursuing Starfighter to stay with a maneuvering opponent even when it's target is attempting to escape.\n[Dogfight]\nTime: Reaction\nTargets: One target engaged in a Dogfight with you.\nMake a Pilot check. Whenever you are engaged in a Dogfight and one of your opponents attempts to disengage from that Dogfight, you may activate this maneuver as a Reaction. The result of your Pilot check determines the effects of this maneuver:\n20: If the target fails to Disengage, you may make an Attack of Opportunity against the target.\n25: The target suffers a -1 penalty on its opposed Pilot check to Disengage. If the target fails to Disengage, you may make an Attack of Opportunity against the target.\n30: The target suffers a -2 penalty on its opposed Pilot check to Disengage. If the target fails to Disengage, you may make an Attack of Opportunity against the target.\n35: The target suffers a -5 penalty on its opposed Pilot check to Disengage. If the target fails to Disengage, you may make an Attack of Opportunity against the target.",
+      "sourcePage": "https://swse.fandom.com/wiki/Tallon_Roll",
+      "contributor": "Chellewalker",
+      "revisionId": "52871"
+    },
+    {
+      "name": "Target Lock",
+      "summary": "This maneuver allows a Pilot to focus on single target, lining up a shot with careful precision.",
+      "action": "Standard Action",
+      "targets": "One target with which you are engaged in a Dogfight.",
+      "categories": [
+        "Starship Maneuvers",
+        "Dogfight Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This maneuver allows a Pilot to focus on single target, lining up a shot with careful precision.\n[Dogfight]\nTime: Standard Action\nTargets: One target with which you are engaged in a Dogfight.\nMake a Pilot check. The result of the Pilot check determines the effects, if any:\n15: When attempting to attack the target in a Dogfight, you gain a +1 maneuver bonus on opposed Pilot checks and attack rolls.\n20: When attempting to attack the target in a Dogfight, you gain a +2 maneuver bonus on opposed Pilot checks, and a +1 maneuver bonus on attack rolls.\n25: When attempting to attack the target in a Dogfight, you gain a +2 maneuver bonus on opposed Pilot checks and attack rolls.\n30: When attempting to attack the target in a Dogfight, you gain a +5 maneuver bonus on opposed Pilot checks, and a +2 maneuver bonus on attack rolls.\n35: When attempting to attack the target in a Dogfight, you gain a +5 maneuver bonus on opposed Pilot checks and attack rolls.",
+      "sourcePage": "https://swse.fandom.com/wiki/Target_Lock",
+      "contributor": "Chellewalker",
+      "revisionId": "52912"
+    },
+    {
+      "name": "Target Sense",
+      "summary": "This maneuver allows a Force-sensitive Pilot to target opponents without the use of a Vehicle's targeting computer.",
+      "action": "Swift Action",
+      "targets": "Self",
+      "categories": [
+        "Starship Maneuvers",
+        "Force Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This maneuver allows a Force-sensitive Pilot to target opponents without the use of a Vehicle's targeting computer.\n[Force]\nTime: Swift Action\nTargets: Self\nMake a Use the Force check. When you activate this maneuver, it allows you to use your Charisma bonus on your attack rolls made in this round. This replaces the Vehicle's Intelligence bonus on attack rolls made with the Vehicle's Weapon Systems. Your Use the Force check determines the bonus this maneuver grants:\n20: You may add your Charisma bonus on all attack rolls made until the start of your next turn.\n25: You may add your Charisma bonus, as well as a +2 maneuver bonus, on all attack rolls made until the start of your next turn.\n30: You may add your Charisma bonus, as well as a +5 maneuver bonus, on all attack rolls made until the start of your next turn.",
+      "sourcePage": "https://swse.fandom.com/wiki/Target_Sense",
+      "contributor": "Chellewalker",
+      "revisionId": "52913"
+    },
+    {
+      "name": "Thruster Hit",
+      "summary": "This maneuver allows you to target an opponent's maneuvering thrusters, reducing the maneuverability they provide to a ship.",
+      "action": "Reaction",
+      "targets": "One Vehicle that you just attacked.",
+      "categories": [
+        "Starship Maneuvers",
+        "Gunner Starship Maneuvers",
+        "Fleet Maneuvers",
+        "Gunner Fleet Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This maneuver allows you to target an opponent's maneuvering thrusters, reducing the maneuverability they provide to a ship.\n[Gunner]\nTime: Reaction\nTargets: One Vehicle that you just attacked.\nMake an attack roll. If you deal damage to a Vehicle with a Critical Hit or deal damage to a Vehicle that is equal to or greater than its Damage Threshold, you may activate this maneuver as a Reaction. Compare the result of your attack roll to the target's Reflex Defense to determine the effects, if any:\nExceeds Target's Reflex Defense: The target takes a -1 penalty to its Reflex Defense, Initiative checks, and Pilot checks for the remainder of the encounter.\nExceeds Target's Reflex Defense by 5: The target takes a -2 penalty to its Reflex Defense, Initiative checks, and Pilot checks for the remainder of the encounter.\nExceeds Target's Reflex Defense by 10: The target takes a -5 penalty to its Reflex Defense, Initiative checks, and Pilot checks for the remainder of the encounter. Additionally, the target can only move in a straight line for the remainder of the encounter.",
+      "sourcePage": "https://swse.fandom.com/wiki/Thruster_Hit",
+      "contributor": "LilLiteralist",
+      "revisionId": "88929"
+    },
+    {
+      "name": "Wotan Weave",
+      "summary": "This maneuver allows the ship to fly in a corkscrew, moving forward as normal but making the ship difficult to hit.",
+      "action": "Swift Action",
+      "targets": "Self",
+      "categories": [
+        "Starship Maneuvers"
+      ],
+      "check": {
+        "required": true,
+        "skill": "Pilot",
+        "roll": "d20 + Pilot skill modifier",
+        "natural20RefreshesAllManeuvers": true
+      },
+      "rulesText": "This maneuver allows the ship to fly in a corkscrew, moving forward as normal but making the ship difficult to hit.\nTime: Swift Action\nTargets: Self\nMake a Pilot check. When you Fly Defensively, you may make a Pilot check as a Swift Action in the same turn to improve your Reflex Defense at the expense of lost Speed. The result of the Pilot check determines the effects, if any:\n15: Your Vehicle's Speed is reduced by one-half (rounded down), but you gain an additional +1 maneuver bonus to your Vehicle's Reflex Defense until the start of your next turn.\n20: Your Vehicle's Speed is reduced by one-half (rounded down), but you gain an additional +2 maneuver bonus to your Vehicle's Reflex Defense until the start of your next turn.\n25: Your Vehicle's Speed is reduced by one-half (rounded down), but you gain an additional +5 maneuver bonus to your Vehicle's Reflex Defense until the start of your next turn.",
+      "sourcePage": "https://swse.fandom.com/wiki/Wotan_Weave",
+      "contributor": "LilLiteralist",
+      "revisionId": "87852"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "format": "Saga Edition equipment upgrade catalog",
+  "version": 1,
+  "source": "Star Wars Saga Edition Wiki (Fandom)",
+  "sourceUrl": "https://swse.fandom.com/wiki/Equipment_Upgrades",
+  "license": "Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "changes": "Upgrade tables converted from the supplied XML. Generic slot and installation rules are summarized; entries retain source-book and source-page attribution. The XML does not include individual upgrade article descriptions.",
+  "sources": {
+    "upgradeSlots": {
+      "title": "Upgrade Slots",
+      "url": "https://swse.fandom.com/wiki/Upgrade_Slots",
+      "revisionId": 73762,
+      "contributor": "Chellewalker"
+    },
+    "installingUpgrades": {
+      "title": "Installing Upgrades",
+      "url": "https://swse.fandom.com/wiki/Installing_Upgrades",
+      "revisionId": 100374
+    },
+    "universal": {
+      "title": "Universal Upgrades",
+      "url": "https://swse.fandom.com/wiki/Universal_Upgrades",
+      "revisionId": 73764,
+      "contributor": "Chellewalker"
+    },
+    "weapon": {
+      "title": "Weapon Upgrades",
+      "url": "https://swse.fandom.com/wiki/Weapon_Upgrades",
+      "revisionId": 73765,
+      "contributor": "Chellewalker"
+    },
+    "armor": {
+      "title": "Armor Upgrades",
+      "url": "https://swse.fandom.com/wiki/Armor_Upgrades",
+      "revisionId": 99026,
+      "contributor": "Chellewalker"
+    }
+  },
+  "rules": {
+    "defaultSlots": "Most stock equipment starts with 1 unused upgrade slot. Powered Armor starts with 2. Armor may have 1–3 slots; use the item’s source description when known.",
+    "slotLimit": "An upgrade cannot be installed if it would exceed the item’s available slots. Stripped components cannot receive upgrades that improve the stripped feature.",
+    "installation": [
+      {
+        "slots": 0,
+        "commercial": {
+          "dc": 10,
+          "time": "10 minutes"
+        },
+        "scratchBuilt": {
+          "dc": 15,
+          "time": "1 hour"
+        }
+      },
+      {
+        "slots": 1,
+        "commercial": {
+          "dc": 20,
+          "time": "1 hour"
+        },
+        "scratchBuilt": {
+          "dc": 25,
+          "time": "8 hours"
+        }
+      },
+      {
+        "slots": "2+",
+        "commercial": {
+          "dc": 30,
+          "time": "8 hours"
+        },
+        "scratchBuilt": {
+          "dc": 35,
+          "time": "1 week (5 days)"
+        }
+      }
+    ],
+    "installationFailure": "On a failed Mechanics check, the upgrade does not work properly. A retry takes the same time and costs half as much as the original attempt.",
+    "scratchBuiltCostMultiplier": 2,
+    "universalCompatibility": "Universal upgrades are offered for all equipment types, but the supplied XML does not include individual upgrade descriptions or their item-specific limitations. Verify those restrictions with the source or GM before installing.",
+    "slotIncrease": "Stripping a significant feature adds 1 slot after 8 hours and a DC 20 Mechanics check, at 50% of the item’s base cost; failure disables the item and requires another hour and the same cost to repair before retrying. Increasing size adds 1 slot and doubles cost, has no effectiveness change, and can be done once per item. Armor becomes one weight category heavier; Heavy Armor cannot increase size.",
+    "removal": "Removing an upgrade takes the same time as installation at DC 5 lower. Failure deactivates but does not remove it; retries take the same time. Choosing to destroy it reduces time to the next shorter interval, and it is destroyed on a failed check."
+  },
+  "entries": [
+    {"name":"Cheater","category":"Universal","cost":500,"costRule":null,"slots":1,"slotOptions":null,"availability":"Illegal","sourceBook":"Scum and Villainy"},
+    {"name":"Cloaked","category":"Universal","cost":750,"costRule":null,"slots":1,"slotOptions":null,"availability":"Licensed","sourceBook":"Scum and Villainy"},
+    {"name":"Droidification","category":"Universal","cost":2000,"costRule":null,"slots":2,"slotOptions":null,"availability":"Licensed","sourceBook":"Scum and Villainy"},
+    {"name":"Dual Gear","category":"Universal","cost":1000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Electrograpple Handle","category":"Universal","cost":1000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Licensed","sourceBook":"Scum and Villainy"},
+    {"name":"Environmental Sealing","category":"Universal","cost":400,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Extra Power Source","category":"Universal","cost":200,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Memory Upgrade","category":"Universal","cost":4000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Advanced Memory Upgrade","category":"Universal","cost":16000,"costRule":null,"slots":2,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Miniaturized","category":"Universal","cost":500,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Recognition System","category":"Universal","cost":200,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Remote Activation","category":"Universal","cost":100,"costRule":null,"slots":0,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Secret Compartment","category":"Universal","cost":600,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Silverplate","category":"Universal","cost":2500,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Spring-Loaded","category":"Universal","cost":300,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Storage Capacity","category":"Universal","cost":100,"costRule":null,"slots":0,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Ion-Shielding","category":"Universal","cost":1000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Galaxy at War"},
+    {"name":"Componentization (Basic)","category":"Universal","cost":null,"costRule":"—","slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Galaxy of Intrigue"},
+    {"name":"Componentization (Deluxe)","category":"Universal","cost":null,"costRule":"—","slots":2,"slotOptions":null,"availability":"Common","sourceBook":"Galaxy of Intrigue"},
+    {"name":"Bayonet Ring","category":"Weapon","cost":null,"costRule":"100% of Weapon Cost","slots":0,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Bipod","category":"Weapon","cost":100,"costRule":null,"slots":0,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Double Trigger","category":"Weapon","cost":800,"costRule":null,"slots":0,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Ion Charger","category":"Weapon","cost":3000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Licensed","sourceBook":"Scum and Villainy"},
+    {"name":"Missile Load","category":"Weapon","cost":250,"costRule":null,"slots":1,"slotOptions":null,"availability":"Military","sourceBook":"Scum and Villainy"},
+    {"name":"Neutronium Reinforcement","category":"Weapon","compatibleTypes":["Weapon","Armor","Equipment"],"cost":3000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Military","sourceBook":"Scum and Villainy"},
+    {"name":"Overload Switch","category":"Weapon","cost":250,"costRule":null,"slots":1,"slotOptions":null,"availability":"Military","sourceBook":"Scum and Villainy"},
+    {"name":"Pulse Charger","category":"Weapon","cost":2000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Military","sourceBook":"Scum and Villainy"},
+    {"name":"Rangefinder","category":"Weapon","cost":200,"costRule":null,"slots":1,"slotOptions":null,"availability":"Licensed","sourceBook":"Scum and Villainy"},
+    {"name":"Rapid Recycler","category":"Weapon","cost":500,"costRule":null,"slots":1,"slotOptions":null,"availability":"Military","sourceBook":"Scum and Villainy"},
+    {"name":"Retractable Stock","category":"Weapon","cost":100,"costRule":null,"slots":null,"slotOptions":[0,1],"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Slinker","category":"Weapon","cost":1000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Licensed","sourceBook":"Scum and Villainy"},
+    {"name":"Sniper Switch","category":"Weapon","cost":500,"costRule":null,"slots":0,"slotOptions":null,"availability":"Licensed","sourceBook":"Scum and Villainy"},
+    {"name":"Targeting Scope, Standard","category":"Weapon","cost":100,"costRule":null,"slots":0,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Targeting Scope, Low-Light","category":"Weapon","cost":1000,"costRule":null,"slots":0,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Beam Splitter","category":"Weapon","cost":1200,"costRule":null,"slots":2,"slotOptions":null,"availability":"Common","sourceBook":"Knights of the Old Republic Campaign Guide"},
+    {"name":"Durasteel Bonding","category":"Weapon","cost":2000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Knights of the Old Republic Campaign Guide"},
+    {"name":"Enhanced Energy Projector","category":"Weapon","cost":3000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Knights of the Old Republic Campaign Guide"},
+    {"name":"Hair Trigger","category":"Weapon","cost":1200,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Knights of the Old Republic Campaign Guide"},
+    {"name":"Improved Energy Cell","category":"Weapon","cost":4000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Knights of the Old Republic Campaign Guide"},
+    {"name":"Tremor Cell","category":"Weapon","cost":1000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Knights of the Old Republic Campaign Guide"},
+    {"name":"Computerized Interface Scope","category":"Weapon","cost":2000,"costRule":null,"slots":0,"slotOptions":null,"availability":"Common","sourceBook":"Rebellion Era Campaign Guide"},
+    {"name":"Flash Suppressor/Silencer","category":"Weapon","cost":400,"costRule":null,"slots":0,"slotOptions":null,"availability":"Common","sourceBook":"Galaxy of Intrigue"},
+    {"name":"Aquatic Adaptation","category":"Armor","cost":500,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Armorplast","category":"Armor","cost":900,"costRule":null,"slots":0,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Climbing Claws","category":"Armor","cost":200,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Diagnostics System","category":"Armor","cost":500,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Environmental Systems","category":"Armor","cost":600,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Gyro","category":"Armor","cost":250,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Helmet Package","category":"Armor","cost":4000,"costRule":null,"slots":0,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Holoshroud","category":"Armor","cost":5000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Restricted, Rare","sourceBook":"Scum and Villainy"},
+    {"name":"Integrated Equipment, 1 Slot","category":"Armor","cost":200,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Integrated Equipment, 2 Slots","category":"Armor","cost":500,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Integrated Equipment, 5 Slots","category":"Armor","cost":1000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Integrated Equipment, 10 Slots","category":"Armor","cost":2000,"costRule":null,"slots":2,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Internal Generator","category":"Armor","cost":1000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Jump Servos","category":"Armor","cost":100,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Powered Exoskeleton","category":"Armor","cost":4000,"costRule":null,"slots":2,"slotOptions":null,"availability":"Licensed","sourceBook":"Scum and Villainy"},
+    {"name":"Radiation Shielding","category":"Armor","cost":400,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Rangefinder","category":"Armor","cost":500,"costRule":null,"slots":1,"slotOptions":null,"availability":"Licensed","sourceBook":"Scum and Villainy"},
+    {"name":"Ready Harness","category":"Armor","cost":500,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Repulsorlift Unit","category":"Armor","cost":1000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Shadowskin","category":"Armor","cost":5000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Restricted","sourceBook":"Scum and Villainy"},
+    {"name":"Reflec Shadowskin","category":"Armor","cost":20000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Military","sourceBook":"Scum and Villainy"},
+    {"name":"Shield Generator, SR 5","category":"Armor","cost":5000,"costRule":null,"slots":2,"slotOptions":null,"availability":"Restricted","sourceBook":"Scum and Villainy"},
+    {"name":"Shield Generator, SR 10","category":"Armor","cost":10000,"costRule":null,"slots":3,"slotOptions":null,"availability":"Military","sourceBook":"Scum and Villainy"},
+    {"name":"Shockweb","category":"Armor","cost":6000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Military","sourceBook":"Scum and Villainy"},
+    {"name":"Vacuum Seals, Standard","category":"Armor","cost":2000,"costRule":null,"slots":0,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Vacuum Seals, Improved","category":"Armor","cost":5000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Scum and Villainy"},
+    {"name":"Weapon Mount, Standard","category":"Armor","cost":1000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Restricted","sourceBook":"Scum and Villainy"},
+    {"name":"Armor Reinforcement","category":"Armor","cost":3000,"costRule":null,"slots":1,"slotOptions":null,"availability":"Common","sourceBook":"Knights of the Old Republic Campaign Guide"},
+    {"name":"Mesh Underlay","category":"Armor","cost":2500,"costRule":null,"slots":2,"slotOptions":null,"availability":"Common","sourceBook":"Knights of the Old Republic Campaign Guide"},
+    {"name":"Night Vision Device","category":"Armor","cost":3000,"costRule":null,"slots":0,"slotOptions":null,"availability":"Common","sourceBook":"Homebrew Content"}
+  ]
+}
