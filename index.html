@@ -453,6 +453,30 @@
     .homebrew-field-help{font-size:10px;color:var(--muted);line-height:1.4}
     @media(max-width:850px){.homebrew-type-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.homebrew-archive-toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:520px){.homebrew-type-grid,.homebrew-archive-toolbar{grid-template-columns:1fr}}
+    #quickStats[hidden]{display:none!important}
+    .dm-archive-toolbar{display:grid;grid-template-columns:minmax(220px,2fr) minmax(150px,1fr) minmax(150px,1fr);gap:10px;margin-bottom:12px}
+    .dm-campaign-row{align-items:flex-start;gap:12px}
+    .dm-campaign-main{flex:1;min-width:0}
+    .dm-campaign-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+    .dm-section-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+    .dm-section-card{min-width:0;padding:14px;border:1px solid var(--line);border-radius:4px;background:var(--panel)}
+    .dm-add-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end;margin:10px 0}
+    .dm-add-row select{min-width:0;width:100%;background:#11181b;border:1px solid var(--line);border-radius:4px;color:var(--ink);padding:9px}
+    .dm-section-items{display:grid;gap:7px}
+    .dm-section-item{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;padding:8px;border:1px solid var(--line);border-radius:3px}
+    .dm-party-tabs,.dm-npc-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+    .dm-party-tab.active,.dm-npc-tab.active{border-color:var(--teal);color:var(--teal)}
+    .dm-character-sheet>.overview-grid{margin-top:0}
+    .dm-character-sheet .button,.dm-character-sheet [data-go]{display:none!important}
+    .dm-sheet-title{margin:0 0 10px}
+    .dm-homebrew-toggle{display:flex;align-items:flex-start;gap:9px;padding:9px;border:1px solid var(--line);border-radius:3px}
+    .dm-combat-toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}
+    .dm-initiative-row{display:grid;grid-template-columns:minmax(0,1fr) 120px auto;gap:10px;align-items:center}
+    .dm-initiative-row.active{border-color:var(--teal);background:#10222a}
+    .dm-initiative-row input{width:100%;background:#11181b;border:1px solid var(--line);border-radius:3px;color:var(--ink);padding:8px}
+    .dm-campaign-selector{max-width:320px}
+    @media(max-width:760px){.dm-section-grid{grid-template-columns:1fr}.dm-archive-toolbar{grid-template-columns:1fr 1fr}.dm-archive-toolbar .field:first-child{grid-column:1/-1}.dm-campaign-actions{justify-content:flex-start}.dm-initiative-row{grid-template-columns:minmax(0,1fr) 85px auto}}
+    @media(max-width:520px){.dm-archive-toolbar{grid-template-columns:1fr}.dm-archive-toolbar .field:first-child{grid-column:auto}.dm-add-row{grid-template-columns:1fr}.dm-initiative-row{grid-template-columns:minmax(0,1fr) 72px}.dm-initiative-row .button{grid-column:1/-1}}
   </style>
 </head>
 <body>
@@ -463,7 +487,7 @@
       <div class="side-bottom"><div class="profile"><i class="profile-dot"></i><div><div class="profile-name" id="profileName">Local pilot</div><div class="profile-note">Saved on this device</div></div></div><button class="text-button" id="switchProfile">Switch local profile</button></div>
     </aside>
     <main>
-      <div class="topline"><div class="crumb">CHARACTER ARCHIVE <span style="color:var(--teal)">/</span> <span id="crumbName">EMPTY ARCHIVE</span></div><div class="top-actions"><button class="button ghost" id="exportCharacter" disabled>↓ Export JSON</button><button class="button primary" id="saveCharacter" disabled>Save changes</button></div></div>
+      <div class="topline"><div class="crumb">CHARACTER ARCHIVE <span style="color:var(--teal)">/</span> <span id="crumbName">EMPTY ARCHIVE</span></div><div class="top-actions"><button class="button" id="swapDmViewButton" type="button">Swap to DM view</button><button class="button ghost" id="exportCharacter" disabled>↓ Export JSON</button><button class="button primary" id="saveCharacter" disabled>Save changes</button></div></div>
       <header class="heading"><div><div class="eyebrow" id="characterType">LOCAL ARCHIVE</div><h1 id="characterNameHeading">No characters yet</h1><div class="subtitle" id="characterSubline">Create a character to begin your archive.</div></div><div class="actions"><div class="level-pill"><strong id="levelDisplay">—</strong><span>Heroic level</span></div><button id="levelUpButton" class="button primary" disabled>Level up</button></div></header>
       <section id="quickStats" class="quick-grid"></section>
       <nav class="tabs" id="tabs" aria-label="Character sections"></nav>
@@ -477,6 +501,7 @@
   <dialog id="homebrewArchiveDialog" style="width:min(1040px,calc(100vw - 28px));max-height:calc(100vh - 36px);overflow:auto"><div class="catalog-head"><div><div class="eyebrow">LOCAL ARCHIVE</div><h2>Homebrew archive</h2><p class="muted">Search, filter, sort, organize, and edit your homebrew library.</p></div><button class="button" type="button" data-close-homebrew-archive aria-label="Close homebrew archive">×</button></div><div class="archive-toolbar homebrew-archive-toolbar"><div class="field"><label for="homebrewArchiveSearch">Search</label><input id="homebrewArchiveSearch" type="search" placeholder="Name, type, effect, source"></div><div class="field"><label for="homebrewArchiveType">Type</label><select id="homebrewArchiveType"><option value="all">All types</option></select></div><div class="field"><label for="homebrewArchiveFolder">Folder</label><select id="homebrewArchiveFolder"><option value="all">All folders</option></select></div><div class="field"><label for="homebrewArchiveSort">Sort by</label><select id="homebrewArchiveSort"><option value="name">Name A–Z</option><option value="name-desc">Name Z–A</option><option value="type">Type</option><option value="recent">Recently added</option></select></div></div><div class="actions archive-actions"><button class="button primary" type="button" id="newHomebrewItem">＋ New homebrew</button><button class="button" type="button" id="newHomebrewFolder">＋ New folder</button><button class="button danger" type="button" id="deleteHomebrewFolder">Delete folder</button><label class="upload-label">↑ Import JSON<input id="homebrewArchiveImport" type="file" accept=".json,application/json"></label><button class="button" type="button" id="exportHomebrewArchive">↓ Export archive</button></div><div id="homebrewArchiveCount" class="catalog-count"></div><div id="homebrewArchiveEntries" class="archive-entries"></div></dialog>
   <dialog id="homebrewTypeDialog" style="width:min(900px,calc(100vw - 28px));max-height:calc(100vh - 36px);overflow:auto"><div class="catalog-head"><div><div class="eyebrow">HOMEBREW ARCHIVE</div><h2>Choose a homebrew type</h2><p class="muted">Select the kind of entry you want to create.</p></div><button class="button" type="button" data-close-homebrew-types aria-label="Close type selection">×</button></div><div id="homebrewTypeChoices" class="homebrew-type-grid"></div></dialog>
   <dialog id="homebrewDialog" style="width:min(900px,calc(100vw - 28px));max-height:calc(100vh - 36px);overflow:auto"><div class="catalog-head"><div><div class="eyebrow">HOMEBREW BUILDER</div><h2 id="homebrewEditorTitle">Create homebrew</h2><p class="muted" id="homebrewEditorSubtitle"></p></div><button class="button" type="button" data-close="homebrewDialog" aria-label="Close homebrew builder">×</button></div><form id="homebrewForm"><div class="form-grid"><div class="field"><label for="homebrewName">Name</label><input id="homebrewName" required maxlength="120"></div><div class="field full"><label for="homebrewDescription">Description / summary</label><textarea id="homebrewDescription" maxlength="10000"></textarea></div></div><div id="homebrewEditorFields" class="form-grid homebrew-editor-fields"></div><div class="dialog-actions"><button class="button" type="button" data-close="homebrewDialog">Cancel</button><button class="button primary" type="submit" id="saveHomebrewItem">Save homebrew</button></div></form></dialog>
+  <dialog id="dmCampaignDialog"><form id="dmCampaignForm"><div class="catalog-head"><div><div class="eyebrow">DUNGEON MASTER</div><h2 id="dmCampaignDialogTitle">Create campaign</h2><p class="muted">Campaigns organize archive items and session initiative.</p></div><button class="button" type="button" data-close="dmCampaignDialog" aria-label="Close campaign editor">×</button></div><div class="form-grid"><div class="field"><label for="dmCampaignName">Campaign name</label><input id="dmCampaignName" required maxlength="100"></div><div class="field"><label for="dmCampaignFolderChoice">Folder</label><select id="dmCampaignFolderChoice"><option value="">Unfiled</option></select></div><div class="field full"><label for="dmCampaignDescription">Description / notes</label><textarea id="dmCampaignDescription" maxlength="5000"></textarea></div></div><div class="dialog-actions"><button class="button" type="button" data-close="dmCampaignDialog">Cancel</button><button class="button primary" type="submit" id="saveDmCampaign">Save campaign</button></div></form></dialog>
   <dialog id="featChoiceDialog"><form id="featChoiceForm" class="modal-fields"></form></dialog>
   <dialog id="deleteCharacterDialog"><h2>Delete character?</h2><p id="deleteCharacterMessage"></p><div class="dialog-actions"><button class="button" type="button" id="cancelDeleteCharacter">Cancel</button><button class="button primary" type="button" id="confirmDeleteCharacter">Delete character</button></div></dialog>
   <dialog id="archiveDialog"><div class="catalog-head"><div><div class="eyebrow">LOCAL ARCHIVE</div><h2>Manage archive</h2><p class="muted">Search, organize, and manage characters, NPCs, and ships.</p></div><button class="button" type="button" data-close-archive aria-label="Close archive manager">×</button></div><div class="archive-toolbar"><div class="field"><label for="archiveSearch">Search archive</label><input id="archiveSearch" type="search" placeholder="Name, species, class, model"></div><div class="field"><label for="archiveType">Type</label><select id="archiveType"><option value="all">All items</option><option value="character">Characters</option><option value="npc">NPCs</option><option value="ship">Ships</option></select></div><div class="field"><label for="archiveFolder">Folder</label><select id="archiveFolder"><option value="all">All folders</option></select></div></div><div class="actions archive-actions"><button class="button primary" id="newArchiveCharacter">＋ Character</button><button class="button" id="newArchiveFolder">＋ Folder</button><button class="button danger" id="deleteArchiveFolder">Delete folder</button><button class="button" id="newArchiveNpc">＋ NPC</button><button class="button" id="newHeroicNpc">＋ Heroic NPC</button><button class="button" id="newArchiveShip">＋ Ship</button><label class="upload-label">↑ Import JSON<input id="archiveImportFile" type="file" accept=".json,application/json"></label><button class="button" id="exportArchive">↓ Export archive</button></div><div id="archiveCount" class="catalog-count"></div><div id="archiveEntries" class="archive-entries"></div></dialog>
@@ -635,6 +660,9 @@
     const starter={name:'Blanc shet',species:'Human',class:'Scoundrel',level:3,abilities:{STR:10,DEX:10,CON:10,INT:10,WIS:10,CHA:10},hp:21,maxHp:21,xp:3000,credits:850,age:'27',height:'1.68 m',background:'A courier who knows the forgotten lanes between settled systems.',languages:'Basic, Huttese',alignment:'Independent',notes:'Keeps a second navicomputer for the routes she does not discuss.',skills:[{name:'Pilot',bonus:8,trained:true},{name:'Stealth',bonus:8,trained:true},{name:'Deception',bonus:7,trained:true},{name:'Perception',bonus:3,trained:false}],feats:[{name:'Point Blank Shot',kind:'Feat'},{name:'Vehicular Combat',kind:'Feat'}],talents:[{name:'Lucky',kind:'Talent'}],inventory:[{name:'Blaster pistol',qty:1,weight:1},{name:'Comlink',qty:1,weight:0.1},{name:'Utility belt',qty:1,weight:2}],weapons:[{name:'Blaster pistol',damage:'3d6',attackBonus:6,crit:20,type:'Energy'}],ships:[{name:'Wayward Star',type:'YT-1300 light freighter',role:'Transport',notes:'Modified hyperdrive'}],companions:[{name:'Pip',species:'BD-series droid',role:'Astromech',notes:'Reliable, opinionated'}]};
     let state=loadState(),activeTab='overview',activeStatsSection='skills',activeOverviewTab='skills',activeInventoryTab='Weapon',lastRoll='',lastSkillRoll=null,pendingFeat=null,pendingLevelUp=null,lastLevelUpSummary=null,activeCatalogType='feat',activeCatalogEntries=[],activeArchiveItems=[],activeHomebrewArchiveItems=[],pendingArchiveDelete=null,pendingShipOwner=null,equipmentCatalog=[],equipmentCatalogLoaded=false,equipmentCatalogError='',upgradeCatalog=[],upgradeCatalogLoaded=false,upgradeCatalogError='',upgradeCatalogRules=null,activeEquipmentType='Weapon',activeEquipmentEntries=[],bundledFeats=[],bundledTalents=[],bundledTalentTrees=[],bundledFeatsComplete=false,bundledTalentsComplete=false,catalogLoadErrors={},catalogLoading={feat:true,talent:true},pointBuyMode=false;
     state.homebrewFolders=Array.isArray(state.homebrewFolders)?state.homebrewFolders.filter(folder=>typeof folder==='string'):[];
+    state.campaigns=Array.isArray(state.campaigns)?state.campaigns.filter(campaign=>campaign&&typeof campaign==='object'):[];
+    state.campaignFolders=Array.isArray(state.campaignFolders)?state.campaignFolders.filter(folder=>typeof folder==='string'):[];
+    let workspaceMode='character',activeDmCampaignId='',activeDmSection='campaigns',activeDmPartyKey='',activeDmNpcKey='',pendingDmCampaignId='',activeDmCampaignEntries=[];
     let weaponRangeCategories=window.__SAGA_CATALOGS__?.['weapons.json']?.rangeCategories||{};
     const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     let forceTalentCatalog=[],forceTalentTrees=[],forceTalentCatalogError='';
@@ -3226,6 +3254,259 @@
       if(isAttack){const die=1+Math.floor(Math.random()*20),bonus=Number(weapon.attackBonus)||0;lastRoll=`${companion.name} — ${weapon.name}: d20 ${die} + ${modText(bonus)} attack bonus = ${die+bonus}${weapon.attackNotes?` · ${weapon.attackNotes}`:''}`;animalCompanionRollResult={id:companion.ownedCompanionId,text:lastRoll};renderView();return}
       const result=rollDice(weapon.damage);if(typeof result!=='number')return toast(`Could not roll ${weapon.damage||'the listed damage'}`);lastRoll=`${companion.name} — ${weapon.name} damage: ${weapon.damage} = ${result} damage${weapon.attackNotes?` · ${weapon.attackNotes}`:''}`;animalCompanionRollResult={id:companion.ownedCompanionId,text:lastRoll};renderView()
     },true);
+    function ensureDmCampaignShape(campaign){
+      for(const key of ['party','npcs','ships','misc','homebrew'])if(!Array.isArray(campaign[key]))campaign[key]=[];
+      campaign.combat=campaign.combat&&typeof campaign.combat==='object'?campaign.combat:{};
+      campaign.combat.round=Math.max(1,Number(campaign.combat.round)||1);
+      campaign.combat.activeKey=String(campaign.combat.activeKey||'');
+      campaign.combat.initiatives=campaign.combat.initiatives&&typeof campaign.combat.initiatives==='object'?campaign.combat.initiatives:{};
+      return campaign
+    }
+    function ensureDmCampaignIdentities(){
+      ensureShipIdentities();
+      let changed=false;
+      const campaignIds=new Set(),homebrewIds=new Set();
+      for(const campaign of state.campaigns){
+        if(!campaign.campaignId||campaignIds.has(campaign.campaignId)){campaign.campaignId=`campaign-${shipUid()}`;changed=true}
+        campaignIds.add(campaign.campaignId);
+        ensureDmCampaignShape(campaign)
+      }
+      for(const item of state.homebrew){
+        if(!item||typeof item!=='object')continue;
+        if(!item.archiveId||homebrewIds.has(item.archiveId)){item.archiveId=`homebrew-${shipUid()}`;changed=true}
+        homebrewIds.add(item.archiveId)
+      }
+      if(changed)persist()
+    }
+    function dmCampaignById(campaignId=activeDmCampaignId){return state.campaigns.find(campaign=>campaign.campaignId===campaignId)||null}
+    function dmArchiveRef(entry){
+      return {type:entry.type,kind:entry.kind,archiveId:entry.item.archiveId||'',ownerId:entry.characterIndex==null?'':state.characters[entry.characterIndex]?.archiveId||'',archiveShipId:entry.item.archiveShipId||''}
+    }
+    function dmArchiveRefKey(reference){return [reference.type||'',reference.kind||'',reference.archiveId||'',reference.ownerId||'',reference.archiveShipId||''].join('|')}
+    function dmArchiveTarget(reference){
+      const entry=archiveEntities().find(candidate=>dmArchiveRefKey(dmArchiveRef(candidate))===dmArchiveRefKey(reference));
+      if(!entry)return null;
+      return {entry,item:archiveEntryTarget(entry),characterIndex:entry.kind==='character'?entry.index:entry.characterIndex}
+    }
+    function dmCampaignArchiveOptions(category,campaign){
+      const occupied=new Set((campaign[category]||[]).map(dmArchiveRefKey));
+      return archiveEntities().filter(entry=>{
+        if(category==='party')return entry.kind==='character'&&entry.type==='character';
+        if(category==='npcs')return entry.kind==='npc'||entry.kind==='character'&&entry.type==='heroicNPC';
+        if(category==='ships')return entry.type==='ship';
+        return entry.type!=='character'&&entry.type!=='heroicNPC'&&entry.type!=='npc'&&entry.type!=='ship'
+      }).map(entry=>({entry,reference:dmArchiveRef(entry)})).filter(({reference})=>!occupied.has(dmArchiveRefKey(reference)))
+    }
+    function dmArchiveSummary(entry,item){
+      if(entry.summary)return entry.summary;
+      return [item.species,item.role,item.location,item.model||item.type].filter(Boolean).join(' · ')
+    }
+    function dmCampaignSectionMarkup(campaign,category,title,description){
+      const options=dmCampaignArchiveOptions(category,campaign),items=(campaign[category]||[]).map((reference,index)=>({reference,index,target:dmArchiveTarget(reference)}));
+      return `<section class="dm-section-card"><div class="section-head" style="margin-top:0"><div><h3>${title}</h3><p>${description}</p></div><span class="tag">${items.filter(row=>row.target).length}</span></div><div class="dm-add-row"><select id="dmArchivePick_${category}" aria-label="Select archive item for ${title}"><option value="">Select an archive item</option>${options.map(({entry,reference})=>`<option value="${esc(dmArchiveRefKey(reference))}">${esc(entry.name)} · ${esc(entry.type)}</option>`).join('')}</select><button class="button" type="button" data-dm-add-archive="${category}" ${options.length?'':'disabled'}>Add</button></div><div class="dm-section-items">${items.map(({reference,index,target})=>`<div class="dm-section-item"><div><strong>${esc(target?.item.name||'Archived item unavailable')}</strong><div class="row-sub">${esc(target?dmArchiveSummary(target.entry,target.item)||target.entry.type:'This item was removed from the archive.')}</div></div><button class="remove" type="button" data-dm-remove-archive="${category}" data-dm-remove-index="${index}" aria-label="Remove ${esc(target?.item.name||'unavailable item')} from ${title}">×</button></div>`).join('')||'<div class="empty">No archive items added.</div>'}</div></section>`
+    }
+    function dmHomebrewSectionMarkup(campaign){
+      const used=new Set(campaign.homebrew);
+      const entries=state.homebrew.filter(item=>item&&typeof item==='object');
+      return `<section class="dm-section-card"><div class="section-head" style="margin-top:0"><div><h3>Homebrew</h3><p>Choose which homebrew this campaign uses.</p></div><span class="tag">${used.size} selected</span></div><div class="dm-section-items">${entries.map(item=>`<label class="dm-homebrew-toggle"><input type="checkbox" data-dm-homebrew="${esc(item.archiveId)}" ${used.has(item.archiveId)?'checked':''}><span><strong>${esc(item.name||'Unnamed homebrew')}</strong><small class="row-sub">${esc(item.type||'Homebrew')}${item.description?` · ${esc(item.description)}`:''}</small></span></label>`).join('')||'<div class="empty">No homebrew entries in the Homebrew Archive.</div>'}</div></section>`
+    }
+    function dmCampaignContentsMarkup(campaign){
+      return `<div class="dm-section-grid">${dmCampaignSectionMarkup(campaign,'party','Party','Player characters in this campaign.')}${dmCampaignSectionMarkup(campaign,'npcs','NPCs','NPCs and heroic NPCs from the archive.')}${dmCampaignSectionMarkup(campaign,'ships','Ships','Starships and other ships from the archive.')}${dmCampaignSectionMarkup(campaign,'misc','Misc','Companions and other archived records.')}${dmHomebrewSectionMarkup(campaign)}</div>`
+    }
+    function openDmCampaignEditor(campaign=null){
+      pendingDmCampaignId=campaign?.campaignId||'';
+      $('#dmCampaignDialogTitle').textContent=campaign?'Edit campaign':'Create campaign';
+      $('#dmCampaignName').value=campaign?.name||'';
+      $('#dmCampaignDescription').value=campaign?.description||'';
+      const selectedFolder=campaign?.folderId??($('#dmCampaignFolderFilter')?.value!=='all'?$('#dmCampaignFolderFilter')?.value:'')??'';
+      $('#dmCampaignFolderChoice').innerHTML='<option value="">Unfiled</option>'+(state.campaignFolders||[]).map(folder=>`<option value="${esc(folder)}">${esc(folder)}</option>`).join('');
+      $('#dmCampaignFolderChoice').value=selectedFolder;
+      $('#dmCampaignDialog').showModal()
+    }
+    function saveDmCampaign(event){
+      event.preventDefault();
+      const name=$('#dmCampaignName').value.trim();
+      if(!name)return toast('Enter a campaign name');
+      let campaign=dmCampaignById(pendingDmCampaignId);
+      const creating=!campaign;
+      if(campaign){campaign=ensureDmCampaignShape(campaign)}
+      else{
+        campaign=ensureDmCampaignShape({campaignId:`campaign-${shipUid()}`,party:[],npcs:[],ships:[],misc:[],homebrew:[],combat:{round:1,activeKey:'',initiatives:{}}});
+        campaign.createdAt=new Date().toISOString();state.campaigns.push(campaign)
+      }
+      campaign.name=name;campaign.description=$('#dmCampaignDescription').value.trim();campaign.folderId=$('#dmCampaignFolderChoice').value;campaign.updatedAt=new Date().toISOString();
+      activeDmCampaignId=campaign.campaignId;activeDmSection='party';pendingDmCampaignId='';
+      persist();$('#dmCampaignDialog').close();render();toast(creating?'Campaign created':'Campaign saved')
+    }
+    function dmCampaignAction(campaign,action){
+      if(action==='open'){activeDmCampaignId=campaign.campaignId;activeDmSection='party';activeDmPartyKey='';activeDmNpcKey='';render();return}
+      if(action==='edit'){openDmCampaignEditor(campaign);return}
+      if(action==='duplicate'){
+        const copy=structuredClone(campaign);copy.campaignId=`campaign-${shipUid()}`;copy.name=`${campaign.name} (copy)`;copy.createdAt=new Date().toISOString();copy.updatedAt=copy.createdAt;state.campaigns.push(copy);activeDmCampaignId=copy.campaignId;activeDmSection='party';persist();render();toast(`${copy.name} duplicated`);return
+      }
+      if(action==='delete'&&window.confirm(`Delete campaign "${campaign.name}"? Its archived items will not be deleted.`)){
+        state.campaigns=state.campaigns.filter(item=>item.campaignId!==campaign.campaignId);
+        if(activeDmCampaignId===campaign.campaignId)activeDmCampaignId='';
+        activeDmSection='campaigns';persist();render();toast(`${campaign.name} deleted`)
+      }
+    }
+    function dmCampaignHeaderMarkup(campaign){
+      return `<section class="panel"><div class="section-head" style="margin-top:0"><div class="field dm-campaign-selector"><label for="dmActiveCampaign">Active campaign</label><select id="dmActiveCampaign"><option value="">Select campaign</option>${state.campaigns.map(item=>`<option value="${esc(item.campaignId)}" ${item.campaignId===campaign?.campaignId?'selected':''}>${esc(item.name)}</option>`).join('')}</select></div><div class="actions"><button class="button" type="button" data-dm-section="campaigns">Campaign archive</button>${campaign?`<button class="button" type="button" data-dm-edit-active-campaign>Edit campaign</button>`:`<button class="button primary" type="button" data-dm-create-campaign>Create campaign</button>`}</div></div>${campaign?.description?`<p class="muted">${esc(campaign.description)}</p>`:''}</section>`
+    }
+    function dmReadOnlyCharacterOverview(index){
+      const previous=state.selected;
+      let markup='';
+      try{state.selected=index;markup=overviewView()}finally{state.selected=previous}
+      const holder=document.createElement('div');holder.innerHTML=markup;
+      holder.querySelectorAll('button,input,select,textarea').forEach(control=>control.remove());
+      return holder.innerHTML
+    }
+    function dmPartyView(campaign){
+      const members=campaign.party.map(reference=>({reference,key:dmArchiveRefKey(reference),target:dmArchiveTarget(reference)})).filter(row=>row.target&&row.target.entry.kind==='character'&&row.target.entry.type==='character');
+      if(!members.some(row=>row.key===activeDmPartyKey))activeDmPartyKey=members[0]?.key||'';
+      const active=members.find(row=>row.key===activeDmPartyKey);
+      if(!active)return '<div class="panel empty"><h2>No party members</h2><p>Add player characters in Manage campaign contents.</p></div>';
+      const character=active.target.item,header=`<div class="section-head dm-sheet-title"><div><h2>${esc(character.name)}</h2><p>${esc(character.species||'Unknown species')} · ${esc(classLabel(character))} · Level ${Number(character.level)||1} · HP ${Number(character.hp)||0}/${Number(character.maxHp)||maxHp(character)}</p></div></div>`;
+      return `<nav class="dm-party-tabs" aria-label="Party character sheets">${members.map(row=>`<button class="button dm-party-tab ${row.key===activeDmPartyKey?'active':''}" type="button" data-dm-party-member="${esc(row.key)}">${esc(row.target.item.name)}</button>`).join('')}</nav><div class="panel dm-character-sheet">${header}${dmReadOnlyCharacterOverview(active.target.characterIndex)}</div>`
+    }
+    function dmRecordListMarkup(title,items,label){
+      const values=Array.isArray(items)?items:Object.entries(items||{}).map(([name,value])=>({name,value}));
+      return `<section class="panel"><h3>${title}</h3><div class="list">${values.map(item=>{const name=typeof item==='string'?item:item?.name||item?.skill||item?.attack||'Entry',detail=typeof item==='string'?'':item?.description||item?.benefit||item?.damage||item?.value||item?.bonus||'';return `<div class="list-row"><div><div class="row-title">${esc(name)}</div><div class="row-sub">${esc(detail)}</div></div></div>`}).join('')||`<div class="empty">No ${label} recorded.</div>`}</div></section>`
+    }
+    function dmGenericNpcSheet(npc){
+      const abilityRows=Object.entries(npc.abilities||{}).map(([name,value])=>`<div class="ability"><label>${esc(name)}</label><strong>${esc(value)}</strong></div>`).join('');
+      return `<div class="dm-section-grid"><section class="panel"><div class="section-head" style="margin-top:0"><div><h2>${esc(npc.name||'Unnamed NPC')}</h2><p>${esc([npc.species,npc.role,npc.location].filter(Boolean).join(' · ')||'NPC archive record')}</p></div></div><div class="ship-sheet-grid">${[['Level',npc.level],['Hit points',npc.hp==null?'Not listed':`${npc.hp}${npc.maxHp!=null?` / ${npc.maxHp}`:''}`],['Initiative',npc.initiative],['Fortitude',npc.fortitudeDefense],['Reflex',npc.reflexDefense],['Will',npc.willDefense]].filter(([,value])=>value!=null).map(([label,value])=>`<div class="ship-sheet-cell"><small>${label}</small><strong>${esc(value)}</strong></div>`).join('')}</div>${abilityRows?`<h3>Abilities</h3><div class="ability-grid">${abilityRows}</div>`:''}${npc.notes?`<div class="callout">${esc(npc.notes)}</div>`:''}</section><div>${dmRecordListMarkup('Skills',npc.skills,'skills')}${dmRecordListMarkup('Attacks',npc.attacks||npc.weaponSystems,'attacks')}${dmRecordListMarkup('Special abilities',npc.specialAbilities||npc.traits,'special abilities')}</div></div>`
+    }
+    function dmNpcView(campaign){
+      const members=campaign.npcs.map(reference=>({reference,key:dmArchiveRefKey(reference),target:dmArchiveTarget(reference)})).filter(row=>row.target);
+      if(!members.some(row=>row.key===activeDmNpcKey))activeDmNpcKey=members[0]?.key||'';
+      const active=members.find(row=>row.key===activeDmNpcKey);
+      if(!active)return '<div class="panel empty"><h2>No NPCs loaded</h2><p>Add NPCs in Manage campaign contents.</p></div>';
+      const target=active.target,header=`<nav class="dm-npc-tabs" aria-label="NPC sheets">${members.map(row=>`<button class="button dm-npc-tab ${row.key===activeDmNpcKey?'active':''}" type="button" data-dm-npc-member="${esc(row.key)}">${esc(row.target.item.name||'Unnamed NPC')}</button>`).join('')}</nav>`;
+      const sheet=target.entry.kind==='character'?`<div class="panel dm-character-sheet"><div class="section-head dm-sheet-title"><div><h2>${esc(target.item.name)}</h2><p>${esc(target.item.species||'Unknown species')} · ${esc(classLabel(target.item))} · Level ${Number(target.item.level)||1}</p></div></div>${dmReadOnlyCharacterOverview(target.characterIndex)}</div>`:dmGenericNpcSheet(target.item);
+      return `${header}${sheet}`
+    }
+    function dmCombatParticipants(campaign){
+      const refs=[...campaign.party,...campaign.npcs],seen=new Set();
+      return refs.map(reference=>({reference,key:dmArchiveRefKey(reference),target:dmArchiveTarget(reference)})).filter(row=>row.target&&!seen.has(row.key)&&seen.add(row.key))
+    }
+    function dmInitiativeBonus(target){
+      const item=target.item,skill=Array.isArray(item.skills)?item.skills.find(entry=>String(entry.name||'').toLowerCase()==='initiative'):null;
+      if(target.entry.kind==='character'&&skill)return skillBreakdown(item,skill).total;
+      return Number(item.initiative)||0
+    }
+    function dmCombatView(campaign){
+      const combat=campaign.combat,participants=dmCombatParticipants(campaign),scores=combat.initiatives;
+      const sorted=[...participants].sort((a,b)=>{
+        const av=scores[a.key]?.score,bv=scores[b.key]?.score;
+        if(Number.isFinite(Number(av))&&Number.isFinite(Number(bv)))return Number(bv)-Number(av)||String(a.target.item.name).localeCompare(String(b.target.item.name));
+        if(Number.isFinite(Number(av)))return -1;if(Number.isFinite(Number(bv)))return 1;
+        return String(a.target.item.name).localeCompare(String(b.target.item.name))
+      });
+      if(!sorted.some(row=>row.key===combat.activeKey))combat.activeKey='';
+      return `<div class="section-head"><div><h2>Combat initiative</h2><p>Round ${combat.round} · ${participants.length} party and NPC participants</p></div></div><div class="dm-combat-toolbar"><button class="button primary" type="button" data-dm-combat-action="roll-all" ${participants.length?'':'disabled'}>Roll all initiative</button><button class="button" type="button" data-dm-combat-action="next" ${participants.length?'':'disabled'}>Next turn</button><button class="button danger" type="button" data-dm-combat-action="reset" ${participants.length?'':'disabled'}>Reset combat</button><span class="tag">Round ${combat.round}</span></div><div class="list">${sorted.map(row=>{const item=row.target.item,score=scores[row.key]?.score,active=row.key===combat.activeKey;return `<div class="list-row dm-initiative-row ${active?'active':''}"><div><div class="row-title">${esc(item.name||'Unnamed')}</div><div class="row-sub">${esc(row.target.entry.type)} · Initiative bonus ${dmInitiativeBonus(row.target)>=0?'+':''}${dmInitiativeBonus(row.target)}</div>${active?'<span class="tag amber">Current turn</span>':''}</div><input type="number" step="any" data-dm-initiative="${esc(row.key)}" value="${score==null?'':esc(score)}" aria-label="${esc(item.name)} initiative"><button class="button" type="button" data-dm-roll-initiative="${esc(row.key)}">Roll</button></div>`}).join('')||'<div class="empty">Add party members or NPCs to this campaign to track initiative.</div>'}</div>`
+    }
+    function renderDmCampaignArchive(){
+      const search=$('#dmCampaignSearch')?.value.trim().toLowerCase()||'',sort=$('#dmCampaignSort')?.value||'name',filter=$('#dmCampaignFolderFilter')?.value??'all',folders=state.campaignFolders||[];
+      const folderSelect=$('#dmCampaignFolderFilter');
+      if(folderSelect){folderSelect.innerHTML='<option value="all">All folders</option><option value="">Unfiled</option>'+folders.map(folder=>`<option value="${esc(folder)}">${esc(folder)}</option>`).join('');folderSelect.value=filter==='all'||filter===''||folders.includes(filter)?filter:'all'}
+      activeDmCampaignEntries=state.campaigns.filter(campaign=>(filter==='all'||String(campaign.folderId||'')===filter)&&(!search||`${campaign.name||''} ${campaign.description||''}`.toLowerCase().includes(search)));
+      activeDmCampaignEntries.sort((a,b)=>sort==='name-desc'?String(b.name||'').localeCompare(String(a.name||'')):sort==='recent'?String(b.updatedAt||b.createdAt||'').localeCompare(String(a.updatedAt||a.createdAt||'')):String(a.name||'').localeCompare(String(b.name||'')));
+      $('#dmCampaignCount').textContent=`${activeDmCampaignEntries.length} of ${state.campaigns.length} campaigns`;
+      $('#dmCampaignEntries').innerHTML=activeDmCampaignEntries.map(campaign=>`<div class="list-row dm-campaign-row"><div class="dm-campaign-main"><div class="row-title">${esc(campaign.name||'Untitled campaign')}</div><div class="row-sub">${esc(campaign.description||'No campaign notes')}${campaign.folderId?` · ${esc(campaign.folderId)}`:''}</div><div class="row-sub">${campaign.party.length} party · ${campaign.npcs.length} NPCs · ${campaign.ships.length} ships · ${campaign.homebrew.length} homebrew</div></div><div class="dm-campaign-actions"><select class="archive-folder-select" data-dm-campaign-folder="${esc(campaign.campaignId)}" aria-label="Move ${esc(campaign.name||'campaign')} to folder"><option value="">Unfiled</option>${folders.map(folder=>`<option value="${esc(folder)}" ${campaign.folderId===folder?'selected':''}>${esc(folder)}</option>`).join('')}</select><button class="button primary" type="button" data-dm-campaign-action="open" data-dm-campaign-id="${esc(campaign.campaignId)}">Open</button><button class="button" type="button" data-dm-campaign-action="edit" data-dm-campaign-id="${esc(campaign.campaignId)}">Edit</button><button class="button" type="button" data-dm-campaign-action="duplicate" data-dm-campaign-id="${esc(campaign.campaignId)}">Duplicate</button><button class="button danger" type="button" data-dm-campaign-action="delete" data-dm-campaign-id="${esc(campaign.campaignId)}">Delete</button></div></div>`).join('')||'<div class="empty">No campaigns match these filters. Create one to start organizing a party.</div>';
+      $('#dmDeleteCampaignFolder').disabled=!folders.length
+    }
+    function dmCampaignArchiveMarkup(){
+      return `<div class="section-head"><div><h2>Campaign archive</h2><p>Search, sort, and organize your campaigns.</p></div></div><div class="dm-archive-toolbar"><div class="field"><label for="dmCampaignSearch">Search campaigns</label><input id="dmCampaignSearch" type="search" placeholder="Campaign name or notes"></div><div class="field"><label for="dmCampaignFolderFilter">Folder</label><select id="dmCampaignFolderFilter"><option value="all">All folders</option></select></div><div class="field"><label for="dmCampaignSort">Sort by</label><select id="dmCampaignSort"><option value="name">Name A–Z</option><option value="name-desc">Name Z–A</option><option value="recent">Recently updated</option></select></div></div><div class="actions archive-actions"><button class="button primary" type="button" data-dm-create-campaign>＋ New campaign</button><button class="button" type="button" data-dm-new-folder>＋ New folder</button><button class="button danger" type="button" data-dm-delete-folder ${state.campaignFolders.length?'':'disabled'}>Delete folder</button></div><div id="dmCampaignCount" class="catalog-count"></div><div id="dmCampaignEntries" class="archive-entries"></div>`
+    }
+    function renderDmWorkspace(){
+      ensureDmCampaignIdentities();
+      const campaign=dmCampaignById();
+      if(activeDmSection!=='campaigns'&&!campaign)activeDmSection='campaigns';
+      $('#characterType').textContent='DUNGEON MASTER';
+      $('#characterNameHeading').textContent=activeDmSection==='campaigns'?'Campaign archive':campaign?.name||'Dungeon Master';
+      $('#crumbName').textContent='DM VIEW';
+      $('#characterSubline').textContent=activeDmSection==='campaigns'?'Create and organize campaigns.':campaign?.description||'Manage campaign sheets and combat.';
+      $('#quickStats').hidden=true;$('.level-pill').hidden=true;$('#levelUpButton').hidden=true;
+      $('#saveCharacter').hidden=true;$('#exportCharacter').hidden=true;
+      $('#characterList').hidden=true;$('.side-label').textContent='DM TOOLS';
+      $('#swapDmViewButton').textContent='Swap to character view';
+      $('#tabs').hidden=false;
+      const sections=[['campaigns','Campaigns'],['party','Party'],['npcs','NPCs'],['combat','Combat'],['manage','Manage contents']];
+      $('#tabs').innerHTML=sections.map(([key,label])=>`<button class="tab ${activeDmSection===key?'active':''}" type="button" data-dm-section="${key}" ${key!=='campaigns'&&!campaign?'disabled':''}>${label}</button>`).join('');
+      const toolbar=dmCampaignHeaderMarkup(campaign);
+      const body=activeDmSection==='campaigns'?dmCampaignArchiveMarkup():activeDmSection==='party'?dmPartyView(campaign):activeDmSection==='npcs'?dmNpcView(campaign):activeDmSection==='combat'?dmCombatView(campaign):dmCampaignContentsMarkup(campaign);
+      $('#view').innerHTML=`${toolbar}<div class="dm-workspace-content">${body}</div>`;
+      if(activeDmSection==='campaigns')renderDmCampaignArchive()
+    }
+    const renderBeforeDmWorkspace=render;
+    render=function(){
+      if(workspaceMode==='dm'){renderDmWorkspace();return}
+      $('#quickStats').hidden=false;$('.level-pill').hidden=false;$('#levelUpButton').hidden=false;
+      $('#saveCharacter').hidden=false;$('#exportCharacter').hidden=false;
+      $('#characterList').hidden=false;$('.side-label').textContent='Your roster';
+      $('#swapDmViewButton').textContent='Swap to DM view';
+      return renderBeforeDmWorkspace()
+    }
+    $('#swapDmViewButton').addEventListener('click',()=>{
+      if(workspaceMode==='character'){
+        if(shipSheetPage){shipSheetPage=false;shipSheetState=null;shipSheetReturnToArchive=false;render()}
+        workspaceMode='dm';activeDmSection='campaigns'
+      }else workspaceMode='character';
+      render()
+    });
+    $('#dmCampaignForm').addEventListener('submit',saveDmCampaign);
+    $('#tabs').addEventListener('click',event=>{const button=event.target.closest('[data-dm-section]');if(!button||button.disabled)return;activeDmSection=button.dataset.dmSection;render()});
+    $('#view').addEventListener('input',event=>{if(workspaceMode!=='dm')return;if(event.target.id==='dmCampaignSearch')renderDmCampaignArchive()});
+    $('#view').addEventListener('change',event=>{
+      if(workspaceMode!=='dm')return;
+      if(event.target.id==='dmCampaignFolderFilter'||event.target.id==='dmCampaignSort'){renderDmCampaignArchive();return}
+      if(event.target.id==='dmActiveCampaign'){activeDmCampaignId=event.target.value;activeDmSection=activeDmCampaignId?'party':'campaigns';render();return}
+      if(event.target.matches('[data-dm-campaign-folder]')){const campaign=dmCampaignById(event.target.dataset.dmCampaignFolder);if(campaign){campaign.folderId=event.target.value;campaign.updatedAt=new Date().toISOString();persist();renderDmCampaignArchive()}return}
+      if(event.target.matches('[data-dm-homebrew]')){const campaign=dmCampaignById(),id=event.target.dataset.dmHomebrew;if(!campaign)return;campaign.homebrew=event.target.checked?[...new Set([...campaign.homebrew,id])]:campaign.homebrew.filter(value=>value!==id);campaign.updatedAt=new Date().toISOString();persist();render();return}
+      if(event.target.matches('[data-dm-initiative]')){const campaign=dmCampaignById(),key=event.target.dataset.dmInitiative,value=event.target.value;if(!campaign)return;if(value==='')delete campaign.combat.initiatives[key];else campaign.combat.initiatives[key]={score:Number(value)};campaign.updatedAt=new Date().toISOString();persist();render();return}
+    });
+    $('#view').addEventListener('click',event=>{
+      if(workspaceMode!=='dm')return;
+      const target=event.target.closest('[data-dm-campaign-action],[data-dm-section],[data-dm-party-member],[data-dm-npc-member],[data-dm-add-archive],[data-dm-remove-archive],[data-dm-create-campaign],[data-dm-edit-active-campaign],[data-dm-new-folder],[data-dm-delete-folder],[data-dm-roll-initiative],[data-dm-combat-action]');
+      if(!target)return;
+      event.preventDefault();
+      if(target.dataset.dmSection){activeDmSection=target.dataset.dmSection;render();return}
+      if(target.dataset.dmCampaignAction){const campaign=dmCampaignById(target.dataset.dmCampaignId);if(campaign)dmCampaignAction(campaign,target.dataset.dmCampaignAction);return}
+      if(target.hasAttribute('data-dm-create-campaign')){openDmCampaignEditor();return}
+      if(target.hasAttribute('data-dm-edit-active-campaign')){openDmCampaignEditor(dmCampaignById());return}
+      if(target.hasAttribute('data-dm-party-member')){activeDmPartyKey=target.dataset.dmPartyMember;render();return}
+      if(target.hasAttribute('data-dm-npc-member')){activeDmNpcKey=target.dataset.dmNpcMember;render();return}
+      if(target.hasAttribute('data-dm-new-folder')){const name=prompt('Campaign folder name');if(!name?.trim())return;if(state.campaignFolders.some(folder=>folder.toLowerCase()===name.trim().toLowerCase()))return toast('That folder already exists');state.campaignFolders.push(name.trim());persist();render();return}
+      if(target.hasAttribute('data-dm-delete-folder')){const folder=$('#dmCampaignFolderFilter').value;if(!folder||folder==='all')return toast('Select a folder first');if(!window.confirm(`Delete campaign folder "${folder}"? Its campaigns will be moved to Unfiled.`))return;state.campaignFolders=state.campaignFolders.filter(value=>value!==folder);state.campaigns.forEach(campaign=>{if(campaign.folderId===folder)campaign.folderId=''});persist();render();return}
+      if(target.hasAttribute('data-dm-add-archive')){const category=target.dataset.dmAddArchive,campaign=dmCampaignById(),key=$(`#dmArchivePick_${category}`).value,entry=dmCampaignArchiveOptions(category,campaign).find(option=>dmArchiveRefKey(option.reference)===key);if(!campaign||!entry)return toast('Choose an archive item first');campaign[category].push(entry.reference);campaign.updatedAt=new Date().toISOString();persist();render();return}
+      if(target.hasAttribute('data-dm-remove-archive')){const campaign=dmCampaignById(),category=target.dataset.dmRemoveArchive,index=Number(target.dataset.dmRemoveIndex);if(!campaign||!Array.isArray(campaign[category]))return;campaign[category].splice(index,1);campaign.updatedAt=new Date().toISOString();persist();render();return}
+      if(target.hasAttribute('data-dm-roll-initiative')){dmRollInitiative(target.dataset.dmRollInitiative);return}
+      if(target.hasAttribute('data-dm-combat-action')){dmCombatAction(target.dataset.dmCombatAction)}
+    });
+    function dmRollInitiative(key){
+      const campaign=dmCampaignById(),participant=dmCombatParticipants(campaign||{party:[],npcs:[]}).find(row=>row.key===key);
+      if(!campaign||!participant)return toast('That combat participant is no longer available');
+      const die=1+Math.floor(Math.random()*20),bonus=dmInitiativeBonus(participant.target);
+      campaign.combat.initiatives[key]={score:die+bonus,die,bonus};campaign.combat.activeKey=campaign.combat.activeKey||key;campaign.updatedAt=new Date().toISOString();persist();render()
+    }
+    function dmCombatAction(action){
+      const campaign=dmCampaignById();if(!campaign)return;
+      const participants=dmCombatParticipants(campaign);
+      if(action==='roll-all'){for(const participant of participants){const die=1+Math.floor(Math.random()*20),bonus=dmInitiativeBonus(participant.target);campaign.combat.initiatives[participant.key]={score:die+bonus,die,bonus}}campaign.combat.activeKey='';campaign.combat.round=1}
+      else if(action==='next'){const sorted=[...participants].sort((a,b)=>Number(campaign.combat.initiatives[b.key]?.score??-Infinity)-Number(campaign.combat.initiatives[a.key]?.score??-Infinity)||String(a.target.item.name).localeCompare(String(b.target.item.name)));if(!sorted.length)return toast('Add party members or NPCs to combat first');const index=sorted.findIndex(row=>row.key===campaign.combat.activeKey),next=index<0?0:index+1;if(next>=sorted.length){campaign.combat.round+=1;campaign.combat.activeKey=sorted[0].key}else campaign.combat.activeKey=sorted[next].key}
+      else if(action==='reset'){campaign.combat.round=1;campaign.combat.activeKey='';campaign.combat.initiatives={}}
+      campaign.updatedAt=new Date().toISOString();persist();render()
+    }
+    const importArchiveDataBeforeDmCampaigns=importArchiveData;
+    importArchiveData=function(data){
+      const source=data.archive||data,campaigns=Array.isArray(source.campaigns)?source.campaigns:[],folders=Array.isArray(source.campaignFolders)?source.campaignFolders:[];
+      importArchiveDataBeforeDmCampaigns(data);
+      state.campaigns.push(...campaigns.filter(campaign=>campaign&&typeof campaign==='object'&&typeof campaign.name==='string').map(campaign=>structuredClone(campaign)));
+      state.campaignFolders=[...new Set([...state.campaignFolders,...folders.filter(folder=>typeof folder==='string'&&folder.trim())])];
+      persist();render()
+    }
+    $('#exportArchive').onclick=()=>download('saga-ledger-archive.json',{format:'saga-ledger-archive',version:1,characters:state.characters,npcs:state.npcs,ships:state.ships,folders:state.folders,homebrew:state.homebrew,campaigns:state.campaigns,campaignFolders:state.campaignFolders});
     await Promise.all([loadVehicleCatalog(),loadVehicleWeaponCatalog(),loadSpaceShipCatalog()]);
     ensureShipIdentities()
     window.addEventListener('pagehide',()=>persist())
