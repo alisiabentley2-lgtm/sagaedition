@@ -1,0 +1,2090 @@
+{
+  "format": "saga-mounts",
+  "version": 1,
+  "source": "Mount stat blocks from the supplied Mounts.xml export.",
+  "sourceFiles": [
+    "Mounts.xml"
+  ],
+  "categories": [
+    "Airborne Beast",
+    "Aquatic Beast",
+    "Arctic Beast",
+    "Beast",
+    "Desert Beast"
+  ],
+  "sizes": [
+    "Gargantuan",
+    "Huge",
+    "Large",
+    "Medium"
+  ],
+  "entries": [
+    {
+      "id": "tauntaun",
+      "name": "Tauntaun",
+      "category": "Arctic Beast",
+      "categories": [
+        "Arctic Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Dirty and smelly, the reptilian Tauntaun is perfectly suited to life on the barren ice world of Hoth. The Tauntaun's thick fur and layers of fat keep its body temperature high enough for it to operate during the day, but it must seek shelter from the bitter cold at night.",
+      "challengeLevel": 1,
+      "size": "Large",
+      "classification": "Large Mount (Arctic Beast 2)",
+      "mountType": "Arctic Beast 2",
+      "initiative": 2,
+      "senses": "Scent, Perception +0",
+      "defenses": {
+        "reflex": 12,
+        "flatFooted": 11,
+        "fortitude": 13,
+        "will": 9,
+        "hitPoints": 17,
+        "damageReduction": null,
+        "damageThreshold": 18,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "8 Squares",
+        "fightingSpace": "2x2 Squares",
+        "reach": "1 Square",
+        "baseAttackBonus": 1,
+        "grapple": 10,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [
+        "Scent: Tauntauns ignore Concealment and Cover when making Perception checks to Notice Targets within 10 squares, and they take no penalty from poor visibility when Tracking."
+      ],
+      "abilities": {
+        "STR": 18,
+        "DEX": 12,
+        "CON": 16,
+        "INT": 2,
+        "WIS": 8,
+        "CHA": 6
+      },
+      "feats": [
+        "Toughness"
+      ],
+      "skills": [
+        {
+          "name": "Survival",
+          "bonus": 5,
+          "notes": "May reroll to Endure Extreme Temperatures (Extreme Cold"
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Bite",
+          "attackBonus": 5,
+          "damage": "1d8+5",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        },
+        {
+          "name": "Claws (2)",
+          "attackBonus": 5,
+          "damage": "1d6+5",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "dewback",
+      "name": "Dewback",
+      "category": "Desert Beast",
+      "categories": [
+        "Desert Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Of all the creatures indigenous to Tatooine's vast deserts, the Dewback is the most respected. While the plodding Bantha makes for shelter at the first hint of a sandstorm, a Dewback marches resolutely on without so much as a grunt, even right through the heart of the storm.",
+      "challengeLevel": 2,
+      "size": "Large",
+      "classification": "Large Mount (Desert Beast 3)",
+      "mountType": "Desert Beast 3",
+      "initiative": 0,
+      "senses": "Perception +0",
+      "defenses": {
+        "reflex": 11,
+        "flatFooted": 11,
+        "fortitude": 18,
+        "will": 9,
+        "hitPoints": 43,
+        "damageReduction": null,
+        "damageThreshold": 28,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "6 Squares",
+        "fightingSpace": "2x2 Squares",
+        "reach": "1 Square",
+        "baseAttackBonus": 2,
+        "grapple": 11,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [],
+      "abilities": {
+        "STR": 19,
+        "DEX": 8,
+        "CON": 26,
+        "INT": 1,
+        "WIS": 8,
+        "CHA": 3
+      },
+      "feats": [
+        "Improved Damage Threshold",
+        "Toughness"
+      ],
+      "skills": [
+        {
+          "name": "Survival",
+          "bonus": 5,
+          "notes": "may reroll to Endure Extreme Temperatures (Extreme Heat"
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Bite",
+          "attackBonus": 6,
+          "damage": "1d8+5",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "ronto",
+      "name": "Ronto",
+      "category": "Desert Beast",
+      "categories": [
+        "Desert Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "{{Youmay|Ronto Mount found in Threats of the Galaxy|the Legacy Era Campaign Guide character of the same name, Ronto}}Reference Book: Star Wars Saga Edition Threats of the Galaxy Towering beasts of burden, Rontos are mammals prized for their ability to shrug off Tatooine's intense heat, although they do require large amounts of water. Their size makes them particularly effective at discouraging predators, and their sense of smell is acute enough to detect a Krayt Dragon from up to a kilometer away. However, Rontos are somewhat skittish in urban environments: their poor eyesight cannot adjust quickly enough to the sudden movements of smaller creatures and Vehicles. A Ronto's first instinct when confronted with such potential threats in close proximity is to get away, regardless of any burdens or passengers it might be carrying. A spooked Ronto will often throw its riders to the ground and then lumber off in a random direction until it can no longer sense the threat. Although Jawas are particularly fond of these easily trained animals, the little scavengers are also poorly suited to controlling a panicked Ronto. ===Ronto Encounters=== Rontos are common sights on Tatooine, as they struggle under the weight of various goods or haul heavy wagons while being barely controlled by their owners. In the wild, Rontos are relatively harmless, since they typically run away from danger. However, if a Ronto is cornered or its young are threatened, the creature will turn on the menace and attempt to smash it to a bloody pulp. The most common encounters with Rontos occur in Tatooine's few towns when someone, accidentally or otherwise, startles a Ronto, causing it to go on a rampage. In fact, unscrupulous characters (Which are all too common on Tatooine) sometimes do just that to create a diversion in order to engage in some illicit activity or to cause massive amounts of property damage. Some gang leaders and crime lords have been known to extort money from individuals by placing them in an enclosed space with a Ronto and then goading the creature into a frenzy. Rontos can also be encountered in caravans snaking along the scorching sands of Tatooine- a welcome sight to anyone lost in the desert without supplies. Jawas are the most common handlers, although Tusken Raiders sometimes herd Rontos, making it dangerous to assume that every meeting with such a caravan will be an amicable one.",
+      "challengeLevel": 3,
+      "size": "Huge",
+      "classification": "Huge Mount (Desert Beast 4)",
+      "mountType": "Desert Beast 4",
+      "initiative": 1,
+      "senses": "Poor Vision, Scent, Perception +3",
+      "defenses": {
+        "reflex": 11,
+        "flatFooted": 11,
+        "fortitude": 19,
+        "will": 11,
+        "hitPoints": 54,
+        "damageReduction": null,
+        "damageThreshold": 29,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "8 Squares",
+        "fightingSpace": "3x3 Squares",
+        "reach": "2 Squares",
+        "baseAttackBonus": 3,
+        "grapple": 21,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [
+        "Poor Vision: Rontos have very poor vision and take a -5 penalty to Perception checks involving sight."
+      ],
+      "abilities": {
+        "STR": 26,
+        "DEX": 9,
+        "CON": 28,
+        "INT": 2,
+        "WIS": 12,
+        "CHA": 6
+      },
+      "feats": [
+        "Skill Focus (Endurance)",
+        "Toughness"
+      ],
+      "skills": [
+        {
+          "name": "Endurance",
+          "bonus": 21,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Slam",
+          "attackBonus": 11,
+          "damage": "1d8+10",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "varactyl",
+      "name": "Varactyl",
+      "category": "Beast",
+      "categories": [
+        "Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Threats of the Galaxy Varactyls are a large saurian species native to the planet Utapau. They are lizardlike in appearance, with green scales that thicken into armored plates on the Varactyl's head. Quills, some of which resemble feathers, sprout in a ridge that runs from the creature's head to the tip of its tail. The plumage of the female of the species tends to be more vibrant than that of the male. As cold-blooded animals, Varactyls are more active during daylight hours. They spend much of the day sunning themselves as they cling to the walls of Utapau's sinkholes. They are excellent climbers and can travel across vertical surfaces with incredible speed and agility. When they aren't warming themselves, they hunt for lichens and roots to eat. At night, Varactyls retreat into burrows that they create in sinkhole walls. They do so to avoid the Dactillion, a birdlike predator that is also native to Utapau. Although they are native to Utapau, Varactyls have also been encountered on a handful of other worlds. For instance, Kashyyyk maintains a small population of the creatures, though the details of how they came to the Wookiee homeworld are somewhat mysterious. It is assumed that one or more Varactyl eggs ended up on Kashyyyk in the possession of a smuggler, but this has yet to be proven beyond a reasonable doubt. ===Varactyl Encounters=== Varactyls are most commonly encountered in one of two instances: in the wild, or when they are used as Mounts or pack animals. Given their docile nature, wild Varactyls tend to avoid conflict unless their young are threatened. In such cases, the creatures will impose themselves between their young and the threat, if possible, and press forward, viciously attacking with beak and claw. Females are more likely to lead such a charge than are males, but males are more than capable of joining in the fray. When facing smaller creatures, including Humans and Human-sized Species, Varactyls are much more likely to charge, using their mass to propel them into their enemy. Their ability to scale sheer surfaces makes them especially mobile when traversing the sinkholes and caves of Utapau. The native lizard riders use this to their advantage. ===Training a Varactyl=== Though the natives of Utapau might make training the creatures look easy, most wild Varactyls have an Unfriendly Attitude toward anyone who approaches them. If that Attitude can be shifted to Indifferent (either by a Varactyl Handler, by use of the Charm Beast Talent, or by some other means) the animal can be approached, though cautiously. If the creature's Attitude can be shifted to Friendly, it will allow another person to ride it as a Mount, though it is often resistant to the rider's commands (causing the rider to take penalties on Ride checks for unfavorable circumstances). Only when a Varactyl's Attitude is shifted to Helpful does it accept riders without an resistance.",
+      "challengeLevel": 3,
+      "size": "Huge",
+      "classification": "Huge Mount (Beast 4)",
+      "mountType": "Beast 4",
+      "initiative": 6,
+      "senses": "Low-Light Vision, Perception +4",
+      "defenses": {
+        "reflex": 12,
+        "flatFooted": 8,
+        "fortitude": 21,
+        "will": 12,
+        "hitPoints": 62,
+        "damageReduction": null,
+        "damageThreshold": 31,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "10 Squares; Running Attack",
+        "fightingSpace": "3x3 Squares",
+        "reach": "1 Square",
+        "baseAttackBonus": 3,
+        "grapple": 21,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [
+        "Excellent Climber: A Varactyl can choose to reroll any Climb check, but the result of the reroll must be accepted, even if it is worse.",
+        "Trip: A Varactyl that hits with a Tail Lash attack can attempt to Trip an opponent (as if using the Trip feat) as a Free Action that does not provoke Attacks of Opportunity."
+      ],
+      "abilities": {
+        "STR": 26,
+        "DEX": 18,
+        "CON": 32,
+        "INT": 2,
+        "WIS": 14,
+        "CHA": 8
+      },
+      "feats": [
+        "Running Attack",
+        "Skill Focus (Climb)"
+      ],
+      "skills": [
+        {
+          "name": "Climb",
+          "bonus": 20,
+          "notes": "May reroll, must take second result"
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Bite",
+          "attackBonus": 11,
+          "damage": "2d6+10",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        },
+        {
+          "name": "Claws (2)",
+          "attackBonus": 11,
+          "damage": "1d8+10",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        },
+        {
+          "name": "Tail Lash",
+          "attackBonus": 11,
+          "damage": "1d6+10",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "narglatch",
+      "name": "Narglatch",
+      "category": "Aquatic Beast",
+      "categories": [
+        "Aquatic Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Threats of the Galaxy The Narglatch is a stealthy predator found on planets such as Naboo and Orto Plutonia. It is a solitary hunter that moves extremely silently, stalking prey with incredible focus. Narglatches are also strong swimmers, but prefer to hunt on land. The male Narglatch has additional fleshy spikes on its back and shoulders, while females are much more smooth. Narglatches have densely padded feet that silence footfalls. They have long, powerful tails that end in broad fans, acting like a rudder both during swimming and high-speed chases. Since young can hunt immediately upon birth, mothers abandon them as soon as they are born. Pregnant females always have twins, which are in turn always a male and female. These cubs hunt together until maturity, making them less vulnerable to other predators (particularly mature Narglatches). ===Narglatch Encounters=== Despite the fact that they are neither the largest nor fiercest creatures that prowl the swamps of Naboo, Narglatches are still extremely dangerous predators, rightly feared and respected by the inhabitants of that planet. Extremely territorial, Narglatches are likely to attack any Medium Creatures (such as the heroes) that dare venture into their enormous territory. Although most Narglatches are solitary, heroes could encounter nearly mature paired siblings, drastically increasing the danger of the encounter. Narglatches can operate on land or in the water, although most encounters with them occur on land. Narglatches stalk prey close to the shore's edge so they can tackle land-based creatures and drag them into the water, where they eventually drown. Narglatches have also been known to lurk a the very edge of a body of water, with their snouts barely sticking out- to the untrained eye, they resemble nothing more than a rock jutting from the water. Even the Vehicles piloted by the Human and Gungan populations of Naboo are not safe from the predation of Narglatches, who strike from cover in order to get at the \"Sweet Meat\" inside. Unlike most wild animals, Narglatches are not easily scared off by loud noises, even that of blaster fire. The Narglatch can also serve as any generic aquatic-based predator that excels on stealthy attacks.",
+      "challengeLevel": 6,
+      "size": "Huge",
+      "classification": "Huge Mount (Aquatic Beast 7)",
+      "mountType": "Aquatic Beast 7",
+      "initiative": 10,
+      "senses": "Low-Light Vision, Scent, Perception +4",
+      "defenses": {
+        "reflex": 14,
+        "flatFooted": 12,
+        "fortitude": 17,
+        "will": 11,
+        "hitPoints": 80,
+        "damageReduction": null,
+        "damageThreshold": 27,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "8 Squares (Walking), 4 Squares (Swimming)",
+        "fightingSpace": "3x3 Squares",
+        "reach": "2 Squares",
+        "baseAttackBonus": 5,
+        "grapple": 23,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [
+        "Scent: Narglatches ignore Concealment and Cover when making Perception checks to Notice Targets within 10 squares, and they take no penalty from poor visibility when Tracking."
+      ],
+      "abilities": {
+        "STR": 27,
+        "DEX": 14,
+        "CON": 24,
+        "INT": 2,
+        "WIS": 13,
+        "CHA": 11
+      },
+      "feats": [
+        "Pin",
+        "Skill Focus (Stealth)",
+        "Skill Training (Initiative)"
+      ],
+      "skills": [
+        {
+          "name": "Initiative",
+          "bonus": 10,
+          "notes": ""
+        },
+        {
+          "name": "Stealth",
+          "bonus": 5,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Bite",
+          "attackBonus": 13,
+          "damage": "2d6+11",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        },
+        {
+          "name": "Claws (2)",
+          "attackBonus": 13,
+          "damage": "1d8+11",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "kybuck",
+      "name": "Kybuck",
+      "category": "Beast",
+      "categories": [
+        "Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Clone Wars Campaign Guide Kybucks are swift herbivores from the Wookiee homeworld of Kashyyyk. During the Clone Wars, Jedi Master Yoda receives one as a gift for healing an ailing Wookiee princess. Yoda forms a bond of friendship with the riding beast. When General Grievous attacks Coruscant, Yoda rides his Kybuck into battle but keeps it away from danger. Kybucks move at incredibly high speeds overland. Outside of combat, they have a maximum velocity of 90 kilometers per hour.",
+      "challengeLevel": 1,
+      "size": "Medium",
+      "classification": "Medium Mount (Beast 2)",
+      "mountType": "Beast 2",
+      "initiative": 4,
+      "senses": "Perception +2",
+      "defenses": {
+        "reflex": 14,
+        "flatFooted": 11,
+        "fortitude": 9,
+        "will": 11,
+        "hitPoints": 7,
+        "damageReduction": null,
+        "damageThreshold": 9,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "12 Squares; Kybuck Kick",
+        "fightingSpace": "1 Square",
+        "reach": "1 Square",
+        "baseAttackBonus": 1,
+        "grapple": 4,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [
+        "Kybuck Kick: As a Standard Action, a Kybuck can Move its Speed. At any point during its Move, it can make a Kick attack against a target and exit that target's threatened space without provoking an Attack of Opportunity from the target."
+      ],
+      "abilities": {
+        "STR": 12,
+        "DEX": 16,
+        "CON": 8,
+        "INT": 2,
+        "WIS": 13,
+        "CHA": 12
+      },
+      "feats": [
+        "Skill Focus (Jump)"
+      ],
+      "skills": [
+        {
+          "name": "Jump",
+          "bonus": 12,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Bite",
+          "attackBonus": 2,
+          "damage": "1d6+2",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        },
+        {
+          "name": "Kick",
+          "attackBonus": 2,
+          "damage": "1d4+2",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "dactillion",
+      "name": "Dactillion",
+      "category": "Airborne Beast",
+      "categories": [
+        "Airborne Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Clone Wars Campaign Guide Dactillions are predators that plagued Utapauns during their rise to civilization. These four-legged reptilian carnivores are 6 meters tall with a 24-meter wingspan. They are an ancient species that is often solitary and nomadic. Within the sinkholes of Utapau, they can use their claws to scale cliff faces or their wings to ride the thermal drifts. They feed on grotto fish, small prey, and carrion. By providing dactillions with fresh meat, the Utai are able to domesticate them, turning these reptilian predators into trusted mounts.",
+      "challengeLevel": 2,
+      "size": "Huge",
+      "classification": "Huge Mount (Airborne Beast 3)",
+      "mountType": "Airborne Beast 3",
+      "initiative": 8,
+      "senses": "Perception +2",
+      "defenses": {
+        "reflex": 12,
+        "flatFooted": 10,
+        "fortitude": 18,
+        "will": 12,
+        "hitPoints": 37,
+        "damageReduction": null,
+        "damageThreshold": 28,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "4 Squares (Walking), 6 Squares (Flying)",
+        "fightingSpace": "3x3 Squares",
+        "reach": "2 Squares",
+        "baseAttackBonus": 2,
+        "grapple": 19,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [],
+      "abilities": {
+        "STR": 24,
+        "DEX": 16,
+        "CON": 26,
+        "INT": 4,
+        "WIS": 15,
+        "CHA": 8
+      },
+      "feats": [
+        "Skill Training (Climb)",
+        "Skill Training (Survival)"
+      ],
+      "skills": [
+        {
+          "name": "Climb",
+          "bonus": 12,
+          "notes": ""
+        },
+        {
+          "name": "Initiative",
+          "bonus": 8,
+          "notes": "May reroll, must take second result"
+        },
+        {
+          "name": "Survival",
+          "bonus": 7,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Bite",
+          "attackBonus": 9,
+          "damage": "2d6+7",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        },
+        {
+          "name": "Claws (2)",
+          "attackBonus": 9,
+          "damage": "1d8+7",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "cracian-thumper",
+      "name": "Cracian Thumper",
+      "category": "Beast",
+      "categories": [
+        "Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Rebellion Era Campaign Guide The Cracian Thumper is the galaxy's most widely used land Mount. Originally a native of all five planets in the Craci System, the Thumper has been exported to most civilized systems of the galaxy. It is used as a versatile Mount for military operations by The Rebel Alliance, and as a racing Mount by residents of more urban areas. A Cracian Thumper is bipedal, with powerful hind limbs, smaller forelimbs, and a thick tail it uses for balance and defense. Thick, long fur covers its body in colder climates, but is shed on warmer planets. Racing Thumpers are typically shaved to reduce weight and to give the creatures a sleeker appearance. The Beast is known for its agility, intelligence, and versatility; however, above all else, Thumpers are known for their stealth. Cracian Thumpers have large feet that cause most observers to mistakenly anticipate that the creatures will make loud, thumping sounds as they run. On the contrary, the Thumper is exceptionally quiet and makes an excellent Mount for stealthy land operations. Although they are herbivores, Cracian Thumpers possess potent defenses: sharply clawed front and rear limbs, and a powerful tail. Thumpers are capable of lashing out with their rear claws without breaking stride, or of knocking the heads off of unlucky Stormtroopers with their muscular tails. For animals, Cracian Thumpers are also fairly intelligent. They are easily trained for a variety of uses and are particularly good at recognizing simple patterns; for example, the Rebellion teaches their Thumpers that humanoid shapes in hard, all-white shells are the enemy. A Thumper is typically assigned one rider as a trainer in order to take advantage of the creature's naturally loyal disposition.",
+      "challengeLevel": 3,
+      "size": "Large",
+      "classification": "Large Mount (Beast 4)",
+      "mountType": "Beast 4",
+      "initiative": 6,
+      "senses": "Scent, Perception +4",
+      "defenses": {
+        "reflex": 15,
+        "flatFooted": 11,
+        "fortitude": 13,
+        "will": 12,
+        "hitPoints": 30,
+        "damageReduction": null,
+        "damageThreshold": 18,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "7 Squares; Running Attack",
+        "fightingSpace": "2x2 Squares",
+        "reach": "1 Square",
+        "baseAttackBonus": 1,
+        "grapple": 9,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [
+        "Uncanny Stealth: A Cracian Thumper is unnaturally stealthy and may choose to Take 10 on Stealth checks, even when distracted or threatened."
+      ],
+      "abilities": {
+        "STR": 16,
+        "DEX": 18,
+        "CON": 16,
+        "INT": 3,
+        "WIS": 14,
+        "CHA": 11
+      },
+      "feats": [
+        "Running Attack",
+        "Skill Focus (Stealth)"
+      ],
+      "skills": [
+        {
+          "name": "Stealth",
+          "bonus": 11,
+          "notes": "May Take 10 when distracted"
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Claws (2)",
+          "attackBonus": 4,
+          "damage": "1d6+5",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        },
+        {
+          "name": "Slam",
+          "attackBonus": 4,
+          "damage": "1d8+5",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "gelagrub",
+      "name": "Gelagrub",
+      "category": "Beast",
+      "categories": [
+        "Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Galaxy at War Native to Felucia and occasionally transplanted to other jungle worlds, Gelagrubs are large, insectlike larvae used as Mounts by the clone forces of the Republic and by other militaries. The Gelagrub is about the size of a Dewback and has evolved in the dangerous climate of Felucia, giving it numerous natural defenses against the planet's hazards. Gelagrubs absorb food throughout their waking hours as they move across Felucia and require no actual feeding or watering while on patrol. Gelagrubs are favored Mounts on Felucia and similar worlds because of their ability to protect their riders. Once a rider has sufficiently bonded with a domesticated Gelagrub, the Gelagrub treats the rider as an extension of its own body, going out of its way to avoid Hazards and using its own natural defenses to protect its rider.",
+      "challengeLevel": 3,
+      "size": "Large",
+      "classification": "Large Mount (Beast 4)",
+      "mountType": "Beast 4",
+      "initiative": 1,
+      "senses": "Perception +4",
+      "defenses": {
+        "reflex": 13,
+        "flatFooted": 13,
+        "fortitude": 18,
+        "will": 13,
+        "hitPoints": 50,
+        "damageReduction": null,
+        "damageThreshold": 23,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "6 Squares",
+        "fightingSpace": "2x2 Squares",
+        "reach": "1 Square",
+        "baseAttackBonus": 3,
+        "grapple": 14,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [
+        "Hazard Resistance: The Gelagrub gains a +5 bonus to all Defenses against Hazards with the Natural Keyword. When mounted by a rider Trained in Ride, the rider also gains this bonus against Natural Hazards."
+      ],
+      "abilities": {
+        "STR": 22,
+        "DEX": 8,
+        "CON": 24,
+        "INT": 2,
+        "WIS": 14,
+        "CHA": 12
+      },
+      "feats": [
+        "Improved Defenses",
+        "Toughness"
+      ],
+      "skills": [
+        {
+          "name": "Endurance",
+          "bonus": 14,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Slam",
+          "attackBonus": 9,
+          "damage": "1d6+8",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "bolotaur",
+      "name": "Bolotaur",
+      "category": "Beast",
+      "categories": [
+        "Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Galaxy at War Bolotaurs are large, long, reptilian creatures native to the forest planet of Kashyyyk. A Bolotaur has a long neck ending in an iguanalike face. Beneath the Bolotaur's short snout dangles a brightly colored wattle, used both to attract mates and to scare off competitors. The tail of a Bolotaur is at least as long as the rest of its body, giving it unshakable balance. A Bolotaur moves in a quick, waddling gait, and the claws on its stubby legs dig in and grip the tough bark of the massive trees of Kashyyyk, allowing it to climb through the canopies. Bolotaurs range throughout the entire planet, with slight variations in color and in the length of neck and tail. Bolotaurs are born in clutches of three to five. They have incredibly fast metabolisms, so they must spend most of their day eating. Bolotaurs grow sluggish if they cannot eat every few hours. This fast metabolism greatly reduces their life span, so Bolotaurs live only around twelve years. Although the Wookiees of Kashyyyk occasionally use Bolosaurs, their enemies, the Trandoshans, capture Bolotaurs by the thousands and employ them as Mounts to hunt down the Wookiees.",
+      "challengeLevel": 5,
+      "size": "Large",
+      "classification": "Large Mount (Beast 6)",
+      "mountType": "Beast 6",
+      "initiative": 5,
+      "senses": "Low-Light Vision, Perception +4",
+      "defenses": {
+        "reflex": 17,
+        "flatFooted": 15,
+        "fortitude": 16,
+        "will": 11,
+        "hitPoints": 63,
+        "damageReduction": null,
+        "damageThreshold": 21,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "8 Squares; Bantha Rush",
+        "fightingSpace": "2x2 Squares",
+        "reach": "1 Square",
+        "baseAttackBonus": 4,
+        "grapple": 15,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [
+        "Climbing Mount: When a Bolotaur falls, it can make a Climb check to catch itself while falling without any increase to the Climb DC. (Normally, catching yourself while falling adds +20 to the DC of the surface being climbed.) If the Bolotaur is mounted by a rider Trained in Ride, the Bolotaur always catches the rider it if catches itself while falling."
+      ],
+      "abilities": {
+        "STR": 22,
+        "DEX": 14,
+        "CON": 22,
+        "INT": 2,
+        "WIS": 12,
+        "CHA": 10
+      },
+      "feats": [
+        "Bantha Rush",
+        "Skill Focus (Climb)",
+        "Skill Training (Endurance)"
+      ],
+      "skills": [
+        {
+          "name": "Climb",
+          "bonus": 19,
+          "notes": ""
+        },
+        {
+          "name": "Endurance",
+          "bonus": 14,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Bite",
+          "attackBonus": 10,
+          "damage": "1d8+9",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        },
+        {
+          "name": "Claws (2)",
+          "attackBonus": 10,
+          "damage": "1d6+9",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "ukian-torbull",
+      "name": "Ukian Torbull",
+      "category": "Beast",
+      "categories": [
+        "Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Unknown Regions As an experiment by the Ukians to breed a hardy pack animal able to survive in any environment, the Ukian Torbull is only a partial success. Although the creature is capable of functioning in a diverse range of environments and is easy to domesticate, it also has the major disadvantage of having a voracious appetite, requiring feeding and watering at least four times a day. As result, the Ukian Torbull is not popular as a pack beast, especially on worlds where food is scarce. Ukian Torbulls are also a popular source of food, with the most notable dish being a soup made from the creature's tail.",
+      "challengeLevel": 0,
+      "size": "Huge",
+      "classification": "Huge Mount (Beast 1)",
+      "mountType": "Beast 1",
+      "initiative": -1,
+      "senses": "Perception -1",
+      "defenses": {
+        "reflex": 11,
+        "flatFooted": 11,
+        "fortitude": 17,
+        "will": 10,
+        "hitPoints": 10,
+        "damageReduction": null,
+        "damageThreshold": 27,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "12 Squares",
+        "fightingSpace": "3x3 Squares",
+        "reach": "2 Squares",
+        "baseAttackBonus": 0,
+        "grapple": 14,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [
+        "Tame: A Ukian Torbull is exceptionally docile, providing its rider a +5 favorable circumstance bonus to Ride checks.",
+        "Thick Hide: Ukian Torbulls have exceptionally tough hides, providing a +3 Natural Armor bonus to Reflex Defense.",
+        "Voracious: A Ukian Torbull takes a -5 penalty to Endurance checks made to Ignore Hunger."
+      ],
+      "abilities": {
+        "STR": 19,
+        "DEX": 9,
+        "CON": 22,
+        "INT": 1,
+        "WIS": 8,
+        "CHA": 3
+      },
+      "feats": [
+        "Improved Defenses"
+      ],
+      "skills": [
+        {
+          "name": "Survival",
+          "bonus": 4,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Gore",
+          "attackBonus": 4,
+          "damage": "2d6+4",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        },
+        {
+          "name": "Tail Slam",
+          "attackBonus": 4,
+          "damage": "1d8+4",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "eopie",
+      "name": "Eopie",
+      "category": "Desert Beast",
+      "categories": [
+        "Desert Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Unknown Regions Of all Tatooine's indigenous creatures, Eopies are perhaps the most useful to that world's residents, providing sustenance as well as being extremely useful as pack animals and mounts. And Eopies are far more affordable than banthas or dewbacks. The Eopie's long snout enables it to eat the watersucking weeds that invariably creep up around moisture vaporators, much to the pleasure of moisture farmers across Tatooine. Eopies are known for being able to survive for weeks without water, as well as for plodding along in the worst sandstorms. The Eopie's noted lack of panic at a sudden threat has lead to a common spacers' expression: \"As Steady as an Eopie.\"",
+      "challengeLevel": 1,
+      "size": "Large",
+      "classification": "Large Mount (Desert Beast 2)",
+      "mountType": "Desert Beast 2",
+      "initiative": 0,
+      "senses": "Perception +0",
+      "defenses": {
+        "reflex": 8,
+        "flatFooted": 8,
+        "fortitude": 14,
+        "will": 9,
+        "hitPoints": 17,
+        "damageReduction": null,
+        "damageThreshold": 19,
+        "otherBonuses": [
+          "14 vs Mind-Affecting"
+        ]
+      },
+      "offense": {
+        "speed": "4 Squares",
+        "fightingSpace": "2x2 Squares",
+        "reach": "1 Square",
+        "baseAttackBonus": 1,
+        "grapple": 9,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [
+        "Imperturbable: Eopies gain a +5 Species bonus to Will Defense to resist the effect of a Mind-Affecting attack. In addition, a rider does not have to make a Ride check to control an Eopie mount in battle."
+      ],
+      "abilities": {
+        "STR": 17,
+        "DEX": 9,
+        "CON": 18,
+        "INT": 1,
+        "WIS": 8,
+        "CHA": 4
+      },
+      "feats": [
+        "Skill Training (Survival)"
+      ],
+      "skills": [
+        {
+          "name": "Endurance",
+          "bonus": 10,
+          "notes": ""
+        },
+        {
+          "name": "Survival",
+          "bonus": 5,
+          "notes": "May reroll to Endure Extreme Temperatures (Extreme Heat"
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Bite",
+          "attackBonus": 4,
+          "damage": "1d8+4",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "kaadu",
+      "name": "Kaadu",
+      "category": "Aquatic Beast",
+      "categories": [
+        "Aquatic Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Unknown Regions When the Gungans migrate into the waters of Naboo, they bring Kaadu with them to serve as draft animals and war mounts. An everyday sight within Gungan bubbled cities, Kaadu are not found on any other planet in the galaxy. Thanks to their powerful legs, Kaadu are incredibly quick, both on land and underwater, making them excellent choices for scouting missions and for making sudden charges in battle. Their particularly acute hearing enables Kaadu to avoid predators lurking in Naboo's swamps.",
+      "challengeLevel": 1,
+      "size": "Large",
+      "classification": "Large Mount (Aquatic Beast 2)",
+      "mountType": "Aquatic Beast 2",
+      "initiative": 3,
+      "senses": "Low-Light Vision, Perception +5",
+      "defenses": {
+        "reflex": 11,
+        "flatFooted": 9,
+        "fortitude": 13,
+        "will": 9,
+        "hitPoints": 15,
+        "damageReduction": null,
+        "damageThreshold": 18,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "12 Squares (Walking), 8 Squares (Swimming); Sprint",
+        "fightingSpace": "2x2 Squares",
+        "reach": "1 Square",
+        "baseAttackBonus": 1,
+        "grapple": 9,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [
+        "Sprint: A Kaadu can move up to 5 times its speed when using the Run Action."
+      ],
+      "abilities": {
+        "STR": 16,
+        "DEX": 14,
+        "CON": 16,
+        "INT": 2,
+        "WIS": 9,
+        "CHA": 10
+      },
+      "feats": [
+        "Skill Training (Perception)"
+      ],
+      "skills": [
+        {
+          "name": "Perception",
+          "bonus": 5,
+          "notes": ""
+        },
+        {
+          "name": "Swim",
+          "bonus": 9,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Kick",
+          "attackBonus": 4,
+          "damage": "1d6+4",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "kalak",
+      "name": "Kalak",
+      "category": "Beast",
+      "categories": [
+        "Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Unknown Regions One of the more plentiful species found on the Outer Rim world of Roon- a remote world located in the region of space known as the Cloak of the Sith and famed for its Roonstones- the Kalak is a nimble quadruped that is capable of impressive overland speeds. Kalaks are commonly ridden by messengers delivering goods and news. Its numerous and prominent teeth enable a Kalak to chew leaves from trees and to tear the flesh from anything that tries to attack it.",
+      "challengeLevel": 1,
+      "size": "Large",
+      "classification": "Large Mount (Beast 2)",
+      "mountType": "Beast 2",
+      "initiative": 2,
+      "senses": "Perception +5",
+      "defenses": {
+        "reflex": 10,
+        "flatFooted": 9,
+        "fortitude": 14,
+        "will": 9,
+        "hitPoints": 17,
+        "damageReduction": null,
+        "damageThreshold": 19,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "12 Squares",
+        "fightingSpace": "2x2 Squares",
+        "reach": "1 Square",
+        "baseAttackBonus": 1,
+        "grapple": 9,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [],
+      "abilities": {
+        "STR": 16,
+        "DEX": 13,
+        "CON": 18,
+        "INT": 2,
+        "WIS": 8,
+        "CHA": 6
+      },
+      "feats": [
+        "Skill Training (Survival)"
+      ],
+      "skills": [
+        {
+          "name": "Perception",
+          "bonus": 5,
+          "notes": ""
+        },
+        {
+          "name": "Survival",
+          "bonus": 5,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Bite",
+          "attackBonus": 4,
+          "damage": "1d8+4",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "maru",
+      "name": "Maru",
+      "category": "Beast",
+      "categories": [
+        "Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Unknown Regions Native to Alaris Prime in the Kashyyyk System, Maru are agile reptilian riding beasts, able to cover large distances due to their muscular hind legs. Although their forearms are vestigial, Maru can use their long tails to defend themselves against predators. The Wookiees who inhabit Alaris Prime use Maru as pack animals and ride them as war mounts, using special harnesses each fitted with two Bowcasters and a Seismic Emitter.",
+      "challengeLevel": 1,
+      "size": "Large",
+      "classification": "Large Mount (Beast 2)",
+      "mountType": "Beast 2",
+      "initiative": 9,
+      "senses": "Perception +5",
+      "defenses": {
+        "reflex": 12,
+        "flatFooted": 9,
+        "fortitude": 12,
+        "will": 9,
+        "hitPoints": 13,
+        "damageReduction": null,
+        "damageThreshold": 17,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "10 Squares; Sprint",
+        "fightingSpace": "2x2 Squares",
+        "reach": "1 Square",
+        "baseAttackBonus": 1,
+        "grapple": 9,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [
+        "Sprint: A Maru can move up to 5 times its speed when using the Run Action."
+      ],
+      "abilities": {
+        "STR": 15,
+        "DEX": 16,
+        "CON": 14,
+        "INT": 2,
+        "WIS": 9,
+        "CHA": 5
+      },
+      "feats": [
+        "Skill Training (Initiative)"
+      ],
+      "skills": [
+        {
+          "name": "Initiative",
+          "bonus": 9,
+          "notes": ""
+        },
+        {
+          "name": "Perception",
+          "bonus": 5,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Tail Slam",
+          "attackBonus": 3,
+          "damage": "1d6+3",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "ycaqt",
+      "name": "Ycaqt",
+      "category": "Beast",
+      "categories": [
+        "Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Unknown Regions A native creature of the isolated, wealthy world of Velmor, the Ycaqt is a gigantic, hairless beast supported by a pair of massive legs and possessing an equally massive maw that enables it to scoop up more than a dozen liters of water and filter out the plankton that is its primary diet. In spite of the intimidating size of its mouth, a Ycaqt instead relies on its speed and its powerful tail to defend itself from predators, because any damage to the delicate baleen it uses to filter its food could result in the Ycaqt's starvation. Early in the history of Velmor, Ycaqts are used in battle and for hunting by Velmorian nobles, and the creatures retain their cultural significance, being used in ceremonial events such as precoronation festivities. Despite protests by some nobles, Ycaqts are successfully exported to other worlds for use in sports.",
+      "challengeLevel": 1,
+      "size": "Large",
+      "classification": "Large Mount (Beast 2)",
+      "mountType": "Beast 2",
+      "initiative": 2,
+      "senses": "Perception +1",
+      "defenses": {
+        "reflex": 10,
+        "flatFooted": 9,
+        "fortitude": 14,
+        "will": 10,
+        "hitPoints": 17,
+        "damageReduction": null,
+        "damageThreshold": 19,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "12 Squares; Trample",
+        "fightingSpace": "2x2 Squares",
+        "reach": "1 Square",
+        "baseAttackBonus": 1,
+        "grapple": 10,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [
+        "Trample: As a Move Action, a Ycaqt can move up to its speed and through enemies' spaces. This movement provokes Attacks of Opportunity as normal, and the Ycaqt must end its movement in an unoccupied space. When it enters an enemy's space, the Ycaqt makes a Trample attack; on a hit, the target is knocked Prone."
+      ],
+      "abilities": {
+        "STR": 19,
+        "DEX": 12,
+        "CON": 18,
+        "INT": 1,
+        "WIS": 10,
+        "CHA": 4
+      },
+      "feats": [
+        "Skill Training (Survival)"
+      ],
+      "skills": [
+        {
+          "name": "Jump",
+          "bonus": 10,
+          "notes": ""
+        },
+        {
+          "name": "Survival",
+          "bonus": 6,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Tail Slam",
+          "attackBonus": 5,
+          "damage": "1d6+5",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        },
+        {
+          "name": "Trample",
+          "attackBonus": 5,
+          "damage": "1d6+5",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "bantha",
+      "name": "Bantha",
+      "category": "Beast",
+      "categories": [
+        "Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Unknown Regions Perhaps the most adaptable herbivores in the galaxy, Banthas are found on numerous worlds and are so well known that their name is used in a plethora of proverbs, sayings, and children's stories. Several fringe religions see the Bantha as a divine messenger. Banthas can survive in most environmental extremes, and are able to go without food or water for several weeks. Although many subspecies have adapted to the peculiarities of their environments, most Banthas have large, curving horns and long, shaggy fur. Banthas are commonly used as transportation and as beasts of burden. Their meat and hides are highly prized, particularly by the Tusken Raiders of Tatooine, who use the beasts extensively. ===Banthas Across the Galaxy=== The Bantha serves as an archetypical mount and pack animal anywhere in the galaxy. The Bantha statistics below represent the baseline for the common Bantha. Gamemasters should feel free to alter that statistics block to make the Bantha better fit the environment in which it is found. As examples, the dune Banthas of Tatooine would have the Desert Beast trait, and the white-furred Banthas of Nelvaan would have the Arctic Beast trait. The Kashyyyk grayclimber subspecies would exchange the Trample attack for the Expert Climber quality. Aquatic or Subterranean Banthas might be waiting out there in the galaxy for your intrepid group of explorers to discover.",
+      "challengeLevel": 2,
+      "size": "Huge",
+      "classification": "Huge Mount (Beast 3)",
+      "mountType": "Beast 3",
+      "initiative": 1,
+      "senses": "Perception +1",
+      "defenses": {
+        "reflex": 8,
+        "flatFooted": 8,
+        "fortitude": 18,
+        "will": 10,
+        "hitPoints": 37,
+        "damageReduction": null,
+        "damageThreshold": 28,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "4 Squares; Bantha Rush, Trample",
+        "fightingSpace": "3x3 Squares",
+        "reach": "1 Square",
+        "baseAttackBonus": 2,
+        "grapple": 21,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [
+        "Trample: As a Move Action, a Bantha can move up to its speed and through enemies' spaces. This movement provokes Attacks of Opportunity as normal, and the Bantha must end its movement in an unoccupied space. When it enters an enemy's space, the Bantha makes a Trample attack; on a hit, the target is knocked Prone."
+      ],
+      "abilities": {
+        "STR": 28,
+        "DEX": 10,
+        "CON": 26,
+        "INT": 2,
+        "WIS": 11,
+        "CHA": 4
+      },
+      "feats": [
+        "Bantha Rush",
+        "Skill Training (Endurance)"
+      ],
+      "skills": [
+        {
+          "name": "Endurance",
+          "bonus": 14,
+          "notes": ""
+        },
+        {
+          "name": "Survival",
+          "bonus": 6,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Gore",
+          "attackBonus": 11,
+          "damage": "2d6+10",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        },
+        {
+          "name": "Trample",
+          "attackBonus": 11,
+          "damage": "1d8+10",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "rakazzak-beast",
+      "name": "Rakazzak Beast",
+      "category": "Beast",
+      "categories": [
+        "Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Unknown Regions Three-meter-tall arachnids from The Forest Moon of Endor, Rakazzak Beasts are commonly used oy the Yuzzum as mounts. Carnivorous in the wild, Rakazzak Beasts spin webs to trap prey, which frequently includes Ewoks. A Rakazzak Beast can also actively hunt prey, rearing back on its hind legs to ensnare a meal with its forelegs. Rakazzak Beasts are commonly preyed upon by Condor Dragons. A Rakazzak Beast's long legs give it exceptional ground speed and also keep its rider high above the attacks of land-based enemies, a fact that the Yuzzum use to their advantage against Ewok adversaries.",
+      "challengeLevel": 2,
+      "size": "Huge",
+      "classification": "Huge Mount (Beast 3)",
+      "mountType": "Beast 3",
+      "initiative": 11,
+      "senses": "Perception +3",
+      "defenses": {
+        "reflex": 13,
+        "flatFooted": 8,
+        "fortitude": 12,
+        "will": 12,
+        "hitPoints": 19,
+        "damageReduction": null,
+        "damageThreshold": 22,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "10 Squares",
+        "fightingSpace": "3x3 Squares",
+        "reach": "1 Square",
+        "baseAttackBonus": 2,
+        "grapple": 17,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [],
+      "abilities": {
+        "STR": 14,
+        "DEX": 20,
+        "CON": 15,
+        "INT": 1,
+        "WIS": 14,
+        "CHA": 4
+      },
+      "feats": [
+        "Pin",
+        "Weapon Finesse"
+      ],
+      "skills": [
+        {
+          "name": "Initiative",
+          "bonus": 11,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Claws (2)",
+          "attackBonus": 7,
+          "damage": "1d8+3",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "rockhopper",
+      "name": "Rockhopper",
+      "category": "Beast",
+      "categories": [
+        "Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Unknown Regions The bipedal Rockhopper is believed to be a genetic cousin of the Cracian Thumper, perhaps having evolved from stocks of thumpers transplanted off their homeworld. Rockhoppers lack the sharp claws of their cousins, but instead they possess strong jaws filled with sharp teeth. They are most commonly found on Roon, where they are ridden in the Roon Colonial Games, although specimens have also been found on Biitu in The Outer Rim.",
+      "challengeLevel": 2,
+      "size": "Large",
+      "classification": "Large Mount (Beast 3)",
+      "mountType": "Beast 3",
+      "initiative": 3,
+      "senses": "Perception +6",
+      "defenses": {
+        "reflex": 11,
+        "flatFooted": 9,
+        "fortitude": 12,
+        "will": 10,
+        "hitPoints": 19,
+        "damageReduction": null,
+        "damageThreshold": 17,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "8 Squares; Running Attack, Sprint",
+        "fightingSpace": "2x2 Squares",
+        "reach": "1 Square",
+        "baseAttackBonus": 2,
+        "grapple": 9,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [
+        "Sprint: A Rockhopper can move up to 5 times its speed when using the Run Action."
+      ],
+      "abilities": {
+        "STR": 13,
+        "DEX": 15,
+        "CON": 14,
+        "INT": 2,
+        "WIS": 10,
+        "CHA": 7
+      },
+      "feats": [
+        "Running Attack",
+        "Skill Training (Endurance)"
+      ],
+      "skills": [
+        {
+          "name": "Endurance",
+          "bonus": 8,
+          "notes": ""
+        },
+        {
+          "name": "Perception",
+          "bonus": 6,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Bite",
+          "attackBonus": 3,
+          "damage": "1d8+2",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        },
+        {
+          "name": "Tail Slam",
+          "attackBonus": 3,
+          "damage": "1d6+2",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "orray",
+      "name": "Orray",
+      "category": "Desert Beast",
+      "categories": [
+        "Desert Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Unknown Regions Orrays are strong, leathery-skinned reptiles native to Geonosis, and they are commonly used by Geonosian picadors as riding mounts. The picadors rely on the Orrays' quick gait to keep them out of reach of the various wild creatures used in the Geonosian arenas, particularly such ferocious beasts as the Acklay and the Nexu. To tame an Orray, Geonosians remove its stinger-tipped tail, making the orray more docile. However, even a docile Orray might attack its rider with little provocation. Wild Orrays can devour thousands of larval Geonosians in a single meal, using their long snouts to root inside the Geonosians' delicate egg chambers.",
+      "challengeLevel": 3,
+      "size": "Large",
+      "classification": "Large Mount (Desert Beast 4)",
+      "mountType": "Desert Beast 4",
+      "initiative": 8,
+      "senses": "Perception +1",
+      "defenses": {
+        "reflex": 10,
+        "flatFooted": 9,
+        "fortitude": 12,
+        "will": 9,
+        "hitPoints": 19,
+        "damageReduction": null,
+        "damageThreshold": 17,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "8 Squares",
+        "fightingSpace": "2x2 Squares",
+        "reach": "1 Square",
+        "baseAttackBonus": 3,
+        "grapple": 11,
+        "attackOptions": "Power Attack",
+        "specialActions": ""
+      },
+      "specialAbilities": [],
+      "abilities": {
+        "STR": 17,
+        "DEX": 12,
+        "CON": 15,
+        "INT": 2,
+        "WIS": 8,
+        "CHA": 6
+      },
+      "feats": [
+        "Power Attack",
+        "Skill Training (Initiative)"
+      ],
+      "skills": [
+        {
+          "name": "Initiative",
+          "bonus": 8,
+          "notes": ""
+        },
+        {
+          "name": "Survival",
+          "bonus": 6,
+          "notes": "May reroll to Endure Extreme Temperatures (Extreme Heat"
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Bite",
+          "attackBonus": 4,
+          "damage": "1d8+7",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "aiwha",
+      "name": "Aiwha",
+      "category": "Aquatic Beast",
+      "categories": [
+        "Aquatic Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Unknown Regions A giant flying creature that lives on watery planets such as Kamino and Naboo, the Aiwha uses its large wing-fins to swim underwater and to fly through the sky. Kaminoans keep large herds of Aiwhas to serve as domesticated riding beasts, since the creatures can traverse the perpetually stormy seas of Kamino with relative ease. The Gungans of Naboo train the beasts to provide airborne transportation and use them in war for reconnaissance patrols and as bombers. Given the striking similarities between the two Species, the Aiwhas and the Thrantas of Alderaan are believed to share a common ancestor, although no relation has been conclusively proven.",
+      "challengeLevel": 4,
+      "size": "Gargantuan",
+      "classification": "Gargantuan Mount (Aquatic Beast 5)",
+      "mountType": "Aquatic Beast 5",
+      "initiative": 2,
+      "senses": "Perception +2",
+      "defenses": {
+        "reflex": 6,
+        "flatFooted": 6,
+        "fortitude": 16,
+        "will": 11,
+        "hitPoints": 47,
+        "damageReduction": null,
+        "damageThreshold": 35,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "12 Squares (Fying), 12 Squares (Swimming)",
+        "fightingSpace": "4x4 Squares",
+        "reach": "2 Squares",
+        "baseAttackBonus": 3,
+        "grapple": 25,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [],
+      "abilities": {
+        "STR": 25,
+        "DEX": 10,
+        "CON": 20,
+        "INT": 2,
+        "WIS": 11,
+        "CHA": 8
+      },
+      "feats": [
+        "Improved Defenses",
+        "Skill Training (Swim)"
+      ],
+      "skills": [
+        {
+          "name": "Survival",
+          "bonus": 7,
+          "notes": ""
+        },
+        {
+          "name": "Swim",
+          "bonus": 14,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Slam",
+          "attackBonus": 10,
+          "damage": "2d6+9",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "fenwolf",
+      "name": "Fenwolf",
+      "category": "Beast",
+      "categories": [
+        "Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Unknown Regions A popular lupine riding animal, the Fenwolf has been exported to as many worlds as the Bantha, so determining the creature's original homeworld is a nigh-impossible task. Many planets have significant populations of wild Fenwolves because the beasts escaped from their handlers, so scouts on those planets find that using fenwolves as mounts gives them a better chance of operating without detection. The Rebel Alliance uses Fenwolves as often as possible, because Imperial personnel are unlikely to bother sending out a patrol to investigate a common pest.",
+      "challengeLevel": 3,
+      "size": "Large",
+      "classification": "Large Mount (Beast 4)",
+      "mountType": "Beast 4",
+      "initiative": 4,
+      "senses": "Scent, Perception +8",
+      "defenses": {
+        "reflex": 11,
+        "flatFooted": 9,
+        "fortitude": 13,
+        "will": 11,
+        "hitPoints": 30,
+        "damageReduction": null,
+        "damageThreshold": 18,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "8 Squares",
+        "fightingSpace": "2x2 Squares",
+        "reach": "1 Square",
+        "baseAttackBonus": 3,
+        "grapple": 12,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [],
+      "abilities": {
+        "STR": 18,
+        "DEX": 14,
+        "CON": 17,
+        "INT": 2,
+        "WIS": 13,
+        "CHA": 6
+      },
+      "feats": [
+        "Skill Training (Survival)",
+        "Trip"
+      ],
+      "skills": [
+        {
+          "name": "Perception",
+          "bonus": 8,
+          "notes": ""
+        },
+        {
+          "name": "Survival",
+          "bonus": 8,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Bite",
+          "attackBonus": 7,
+          "damage": "1d8+6",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "bergruutfa",
+      "name": "Bergruutfa",
+      "category": "Beast",
+      "categories": [
+        "Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts"
+      ],
+      "description": "Reference Book: Star Wars Saga Edition Unknown Regions Best known as the mounts of the Teloc hunters, Bergruutfas are enormous beasts with hides that are thick enough to stop blaster bolts and thicker plates of armor covering their heads. Although their natural habitats are the plains and jungles of their homeworld, Bergruutfas are exported to other planets because they are mild-tempered and easily domesticated. However, when angered, a Bergruutfa becomes dangerous and difficult to stop without causing lasting harm to the beast. Rebel SpecForce commandos occasionally use Bergruutfas as riding beasts during the Galactic Civil War, and Weequays are known to capture and sacrifice Bergruutfas to Quay when away from Sriluur.",
+      "challengeLevel": 5,
+      "size": "Huge",
+      "classification": "Huge Mount (Beast 6)",
+      "mountType": "Beast 6",
+      "initiative": 1,
+      "senses": "Perception +9",
+      "defenses": {
+        "reflex": 4,
+        "flatFooted": 4,
+        "fortitude": 18,
+        "will": 11,
+        "hitPoints": 81,
+        "damageReduction": 5,
+        "damageThreshold": 33,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "10 Squares",
+        "fightingSpace": "3x3 Squares",
+        "reach": "1 Square",
+        "baseAttackBonus": 4,
+        "grapple": 22,
+        "attackOptions": "Head Butt, Power Attack",
+        "specialActions": ""
+      },
+      "specialAbilities": [
+        "Head Butt: When a Bergruutfa makes a successful melee attack against an adjacent target, it makes an immediate opposed Grapple check. If the check is successful, the target is moved back 1 square for every 5 points by which it failed the check. This movement does not provoke an Attack of Opportunity. A Bergruutfa receives a +5 circumstance bonus to its Grapple check if it Charges prior to making the attack."
+      ],
+      "abilities": {
+        "STR": 26,
+        "DEX": 6,
+        "CON": 27,
+        "INT": 2,
+        "WIS": 12,
+        "CHA": 5
+      },
+      "feats": [
+        "Improved Damage Threshold",
+        "Power Attack",
+        "Toughness"
+      ],
+      "skills": [
+        {
+          "name": "Perception",
+          "bonus": 9,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Slam",
+          "attackBonus": 9,
+          "damage": "1d8+14",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    },
+    {
+      "id": "blurrg",
+      "name": "Blurrg",
+      "category": "Beast",
+      "categories": [
+        "Beast"
+      ],
+      "sourceFile": "Mounts.xml",
+      "sourceCategories": [
+        "Homebrew Content",
+        "Vehicles",
+        "Planetary Vehicles",
+        "Mounts",
+        "Droidscotty Creations"
+      ],
+      "description": "{{Homebrew|1}} Blurrg Beast data created by Wikia user Droidscotty (Converted from its Star Wars Gamer #9 counterpart). A slow-witted bipedal reptile, the Blurrg is a gentle plant eater. It can be ridden or used as a draft beast. Ewoks have ignored Blurrgs due to the creatures' preference for the savanna, but Endor's stranded Marauders have enlisted them to haul equipment for their raids.",
+      "challengeLevel": 2,
+      "size": "Large",
+      "classification": "Large Mount (Beast 3)",
+      "mountType": "Beast 3",
+      "initiative": 0,
+      "senses": "Perception -2",
+      "defenses": {
+        "reflex": 10,
+        "flatFooted": 10,
+        "fortitude": 14,
+        "will": 8,
+        "hitPoints": 24,
+        "damageReduction": null,
+        "damageThreshold": 19,
+        "otherBonuses": [
+          "Fortifying Recovery"
+        ]
+      },
+      "offense": {
+        "speed": "8 Squares; Burst of Speed",
+        "fightingSpace": "2x2 Squares",
+        "reach": "1 Square",
+        "baseAttackBonus": 2,
+        "grapple": 7,
+        "attackOptions": "",
+        "specialActions": ""
+      },
+      "specialAbilities": [],
+      "abilities": {
+        "STR": 20,
+        "DEX": 9,
+        "CON": 16,
+        "INT": 2,
+        "WIS": 5,
+        "CHA": 7
+      },
+      "feats": [
+        "Burst of Speed",
+        "Fortifying Recovery"
+      ],
+      "skills": [
+        {
+          "name": "Endurance",
+          "bonus": 9,
+          "notes": ""
+        },
+        {
+          "name": "Ride",
+          "bonus": 5,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Bite",
+          "attackBonus": 7,
+          "damage": "1d6+6",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "statistics": {
+        "crew": null,
+        "passengers": null,
+        "cargo": null,
+        "consumables": null,
+        "cost": null,
+        "costText": "Not listed in source"
+      },
+      "cost": null
+    }
+  ]
+}

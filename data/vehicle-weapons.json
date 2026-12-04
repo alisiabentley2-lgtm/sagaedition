@@ -1,0 +1,1948 @@
+{
+  "format": "saga-vehicle-weapons",
+  "version": 1,
+  "sourceFiles": [
+    "Pasted Image.png",
+    "Vehicle weapons.xml"
+  ],
+  "sourceNote": "Weapon options and character-scale range bands transcribed from the supplied image; starship-scale bands transcribed from the Saga Edition vehicle weapon range table; system details extracted from the supplied XML.",
+  "rangeBands": {
+    "blaster-cannons": {
+      "name": "Blaster Cannons",
+      "characterScale": {
+        "pointBlank": "0–120 squares",
+        "short": "121–240 squares",
+        "medium": "241–600 squares",
+        "long": "601–1,200 squares"
+      },
+      "starshipScale": {
+        "pointBlank": "0–1 squares",
+        "short": "2 squares",
+        "medium": "3–4 squares",
+        "long": "5–8 squares"
+      }
+    },
+    "gravity-well-projectors": {
+      "name": "Gravity Well Projectors",
+      "characterScale": {
+        "pointBlank": "0–1,500 squares"
+      },
+      "starshipScale": {
+        "pointBlank": "0–10 squares"
+      }
+    },
+    "ion-cannons": {
+      "name": "Ion Cannons",
+      "characterScale": {
+        "pointBlank": "0–300 squares",
+        "short": "301–600 squares",
+        "medium": "601–1,500 squares",
+        "long": "1,501–3,000 squares"
+      },
+      "starshipScale": {
+        "pointBlank": "0–2 squares",
+        "short": "3–4 squares",
+        "medium": "5–10 squares",
+        "long": "11–20 squares"
+      }
+    },
+    "laser-cannons": {
+      "name": "Laser Cannons",
+      "characterScale": {
+        "pointBlank": "0–150 squares",
+        "short": "151–300 squares",
+        "medium": "301–750 squares",
+        "long": "751–1,500 squares"
+      },
+      "starshipScale": {
+        "pointBlank": "0–1 squares",
+        "short": "2 squares",
+        "medium": "3–5 squares",
+        "long": "6–10 squares"
+      }
+    },
+    "missiles-torpedoes": {
+      "name": "Missiles or Torpedoes",
+      "characterScale": {
+        "pointBlank": "0–450 squares",
+        "short": "451–900 squares",
+        "medium": "901–2,250 squares",
+        "long": "2,251–4,500 squares"
+      },
+      "starshipScale": {
+        "pointBlank": "0–3 squares",
+        "short": "4–6 squares",
+        "medium": "7–15 squares",
+        "long": "16–30 squares"
+      }
+    },
+    "point-defense": {
+      "name": "Point-Defense",
+      "characterScale": {
+        "pointBlank": "0–150 squares",
+        "short": "151–300 squares",
+        "medium": "301–750 squares",
+        "long": "751–1,500 squares"
+      },
+      "starshipScale": {
+        "pointBlank": "0–1 squares",
+        "short": "2 squares",
+        "medium": "3–5 squares",
+        "long": "6–10 squares"
+      }
+    },
+    "shieldbuster-torpedoes": {
+      "name": "Shieldbuster Torpedoes",
+      "characterScale": {
+        "pointBlank": "0–450 squares",
+        "short": "451–900 squares",
+        "medium": "901–2,250 squares",
+        "long": "2,251–4,000 squares"
+      },
+      "starshipScale": {
+        "pointBlank": "0–3 squares",
+        "short": "4–6 squares",
+        "medium": "7–15 squares",
+        "long": "16–30 squares"
+      }
+    },
+    "tractor-beams": {
+      "name": "Tractor Beams",
+      "characterScale": {
+        "pointBlank": "0–150 squares",
+        "short": "151–300 squares",
+        "medium": "301–750 squares",
+        "long": "751–1,500 squares"
+      },
+      "starshipScale": {
+        "pointBlank": "0–1 squares",
+        "short": "2 squares",
+        "medium": "3–5 squares",
+        "long": "6–10 squares"
+      }
+    },
+    "turbolasers": {
+      "name": "Turbolasers",
+      "characterScale": {
+        "pointBlank": "0–600 squares",
+        "short": "601–1,200 squares",
+        "medium": "1,201–3,000 squares",
+        "long": "3,001–6,000 squares"
+      },
+      "starshipScale": {
+        "pointBlank": "0–4 squares",
+        "short": "5–8 squares",
+        "medium": "9–20 squares",
+        "long": "21–40 squares"
+      }
+    }
+  },
+  "entries": [
+    {
+      "id": "harpoon-gun",
+      "name": "Harpoon Gun",
+      "damage": "Special",
+      "emplacementPoints": 1,
+      "availability": "Licensed",
+      "cost": 200,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Core Rulebook",
+        "details": {
+          "name": "Harpoon Gun",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "-",
+          "summary": "A Gunner may use the Harpoon Gun to make a Grapple check against a target Walker. The Gunner must make an attack roll against the Walker; if successful, the Pilot of the Walker must make an opposed Grapple check. If…"
+        }
+      }
+    },
+    {
+      "id": "autoblaster",
+      "name": "Autoblaster",
+      "damage": null,
+      "emplacementPoints": 0,
+      "availability": "Restricted",
+      "cost": null,
+      "costRule": "x2",
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Starships of the Galaxy",
+        "details": {
+          "name": "Autoblaster",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "-",
+          "emplacement_points": "0",
+          "availability": "Restricted",
+          "cost": "Base Weapon System Cost x2",
+          "summary": "Blaster Cannons can be designed with a higher cyclic firing rate so long as they have sufficient cooling systems to keep the firing elements from overheating. Only single-mounted blasters are generally made into…"
+        }
+      }
+    },
+    {
+      "id": "blaster-cannon-light",
+      "name": "Blaster Cannon, Light",
+      "damage": "3d10x2",
+      "emplacementPoints": 1,
+      "availability": "Licensed",
+      "cost": 1200,
+      "costRule": null,
+      "rangeGroup": "blaster-cannons",
+      "rangeBands": {
+        "name": "Blaster Cannons",
+        "characterScale": {
+          "pointBlank": "0–120 squares",
+          "short": "121–240 squares",
+          "medium": "241–600 squares",
+          "long": "601–1,200 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–1 squares",
+          "short": "2 squares",
+          "medium": "3–4 squares",
+          "long": "5–8 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "blaster-cannon-medium",
+      "name": "Blaster Cannon, Medium",
+      "damage": "4d10x2",
+      "emplacementPoints": 1,
+      "availability": "Restricted",
+      "cost": 2500,
+      "costRule": null,
+      "rangeGroup": "blaster-cannons",
+      "rangeBands": {
+        "name": "Blaster Cannons",
+        "characterScale": {
+          "pointBlank": "0–120 squares",
+          "short": "121–240 squares",
+          "medium": "241–600 squares",
+          "long": "601–1,200 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–1 squares",
+          "short": "2 squares",
+          "medium": "3–4 squares",
+          "long": "5–8 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "blaster-cannon-heavy",
+      "name": "Blaster Cannon, Heavy",
+      "damage": "5d10x2",
+      "emplacementPoints": 2,
+      "availability": "Military",
+      "cost": 5500,
+      "costRule": null,
+      "rangeGroup": "blaster-cannons",
+      "rangeBands": {
+        "name": "Blaster Cannons",
+        "characterScale": {
+          "pointBlank": "0–120 squares",
+          "short": "121–240 squares",
+          "medium": "241–600 squares",
+          "long": "601–1,200 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–1 squares",
+          "short": "2 squares",
+          "medium": "3–4 squares",
+          "long": "5–8 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "cannon-double",
+      "name": "Cannon, Double",
+      "damage": "+1d10",
+      "emplacementPoints": 0,
+      "availability": "Licensed",
+      "cost": null,
+      "costRule": "x3",
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": null
+    },
+    {
+      "id": "cannon-quad",
+      "name": "Cannon, Quad",
+      "damage": "+2d10",
+      "emplacementPoints": 1,
+      "availability": "Restricted",
+      "cost": null,
+      "costRule": "x5",
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": null
+    },
+    {
+      "id": "cannon-enhancements",
+      "name": "Cannon Enhancements",
+      "damage": "+1d10",
+      "emplacementPoints": 1,
+      "availability": "Military",
+      "cost": null,
+      "costRule": "x2",
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Starships of the Galaxy",
+        "details": {
+          "name": "Cannon Enhancements",
+          "starship_systems_type": "Weapon Systems",
+          "summary": "It's possible to boost the damage output of a Blaster Cannon, a Laser Cannon (but not a Turbolaser), or an Ion Cannon with a series of modifications designed to increase power draw and the cohesion of the energy…"
+        }
+      }
+    },
+    {
+      "id": "cannon-enhancements-advanced",
+      "name": "Cannon Enhancements, Advanced",
+      "damage": "+2d10",
+      "emplacementPoints": 2,
+      "availability": "Military",
+      "cost": null,
+      "costRule": "x5",
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": null
+    },
+    {
+      "id": "concussion-missile-launcher-light",
+      "name": "Concussion Missile Launcher, Light",
+      "damage": null,
+      "emplacementPoints": 2,
+      "availability": "Military",
+      "cost": 2000,
+      "costRule": null,
+      "rangeGroup": "missiles-torpedoes",
+      "rangeBands": {
+        "name": "Missiles or Torpedoes",
+        "characterScale": {
+          "pointBlank": "0–450 squares",
+          "short": "451–900 squares",
+          "medium": "901–2,250 squares",
+          "long": "2,251–4,500 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–3 squares",
+          "short": "4–6 squares",
+          "medium": "7–15 squares",
+          "long": "16–30 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "concussion-missile-launcher-medium",
+      "name": "Concussion Missile Launcher, Medium",
+      "damage": null,
+      "emplacementPoints": 5,
+      "availability": "Military",
+      "cost": 3500,
+      "costRule": null,
+      "rangeGroup": "missiles-torpedoes",
+      "rangeBands": {
+        "name": "Missiles or Torpedoes",
+        "characterScale": {
+          "pointBlank": "0–450 squares",
+          "short": "451–900 squares",
+          "medium": "901–2,250 squares",
+          "long": "2,251–4,500 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–3 squares",
+          "short": "4–6 squares",
+          "medium": "7–15 squares",
+          "long": "16–30 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "concussion-missile-launcher-heavy",
+      "name": "Concussion Missile Launcher, Heavy",
+      "damage": null,
+      "emplacementPoints": 20,
+      "availability": "Military",
+      "cost": 30000,
+      "costRule": null,
+      "rangeGroup": "missiles-torpedoes",
+      "rangeBands": {
+        "name": "Missiles or Torpedoes",
+        "characterScale": {
+          "pointBlank": "0–450 squares",
+          "short": "451–900 squares",
+          "medium": "901–2,250 squares",
+          "long": "2,251–4,500 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–3 squares",
+          "short": "4–6 squares",
+          "medium": "7–15 squares",
+          "long": "16–30 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "concussion-missile-light",
+      "name": "Concussion Missile, Light",
+      "damage": "7d10x2",
+      "emplacementPoints": null,
+      "availability": "Military",
+      "cost": 500,
+      "costRule": null,
+      "rangeGroup": "missiles-torpedoes",
+      "rangeBands": {
+        "name": "Missiles or Torpedoes",
+        "characterScale": {
+          "pointBlank": "0–450 squares",
+          "short": "451–900 squares",
+          "medium": "901–2,250 squares",
+          "long": "2,251–4,500 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–3 squares",
+          "short": "4–6 squares",
+          "medium": "7–15 squares",
+          "long": "16–30 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "concussion-missile-medium",
+      "name": "Concussion Missile, Medium",
+      "damage": "9d10x2",
+      "emplacementPoints": null,
+      "availability": "Military",
+      "cost": 750,
+      "costRule": null,
+      "rangeGroup": "missiles-torpedoes",
+      "rangeBands": {
+        "name": "Missiles or Torpedoes",
+        "characterScale": {
+          "pointBlank": "0–450 squares",
+          "short": "451–900 squares",
+          "medium": "901–2,250 squares",
+          "long": "2,251–4,500 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–3 squares",
+          "short": "4–6 squares",
+          "medium": "7–15 squares",
+          "long": "16–30 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "concussion-missile-heavy",
+      "name": "Concussion Missile, Heavy",
+      "damage": "9d10x5",
+      "emplacementPoints": null,
+      "availability": "Military",
+      "cost": 2000,
+      "costRule": null,
+      "rangeGroup": "missiles-torpedoes",
+      "rangeBands": {
+        "name": "Missiles or Torpedoes",
+        "characterScale": {
+          "pointBlank": "0–450 squares",
+          "short": "451–900 squares",
+          "medium": "901–2,250 squares",
+          "long": "2,251–4,500 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–3 squares",
+          "short": "4–6 squares",
+          "medium": "7–15 squares",
+          "long": "16–30 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "docking-gun",
+      "name": "Docking Gun",
+      "damage": "By Weapon",
+      "emplacementPoints": 1,
+      "availability": "Licensed",
+      "cost": 1000,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Starships of the Galaxy",
+        "details": {
+          "name": "Docking Gun",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "By Weapon",
+          "emplacement_points": "1",
+          "availability": "Licensed",
+          "cost": "Base Weapon Cost +1000",
+          "summary": "Smugglers and pirates often add Character Scale weapons to fighters and freighters, in order to allow them to open fire while docked without risking blowing up an entire docking facility. Any Character Scale Ranged…"
+        }
+      }
+    },
+    {
+      "id": "droid-jammer",
+      "name": "Droid Jammer",
+      "damage": null,
+      "emplacementPoints": 1,
+      "availability": "Licensed",
+      "cost": 8000,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Starships of the Galaxy",
+        "details": {
+          "name": "Droid Jammer",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "-",
+          "emplacement_points": "1",
+          "availability": "Licensed",
+          "cost": "8000",
+          "summary": "Toward the end of the Clone Wars, many ships were outfitted with specialized jamming equipment keyed to affect droid sensors and avionics. When the Droid Jammers are employed, attacks from the Starship gain a +2…"
+        }
+      }
+    },
+    {
+      "id": "fire-linked-weapon-2",
+      "name": "Fire-Linked Weapon, 2",
+      "damage": "+1d10",
+      "emplacementPoints": 1,
+      "availability": "Licensed",
+      "cost": null,
+      "costRule": "x2",
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": null
+    },
+    {
+      "id": "fire-linked-weapon-4",
+      "name": "Fire-Linked Weapon, 4",
+      "damage": "+2d10",
+      "emplacementPoints": 2,
+      "availability": "Restricted",
+      "cost": null,
+      "costRule": "x4",
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": null
+    },
+    {
+      "id": "fire-linked-weapon-optional",
+      "name": "Fire-Linked Weapon, Optional",
+      "damage": "Special",
+      "emplacementPoints": 0,
+      "availability": "Licensed",
+      "cost": 1000,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": null
+    },
+    {
+      "id": "gravity-well-projector",
+      "name": "Gravity Well Projector",
+      "damage": "Special",
+      "emplacementPoints": 5,
+      "availability": "Military",
+      "cost": 50000,
+      "costRule": null,
+      "rangeGroup": "gravity-well-projectors",
+      "rangeBands": {
+        "name": "Gravity Well Projectors",
+        "characterScale": {
+          "pointBlank": "0–1,500 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–10 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "ion-bomb-rack",
+      "name": "Ion Bomb Rack",
+      "damage": null,
+      "emplacementPoints": 1,
+      "availability": "Military",
+      "cost": 1000,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": null
+    },
+    {
+      "id": "ion-bomb",
+      "name": "Ion Bomb",
+      "damage": "5d10 (Ion)",
+      "emplacementPoints": null,
+      "availability": "Military",
+      "cost": 500,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Starships of the Galaxy",
+        "details": {
+          "name": "Ion Bomb",
+          "starship_systems_type": "Weapon Systems",
+          "summary": "Ion Bombs are primitive, fin-stabilized weapons used to knock out electronics and Droid targets on the surface of a world. Because of their primitive fin-stabilized guidance system, Ion Bombs are only usable in an…"
+        }
+      }
+    },
+    {
+      "id": "ion-cannon-light",
+      "name": "Ion Cannon, Light",
+      "damage": "3d10x2 (Ion)",
+      "emplacementPoints": 1,
+      "availability": "Licensed",
+      "cost": 2000,
+      "costRule": null,
+      "rangeGroup": "ion-cannons",
+      "rangeBands": {
+        "name": "Ion Cannons",
+        "characterScale": {
+          "pointBlank": "0–300 squares",
+          "short": "301–600 squares",
+          "medium": "601–1,500 squares",
+          "long": "1,501–3,000 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–2 squares",
+          "short": "3–4 squares",
+          "medium": "5–10 squares",
+          "long": "11–20 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "ion-cannon-medium",
+      "name": "Ion Cannon, Medium",
+      "damage": "5d10x2 (Ion)",
+      "emplacementPoints": 2,
+      "availability": "Restricted",
+      "cost": 3000,
+      "costRule": null,
+      "rangeGroup": "ion-cannons",
+      "rangeBands": {
+        "name": "Ion Cannons",
+        "characterScale": {
+          "pointBlank": "0–300 squares",
+          "short": "301–600 squares",
+          "medium": "601–1,500 squares",
+          "long": "1,501–3,000 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–2 squares",
+          "short": "3–4 squares",
+          "medium": "5–10 squares",
+          "long": "11–20 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "ion-cannon-heavy",
+      "name": "Ion Cannon, Heavy",
+      "damage": "3d10x5 (Ion)",
+      "emplacementPoints": 5,
+      "availability": "Military",
+      "cost": 6000,
+      "costRule": null,
+      "rangeGroup": "ion-cannons",
+      "rangeBands": {
+        "name": "Ion Cannons",
+        "characterScale": {
+          "pointBlank": "0–300 squares",
+          "short": "301–600 squares",
+          "medium": "601–1,500 squares",
+          "long": "1,501–3,000 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–2 squares",
+          "short": "3–4 squares",
+          "medium": "5–10 squares",
+          "long": "11–20 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "ion-cannon-hapan-triple",
+      "name": "Ion Cannon, Hapan Triple",
+      "damage": "5d10x5 (Ion)",
+      "emplacementPoints": 3,
+      "availability": "Illegal",
+      "cost": 12000,
+      "costRule": null,
+      "rangeGroup": "ion-cannons",
+      "rangeBands": {
+        "name": "Ion Cannons",
+        "characterScale": {
+          "pointBlank": "0–300 squares",
+          "short": "301–600 squares",
+          "medium": "601–1,500 squares",
+          "long": "1,501–3,000 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–2 squares",
+          "short": "3–4 squares",
+          "medium": "5–10 squares",
+          "long": "11–20 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "laser-cannon-light",
+      "name": "Laser Cannon, Light",
+      "damage": "3d10x2",
+      "emplacementPoints": 1,
+      "availability": "Licensed",
+      "cost": 1500,
+      "costRule": null,
+      "rangeGroup": "laser-cannons",
+      "rangeBands": {
+        "name": "Laser Cannons",
+        "characterScale": {
+          "pointBlank": "0–150 squares",
+          "short": "151–300 squares",
+          "medium": "301–750 squares",
+          "long": "751–1,500 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–1 squares",
+          "short": "2 squares",
+          "medium": "3–5 squares",
+          "long": "6–10 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "laser-cannon-medium",
+      "name": "Laser Cannon, Medium",
+      "damage": "4d10x2",
+      "emplacementPoints": 1,
+      "availability": "Restricted",
+      "cost": 4000,
+      "costRule": null,
+      "rangeGroup": "laser-cannons",
+      "rangeBands": {
+        "name": "Laser Cannons",
+        "characterScale": {
+          "pointBlank": "0–150 squares",
+          "short": "151–300 squares",
+          "medium": "301–750 squares",
+          "long": "751–1,500 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–1 squares",
+          "short": "2 squares",
+          "medium": "3–5 squares",
+          "long": "6–10 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "laser-cannon-heavy",
+      "name": "Laser Cannon, Heavy",
+      "damage": "5d10x2",
+      "emplacementPoints": 2,
+      "availability": "Military",
+      "cost": 6000,
+      "costRule": null,
+      "rangeGroup": "laser-cannons",
+      "rangeBands": {
+        "name": "Laser Cannons",
+        "characterScale": {
+          "pointBlank": "0–150 squares",
+          "short": "151–300 squares",
+          "medium": "301–750 squares",
+          "long": "751–1,500 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–1 squares",
+          "short": "2 squares",
+          "medium": "3–5 squares",
+          "long": "6–10 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "point-defense",
+      "name": "Point-Defense",
+      "damage": null,
+      "emplacementPoints": 0,
+      "availability": "Restricted",
+      "cost": 4000,
+      "costRule": null,
+      "rangeGroup": "point-defense",
+      "rangeBands": {
+        "name": "Point-Defense",
+        "characterScale": {
+          "pointBlank": "0–150 squares",
+          "short": "151–300 squares",
+          "medium": "301–750 squares",
+          "long": "751–1,500 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–1 squares",
+          "short": "2 squares",
+          "medium": "3–5 squares",
+          "long": "6–10 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "proton-torpedo-launcher",
+      "name": "Proton Torpedo Launcher",
+      "damage": null,
+      "emplacementPoints": 1,
+      "availability": "Military",
+      "cost": 2500,
+      "costRule": null,
+      "rangeGroup": "missiles-torpedoes",
+      "rangeBands": {
+        "name": "Missiles or Torpedoes",
+        "characterScale": {
+          "pointBlank": "0–450 squares",
+          "short": "451–900 squares",
+          "medium": "901–2,250 squares",
+          "long": "2,251–4,500 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–3 squares",
+          "short": "4–6 squares",
+          "medium": "7–15 squares",
+          "long": "16–30 squares"
+        }
+      },
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Starships of the Galaxy",
+        "details": {
+          "name": "Proton Torpedo Launcher",
+          "starship_systems_type": "Weapon Systems",
+          "emplacement_points": "1",
+          "availability": "Military",
+          "cost": "2500",
+          "summary": "A Proton Torpedo Launcher carries a Starship's Proton Torpedo payload. A standard Proton Torpedo Launcher holds three Proton Torpedoes (see below). Additional capacity may be added, increasing the cost by 25% for…"
+        }
+      }
+    },
+    {
+      "id": "proton-torpedo",
+      "name": "Proton Torpedo",
+      "damage": "9d10x2",
+      "emplacementPoints": null,
+      "availability": "Military",
+      "cost": 800,
+      "costRule": null,
+      "rangeGroup": "missiles-torpedoes",
+      "rangeBands": {
+        "name": "Missiles or Torpedoes",
+        "characterScale": {
+          "pointBlank": "0–450 squares",
+          "short": "451–900 squares",
+          "medium": "901–2,250 squares",
+          "long": "2,251–4,500 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–3 squares",
+          "short": "4–6 squares",
+          "medium": "7–15 squares",
+          "long": "16–30 squares"
+        }
+      },
+      "xmlArticle": {
+        "referenceBook": null,
+        "details": {
+          "name": "Proton Torpedo",
+          "summary": "#REDIRECT Proton Torpedo Launcher __STATICREDIRECT__"
+        }
+      }
+    },
+    {
+      "id": "shieldbuster-torpedo-launcher",
+      "name": "Shieldbuster Torpedo Launcher",
+      "damage": null,
+      "emplacementPoints": 3,
+      "availability": "Military",
+      "cost": 10000,
+      "costRule": null,
+      "rangeGroup": "shieldbuster-torpedoes",
+      "rangeBands": {
+        "name": "Shieldbuster Torpedoes",
+        "characterScale": {
+          "pointBlank": "0–450 squares",
+          "short": "451–900 squares",
+          "medium": "901–2,250 squares",
+          "long": "2,251–4,000 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–3 squares",
+          "short": "4–6 squares",
+          "medium": "7–15 squares",
+          "long": "16–30 squares"
+        }
+      },
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Starships of the Galaxy",
+        "details": {
+          "name": "Shieldbuster Torpedo Launcher",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "-",
+          "emplacement_points": "3",
+          "availability": "Military",
+          "cost": "10000",
+          "summary": "A Shieldbuster Torpedo Launcher carries a Starship's Shieldbuster Torpedo payload. A standard Shieldbuster Torpedo Launcher holds four Shieldbuster Torpedoes (See below). Additional capacity may be added, increasing…"
+        }
+      }
+    },
+    {
+      "id": "shieldbuster-torpedo",
+      "name": "Shieldbuster Torpedo",
+      "damage": "10d10x2",
+      "emplacementPoints": null,
+      "availability": "Military",
+      "cost": 1000,
+      "costRule": null,
+      "rangeGroup": "shieldbuster-torpedoes",
+      "rangeBands": {
+        "name": "Shieldbuster Torpedoes",
+        "characterScale": {
+          "pointBlank": "0–450 squares",
+          "short": "451–900 squares",
+          "medium": "901–2,250 squares",
+          "long": "2,251–4,000 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–3 squares",
+          "short": "4–6 squares",
+          "medium": "7–15 squares",
+          "long": "16–30 squares"
+        }
+      },
+      "xmlArticle": {
+        "referenceBook": null,
+        "details": {
+          "name": "Shieldbuster Torpedo",
+          "summary": "#REDIRECT Shieldbuster Torpedo Launcher __STATICREDIRECT__"
+        }
+      }
+    },
+    {
+      "id": "space-mine-launcher",
+      "name": "Space Mine Launcher",
+      "damage": null,
+      "emplacementPoints": 2,
+      "availability": "Military",
+      "cost": 5000,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Starships of the Galaxy",
+        "details": {
+          "name": "Space Mine Launcher",
+          "starship_systems_type": "Weapon Systems",
+          "summary": "*This Weapon System can only be mounted on a Vehicle of Colossal (Frigate) size or larger."
+        }
+      }
+    },
+    {
+      "id": "space-mine-launcher-heavy",
+      "name": "Space Mine Launcher, Heavy",
+      "damage": null,
+      "emplacementPoints": 4,
+      "availability": "Military",
+      "cost": 5000,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": null
+    },
+    {
+      "id": "space-mine-standard",
+      "name": "Space Mine, Standard",
+      "damage": "7d10x2",
+      "emplacementPoints": null,
+      "availability": "Military",
+      "cost": 1000,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": null
+    },
+    {
+      "id": "space-mine-advanced",
+      "name": "Space Mine, Advanced",
+      "damage": "9d10x2",
+      "emplacementPoints": null,
+      "availability": "Military",
+      "cost": 5000,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": null
+    },
+    {
+      "id": "space-mine-heavy",
+      "name": "Space Mine, Heavy",
+      "damage": "6d10x5",
+      "emplacementPoints": null,
+      "availability": "Military",
+      "cost": 5000,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": null
+    },
+    {
+      "id": "tractor-beam",
+      "name": "Tractor Beam",
+      "damage": "Special",
+      "emplacementPoints": 10,
+      "availability": "Licensed",
+      "cost": 10000,
+      "costRule": null,
+      "rangeGroup": "tractor-beams",
+      "rangeBands": {
+        "name": "Tractor Beams",
+        "characterScale": {
+          "pointBlank": "0–150 squares",
+          "short": "151–300 squares",
+          "medium": "301–750 squares",
+          "long": "751–1,500 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–1 squares",
+          "short": "2 squares",
+          "medium": "3–5 squares",
+          "long": "6–10 squares"
+        }
+      },
+      "xmlArticle": {
+        "referenceBook": null,
+        "details": {
+          "name": "Tractor Beam",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "-",
+          "emplacement_points": "10",
+          "availability": "Licensed",
+          "cost": "10000",
+          "summary": "Massive devices that require enormous outlays of energy to operate, Tractor Beams are generally found only on Capital Ships and Space Stations. Tractor Beams are considered Nonstandard Modifications for Space…"
+        }
+      }
+    },
+    {
+      "id": "turbolaser-light",
+      "name": "Turbolaser, Light",
+      "damage": "3d10x5",
+      "emplacementPoints": 2,
+      "availability": "Military",
+      "cost": 5000,
+      "costRule": null,
+      "rangeGroup": "turbolasers",
+      "rangeBands": {
+        "name": "Turbolasers",
+        "characterScale": {
+          "pointBlank": "0–600 squares",
+          "short": "601–1,200 squares",
+          "medium": "1,201–3,000 squares",
+          "long": "3,001–6,000 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–4 squares",
+          "short": "5–8 squares",
+          "medium": "9–20 squares",
+          "long": "21–40 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "turbolaser-medium",
+      "name": "Turbolaser, Medium",
+      "damage": "5d10x5",
+      "emplacementPoints": 5,
+      "availability": "Military",
+      "cost": 10000,
+      "costRule": null,
+      "rangeGroup": "turbolasers",
+      "rangeBands": {
+        "name": "Turbolasers",
+        "characterScale": {
+          "pointBlank": "0–600 squares",
+          "short": "601–1,200 squares",
+          "medium": "1,201–3,000 squares",
+          "long": "3,001–6,000 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–4 squares",
+          "short": "5–8 squares",
+          "medium": "9–20 squares",
+          "long": "21–40 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "turbolaser-heavy",
+      "name": "Turbolaser, Heavy",
+      "damage": "7d10x5",
+      "emplacementPoints": 10,
+      "availability": "Military",
+      "cost": 20000,
+      "costRule": null,
+      "rangeGroup": "turbolasers",
+      "rangeBands": {
+        "name": "Turbolasers",
+        "characterScale": {
+          "pointBlank": "0–600 squares",
+          "short": "601–1,200 squares",
+          "medium": "1,201–3,000 squares",
+          "long": "3,001–6,000 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–4 squares",
+          "short": "5–8 squares",
+          "medium": "9–20 squares",
+          "long": "21–40 squares"
+        }
+      },
+      "xmlArticle": null
+    },
+    {
+      "id": "discord-missile-launcher",
+      "name": "Discord Missile Launcher",
+      "damage": null,
+      "emplacementPoints": 2,
+      "availability": "Restricted",
+      "cost": 4000,
+      "costRule": null,
+      "rangeGroup": "missiles-torpedoes",
+      "rangeBands": {
+        "name": "Missiles or Torpedoes",
+        "characterScale": {
+          "pointBlank": "0–450 squares",
+          "short": "451–900 squares",
+          "medium": "901–2,250 squares",
+          "long": "2,251–4,500 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–3 squares",
+          "short": "4–6 squares",
+          "medium": "7–15 squares",
+          "long": "16–30 squares"
+        }
+      },
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Threats of the Galaxy",
+        "details": {
+          "name": "Discord Missile Launcher",
+          "starship_systems_type": "Weapon Systems",
+          "emplacement_points": "2",
+          "availability": "Restricted",
+          "cost": "4000",
+          "summary": "The Discord Missile Launcher is a weapon that can be installed on any Vehicle or Starship of Huge size or larger. It is used to fire Discord Missiles, with one Discord Missile fitting inside the launcher."
+        }
+      }
+    },
+    {
+      "id": "discord-missile",
+      "name": "Discord Missile",
+      "damage": "Special",
+      "emplacementPoints": null,
+      "availability": "Restricted",
+      "cost": 1000,
+      "costRule": null,
+      "rangeGroup": "missiles-torpedoes",
+      "rangeBands": {
+        "name": "Missiles or Torpedoes",
+        "characterScale": {
+          "pointBlank": "0–450 squares",
+          "short": "451–900 squares",
+          "medium": "901–2,250 squares",
+          "long": "2,251–4,500 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–3 squares",
+          "short": "4–6 squares",
+          "medium": "7–15 squares",
+          "long": "16–30 squares"
+        }
+      },
+      "xmlArticle": {
+        "referenceBook": null,
+        "details": {
+          "name": "Discord Missile",
+          "summary": "#REDIRECT Discord Missile Launcher __STATICREDIRECT__"
+        }
+      }
+    },
+    {
+      "id": "composite-beam-cannon",
+      "name": "Composite Beam Cannon",
+      "damage": "8d10",
+      "emplacementPoints": null,
+      "availability": "Military",
+      "cost": null,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Clone Wars Campaign Guide",
+        "details": {
+          "name": "Composite Beam Cannon",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "8d10",
+          "availability": "Military",
+          "summary": "The Composite Beam Cannon uses a cycling beam generator to alter the energy signal of the beam, ignoring 5 points of the target's Shield Rating. Category:Starship Modifications Category:Weapon Systems"
+        }
+      }
+    },
+    {
+      "id": "energy-bomblet-generator",
+      "name": "Energy Bomblet Generator",
+      "damage": "8d10x5",
+      "emplacementPoints": null,
+      "availability": null,
+      "cost": null,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Clone Wars Campaign Guide",
+        "details": {
+          "name": "Energy Bomblet Generator",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "8d10x5",
+          "summary": "{{Youmay|Energy Bomblet Generator Weapon System found in the Clone Wars Campaign Guide|the Homebrew Content Starship Accessory of the same name, the Energy Bomblet Generator}}"
+        }
+      }
+    },
+    {
+      "id": "heavy-ordnance-launcher",
+      "name": "Heavy Ordnance Launcher",
+      "damage": "5d10x5",
+      "emplacementPoints": null,
+      "availability": "Military",
+      "cost": null,
+      "costRule": null,
+      "rangeGroup": "missiles-torpedoes",
+      "rangeBands": {
+        "name": "Missiles or Torpedoes",
+        "characterScale": {
+          "pointBlank": "0–450 squares",
+          "short": "451–900 squares",
+          "medium": "901–2,250 squares",
+          "long": "2,251–4,500 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–3 squares",
+          "short": "4–6 squares",
+          "medium": "7–15 squares",
+          "long": "16–30 squares"
+        }
+      },
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Clone Wars Campaign Guide",
+        "details": {
+          "name": "Heavy Ordnance Launcher",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "5d10x5",
+          "availability": "Military",
+          "summary": "Similar to ancient repeating slugthrower cannons, chain-fed Heavy Ordnance Launchers fire high-explosive projectiles at great distances, inflicting massive amounts of damage- sufficient to destroy most Vehicles in a…"
+        }
+      }
+    },
+    {
+      "id": "ion-pulse-cannon",
+      "name": "Ion Pulse Cannon",
+      "damage": "9d10x10 (Ion, Special)",
+      "emplacementPoints": null,
+      "availability": "Unique",
+      "cost": null,
+      "costRule": null,
+      "rangeGroup": "ion-cannons",
+      "rangeBands": {
+        "name": "Ion Cannons",
+        "characterScale": {
+          "pointBlank": "0–300 squares",
+          "short": "301–600 squares",
+          "medium": "601–1,500 squares",
+          "long": "1,501–3,000 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–2 squares",
+          "short": "3–4 squares",
+          "medium": "5–10 squares",
+          "long": "11–20 squares"
+        }
+      },
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Clone Wars Campaign Guide",
+        "details": {
+          "name": "Ion Pulse Cannon",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "9d10x10 (Ion, See Below)",
+          "availability": "Unique",
+          "size_restriction": "Colossal (Cruiser) or Larger",
+          "summary": "The Ion Pulse Cannon is found on Subjugator-Class Heavy Cruisers and is used to disable enemy Starships before they have a chance to fire back. No other class of ship carries the weapon due to its unique power…"
+        }
+      }
+    },
+    {
+      "id": "mass-driver-cannon-standard",
+      "name": "Mass-Driver Cannon, Standard",
+      "damage": "6d10x2",
+      "emplacementPoints": null,
+      "availability": "Military",
+      "cost": null,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": null
+    },
+    {
+      "id": "mass-driver-cannon-heavy",
+      "name": "Mass-Driver Cannon, Heavy",
+      "damage": "7d10x2",
+      "emplacementPoints": null,
+      "availability": "Military",
+      "cost": null,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": null
+    },
+    {
+      "id": "microtractor-pressor",
+      "name": "Microtractor-Pressor",
+      "damage": "Special",
+      "emplacementPoints": null,
+      "availability": "Licensed",
+      "cost": null,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Clone Wars Campaign Guide",
+        "details": {
+          "name": "Microtractor-Pressor",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "-",
+          "availability": "Licensed",
+          "summary": "This device functions as a Tractor Beam, except that its Grapple bonus is halved (Rounded down). On a successful Grapple, the ship can choose to push the Grappled target 10 squares away (Or 1 square in Starship…"
+        }
+      }
+    },
+    {
+      "id": "proton-grenade-launcher",
+      "name": "Proton Grenade Launcher",
+      "damage": null,
+      "emplacementPoints": null,
+      "availability": "Military",
+      "cost": null,
+      "costRule": null,
+      "rangeGroup": "missiles-torpedoes",
+      "rangeBands": {
+        "name": "Missiles or Torpedoes",
+        "characterScale": {
+          "pointBlank": "0–450 squares",
+          "short": "451–900 squares",
+          "medium": "901–2,250 squares",
+          "long": "2,251–4,500 squares"
+        },
+        "starshipScale": {
+          "pointBlank": "0–3 squares",
+          "short": "4–6 squares",
+          "medium": "7–15 squares",
+          "long": "16–30 squares"
+        }
+      },
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Clone Wars Campaign Guide",
+        "details": {
+          "name": "Proton Grenade Launcher",
+          "starship_systems_type": "Weapon Systems",
+          "availability": "Military",
+          "summary": "Proton Grenades throw out a high-energy burst of accelerated particles capable of disassembling matter at a molecular level. A Proton Grenade detonates on impact."
+        }
+      }
+    },
+    {
+      "id": "proton-grenade",
+      "name": "Proton Grenade",
+      "damage": "8d6",
+      "emplacementPoints": null,
+      "availability": "Military",
+      "cost": null,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": null
+    },
+    {
+      "id": "rail-cannon",
+      "name": "Rail Cannon",
+      "damage": "5d10x5",
+      "emplacementPoints": null,
+      "availability": "Military",
+      "cost": null,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Clone Wars Campaign Guide",
+        "details": {
+          "name": "Rail Cannon",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "5d10x5",
+          "availability": "Military",
+          "size_restriction": "Gargantuan or Larger",
+          "summary": "Rail Cannons deliver explosive warheads at super-high velocity, inflicting damage via both the payload and the kinetic energy of the impact."
+        }
+      }
+    },
+    {
+      "id": "gravity-mine-launcher",
+      "name": "Gravity Mine Launcher",
+      "damage": null,
+      "emplacementPoints": 2,
+      "availability": "Military",
+      "cost": 5000,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Legacy Era Campaign Guide",
+        "details": {
+          "name": "Gravity Mine Launcher",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "-",
+          "emplacement_points": "2",
+          "availability": "Military",
+          "cost": "5000",
+          "summary": "With the remnants of the Galactic Alliance Core Fleet hiding throughout the galaxy and Roan Fel loyalists spreading dissent throughout the galaxy, Darth Krayt's Empire needs ways to block Hyperspace routes and pull…"
+        }
+      }
+    },
+    {
+      "id": "gravity-mine-standard",
+      "name": "Gravity Mine, Standard",
+      "damage": null,
+      "emplacementPoints": null,
+      "availability": "Military",
+      "cost": 1000,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": null
+    },
+    {
+      "id": "gravity-mine-magnetic",
+      "name": "Gravity Mine, Magnetic",
+      "damage": null,
+      "emplacementPoints": null,
+      "availability": "Military",
+      "cost": 4000,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Legacy Era Campaign Guide",
+        "details": {
+          "name": "Gravity Mine, Magnetic",
+          "summary": "= The Empire has also developed a more expensive variant of the Gravity Mine that is used when trying to target a single ship or a small number of ships. These mines activate a mass shadow field and then magnetically…"
+        }
+      }
+    },
+    {
+      "id": "anti-aircraft-flak-pod",
+      "name": "Anti-Aircraft Flak Pod",
+      "damage": "5d10x5",
+      "emplacementPoints": null,
+      "availability": "Military",
+      "cost": null,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Rebellion Era Campaign Guide",
+        "details": {
+          "name": "Anti-Aircraft Flak Pod",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "5d10x5",
+          "availability": "Military",
+          "summary": "The Flak Pod uses a rapid-loading system to launch dozens of Flak Missiles in a scatter pattern. These missiles use onboard targeting systems to home in on enemy ships. Firing an Anti-Aircraft Flak Pod is an Area…"
+        }
+      }
+    },
+    {
+      "id": "chaff-gun",
+      "name": "Chaff Gun",
+      "damage": null,
+      "emplacementPoints": 1,
+      "availability": null,
+      "cost": 2000,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Galaxy at War",
+        "details": {
+          "name": "Chaff Gun",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "-",
+          "emplacement_points": "1",
+          "cost": "2000",
+          "summary": "The Arakyd Caltrop-5 Chaff Gun is a typical example of this type of weapon. A Chaff Gun shoots a canister packed with thousands of durasteel shrapnel pieces. Intermixed in this canister are dozens of tiny scramblers…"
+        }
+      }
+    },
+    {
+      "id": "defoliator-launcher",
+      "name": "Defoliator Launcher",
+      "damage": null,
+      "emplacementPoints": 2,
+      "availability": null,
+      "cost": 15000,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Galaxy at War",
+        "details": {
+          "name": "Defoliator Launcher",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "-",
+          "emplacement_points": "2",
+          "cost": "15000",
+          "summary": "A devious weapon created by the Separatists during the Clone Wars, the Defoliator weapon affects living creatures, literally burning them up. When exposed to the weapon, organic matter is converted into energy,…"
+        }
+      }
+    },
+    {
+      "id": "defoliator-shell",
+      "name": "Defoliator Shell",
+      "damage": "4d10x2**",
+      "emplacementPoints": null,
+      "availability": null,
+      "cost": 3500,
+      "costRule": null,
+      "rangeGroup": null,
+      "rangeBands": null,
+      "xmlArticle": {
+        "referenceBook": "Star Wars Saga Edition Galaxy at War",
+        "details": {
+          "name": "Defoliator Shell",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "4d10x2 (Droids and creatures in Environmental Suits or Vehicles are immune to this damage)",
+          "emplacement_points": "0",
+          "cost": "3500",
+          "summary": "Droids take no damage from a Defoliator Shell, and only creatures completely sheltered within sealed Vehicles, Environmental Suits, or energy shields can avoid the effect of the weapon. When a Defoliator Shell…"
+        }
+      }
+    }
+  ],
+  "xmlArticles": [
+    {
+      "title": "Harpoon Gun",
+      "referenceBook": "Star Wars Saga Edition Core Rulebook",
+      "systems": [
+        {
+          "name": "Harpoon Gun",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "-",
+          "summary": "A Gunner may use the Harpoon Gun to make a Grapple check against a target Walker. The Gunner must make an attack roll against the Walker; if successful, the Pilot of the Walker must make an opposed Grapple check. If…"
+        }
+      ]
+    },
+    {
+      "title": "Autoblaster",
+      "referenceBook": "Star Wars Saga Edition Starships of the Galaxy",
+      "systems": [
+        {
+          "name": "Autoblaster",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "-",
+          "emplacement_points": "0",
+          "availability": "Restricted",
+          "cost": "Base Weapon System Cost x2",
+          "summary": "Blaster Cannons can be designed with a higher cyclic firing rate so long as they have sufficient cooling systems to keep the firing elements from overheating. Only single-mounted blasters are generally made into…"
+        }
+      ]
+    },
+    {
+      "title": "Cannon Enhancements",
+      "referenceBook": "Star Wars Saga Edition Starships of the Galaxy",
+      "systems": [
+        {
+          "name": "Cannon Enhancements",
+          "starship_systems_type": "Weapon Systems",
+          "summary": "It's possible to boost the damage output of a Blaster Cannon, a Laser Cannon (but not a Turbolaser), or an Ion Cannon with a series of modifications designed to increase power draw and the cohesion of the energy…"
+        }
+      ]
+    },
+    {
+      "title": "Docking Gun",
+      "referenceBook": "Star Wars Saga Edition Starships of the Galaxy",
+      "systems": [
+        {
+          "name": "Docking Gun",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "By Weapon",
+          "emplacement_points": "1",
+          "availability": "Licensed",
+          "cost": "Base Weapon Cost +1000",
+          "summary": "Smugglers and pirates often add Character Scale weapons to fighters and freighters, in order to allow them to open fire while docked without risking blowing up an entire docking facility. Any Character Scale Ranged…"
+        }
+      ]
+    },
+    {
+      "title": "Droid Jammer",
+      "referenceBook": "Star Wars Saga Edition Starships of the Galaxy",
+      "systems": [
+        {
+          "name": "Droid Jammer",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "-",
+          "emplacement_points": "1",
+          "availability": "Licensed",
+          "cost": "8000",
+          "summary": "Toward the end of the Clone Wars, many ships were outfitted with specialized jamming equipment keyed to affect droid sensors and avionics. When the Droid Jammers are employed, attacks from the Starship gain a +2…"
+        }
+      ]
+    },
+    {
+      "title": "Ion Bomb",
+      "referenceBook": "Star Wars Saga Edition Starships of the Galaxy",
+      "systems": [
+        {
+          "name": "Ion Bomb",
+          "starship_systems_type": "Weapon Systems",
+          "summary": "Ion Bombs are primitive, fin-stabilized weapons used to knock out electronics and Droid targets on the surface of a world. Because of their primitive fin-stabilized guidance system, Ion Bombs are only usable in an…"
+        }
+      ]
+    },
+    {
+      "title": "Proton Torpedo Launcher",
+      "referenceBook": "Star Wars Saga Edition Starships of the Galaxy",
+      "systems": [
+        {
+          "name": "Proton Torpedo Launcher",
+          "starship_systems_type": "Weapon Systems",
+          "emplacement_points": "1",
+          "availability": "Military",
+          "cost": "2500",
+          "summary": "A Proton Torpedo Launcher carries a Starship's Proton Torpedo payload. A standard Proton Torpedo Launcher holds three Proton Torpedoes (see below). Additional capacity may be added, increasing the cost by 25% for…"
+        },
+        {
+          "name": "Proton Torpedoes",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "9d10x2",
+          "availability": "Military",
+          "cost": "800",
+          "summary": "Proton Torpedoes use a proton-scattering warhead that essentially causes a miniature nuclear explosion on the target's surface. Because of their small size and compact launcher (see above), they are preferred for…"
+        }
+      ]
+    },
+    {
+      "title": "Proton Torpedo",
+      "referenceBook": null,
+      "systems": [
+        {
+          "name": "Proton Torpedo",
+          "summary": "#REDIRECT Proton Torpedo Launcher __STATICREDIRECT__"
+        }
+      ]
+    },
+    {
+      "title": "Shieldbuster Torpedo Launcher",
+      "referenceBook": "Star Wars Saga Edition Starships of the Galaxy",
+      "systems": [
+        {
+          "name": "Shieldbuster Torpedo Launcher",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "-",
+          "emplacement_points": "3",
+          "availability": "Military",
+          "cost": "10000",
+          "summary": "A Shieldbuster Torpedo Launcher carries a Starship's Shieldbuster Torpedo payload. A standard Shieldbuster Torpedo Launcher holds four Shieldbuster Torpedoes (See below). Additional capacity may be added, increasing…"
+        },
+        {
+          "name": "Shieldbuster Torpedoes",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "10d10x2",
+          "emplacement_points": "0",
+          "availability": "Military",
+          "cost": "1000",
+          "summary": "These are plasma-based torpedo weapons that create bursts of Radiation specifically designed to overwhelm Starship Shields. The T-33 used by BTL-56 K-Wings is typical of weapons of this type. Against anything but a…"
+        }
+      ]
+    },
+    {
+      "title": "Shieldbuster Torpedo",
+      "referenceBook": null,
+      "systems": [
+        {
+          "name": "Shieldbuster Torpedo",
+          "summary": "#REDIRECT Shieldbuster Torpedo Launcher __STATICREDIRECT__"
+        }
+      ]
+    },
+    {
+      "title": "Space Mine Launcher",
+      "referenceBook": "Star Wars Saga Edition Starships of the Galaxy",
+      "systems": [
+        {
+          "name": "Space Mine Launcher",
+          "starship_systems_type": "Weapon Systems",
+          "summary": "*This Weapon System can only be mounted on a Vehicle of Colossal (Frigate) size or larger."
+        },
+        {
+          "name": "Space Mines",
+          "starship_systems_type": "Weapon Systems",
+          "summary": "*This Weapon System can only be mounted on a Vehicle of Colossal (Frigate) size or larger."
+        }
+      ]
+    },
+    {
+      "title": "Tractor Beam",
+      "referenceBook": null,
+      "systems": [
+        {
+          "name": "Tractor Beam",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "-",
+          "emplacement_points": "10",
+          "availability": "Licensed",
+          "cost": "10000",
+          "summary": "Massive devices that require enormous outlays of energy to operate, Tractor Beams are generally found only on Capital Ships and Space Stations. Tractor Beams are considered Nonstandard Modifications for Space…"
+        }
+      ]
+    },
+    {
+      "title": "Discord Missile Launcher",
+      "referenceBook": "Star Wars Saga Edition Threats of the Galaxy",
+      "systems": [
+        {
+          "name": "Discord Missile Launcher",
+          "starship_systems_type": "Weapon Systems",
+          "emplacement_points": "2",
+          "availability": "Restricted",
+          "cost": "4000",
+          "summary": "The Discord Missile Launcher is a weapon that can be installed on any Vehicle or Starship of Huge size or larger. It is used to fire Discord Missiles, with one Discord Missile fitting inside the launcher."
+        },
+        {
+          "name": "Discord Missiles",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "Special (See below)",
+          "availability": "Restricted",
+          "cost": "1000",
+          "summary": "left|thumb|233x233px|Buzz Droid Squad Digital Token"
+        }
+      ]
+    },
+    {
+      "title": "Discord Missile",
+      "referenceBook": null,
+      "systems": [
+        {
+          "name": "Discord Missile",
+          "summary": "#REDIRECT Discord Missile Launcher __STATICREDIRECT__"
+        }
+      ]
+    },
+    {
+      "title": "Composite Beam Cannon",
+      "referenceBook": "Star Wars Saga Edition Clone Wars Campaign Guide",
+      "systems": [
+        {
+          "name": "Composite Beam Cannon",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "8d10",
+          "availability": "Military",
+          "summary": "The Composite Beam Cannon uses a cycling beam generator to alter the energy signal of the beam, ignoring 5 points of the target's Shield Rating. Category:Starship Modifications Category:Weapon Systems"
+        }
+      ]
+    },
+    {
+      "title": "Energy Bomblet Generator",
+      "referenceBook": "Star Wars Saga Edition Clone Wars Campaign Guide",
+      "systems": [
+        {
+          "name": "Energy Bomblet Generator",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "8d10x5",
+          "summary": "{{Youmay|Energy Bomblet Generator Weapon System found in the Clone Wars Campaign Guide|the Homebrew Content Starship Accessory of the same name, the Energy Bomblet Generator}}"
+        }
+      ]
+    },
+    {
+      "title": "Heavy Ordnance Launcher",
+      "referenceBook": "Star Wars Saga Edition Clone Wars Campaign Guide",
+      "systems": [
+        {
+          "name": "Heavy Ordnance Launcher",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "5d10x5",
+          "availability": "Military",
+          "summary": "Similar to ancient repeating slugthrower cannons, chain-fed Heavy Ordnance Launchers fire high-explosive projectiles at great distances, inflicting massive amounts of damage- sufficient to destroy most Vehicles in a…"
+        }
+      ]
+    },
+    {
+      "title": "Ion Pulse Cannon",
+      "referenceBook": "Star Wars Saga Edition Clone Wars Campaign Guide",
+      "systems": [
+        {
+          "name": "Ion Pulse Cannon",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "9d10x10 (Ion, See Below)",
+          "availability": "Unique",
+          "size_restriction": "Colossal (Cruiser) or Larger",
+          "summary": "The Ion Pulse Cannon is found on Subjugator-Class Heavy Cruisers and is used to disable enemy Starships before they have a chance to fire back. No other class of ship carries the weapon due to its unique power…"
+        }
+      ]
+    },
+    {
+      "title": "Microtractor-Pressor",
+      "referenceBook": "Star Wars Saga Edition Clone Wars Campaign Guide",
+      "systems": [
+        {
+          "name": "Microtractor-Pressor",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "-",
+          "availability": "Licensed",
+          "summary": "This device functions as a Tractor Beam, except that its Grapple bonus is halved (Rounded down). On a successful Grapple, the ship can choose to push the Grappled target 10 squares away (Or 1 square in Starship…"
+        }
+      ]
+    },
+    {
+      "title": "Proton Grenade Launcher",
+      "referenceBook": "Star Wars Saga Edition Clone Wars Campaign Guide",
+      "systems": [
+        {
+          "name": "Proton Grenade Launcher",
+          "starship_systems_type": "Weapon Systems",
+          "availability": "Military",
+          "summary": "Proton Grenades throw out a high-energy burst of accelerated particles capable of disassembling matter at a molecular level. A Proton Grenade detonates on impact."
+        },
+        {
+          "name": "Proton Grenades",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "8d6",
+          "availability": "Military",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "title": "Rail Cannon",
+      "referenceBook": "Star Wars Saga Edition Clone Wars Campaign Guide",
+      "systems": [
+        {
+          "name": "Rail Cannon",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "5d10x5",
+          "availability": "Military",
+          "size_restriction": "Gargantuan or Larger",
+          "summary": "Rail Cannons deliver explosive warheads at super-high velocity, inflicting damage via both the payload and the kinetic energy of the impact."
+        }
+      ]
+    },
+    {
+      "title": "Gravity Mine Launcher",
+      "referenceBook": "Star Wars Saga Edition Legacy Era Campaign Guide",
+      "systems": [
+        {
+          "name": "Gravity Mine Launcher",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "-",
+          "emplacement_points": "2",
+          "availability": "Military",
+          "cost": "5000",
+          "summary": "With the remnants of the Galactic Alliance Core Fleet hiding throughout the galaxy and Roan Fel loyalists spreading dissent throughout the galaxy, Darth Krayt's Empire needs ways to block Hyperspace routes and pull…"
+        },
+        {
+          "name": "Gravity Mine, Magnetic",
+          "summary": "= The Empire has also developed a more expensive variant of the Gravity Mine that is used when trying to target a single ship or a small number of ships. These mines activate a mass shadow field and then magnetically…"
+        },
+        {
+          "name": "Gravity Mines",
+          "starship_systems_type": "Weapon Systems",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "title": "Anti-Aircraft Flak Pod",
+      "referenceBook": "Star Wars Saga Edition Rebellion Era Campaign Guide",
+      "systems": [
+        {
+          "name": "Anti-Aircraft Flak Pod",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "5d10x5",
+          "availability": "Military",
+          "summary": "The Flak Pod uses a rapid-loading system to launch dozens of Flak Missiles in a scatter pattern. These missiles use onboard targeting systems to home in on enemy ships. Firing an Anti-Aircraft Flak Pod is an Area…"
+        }
+      ]
+    },
+    {
+      "title": "Chaff Gun",
+      "referenceBook": "Star Wars Saga Edition Galaxy at War",
+      "systems": [
+        {
+          "name": "Chaff Gun",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "-",
+          "emplacement_points": "1",
+          "cost": "2000",
+          "summary": "The Arakyd Caltrop-5 Chaff Gun is a typical example of this type of weapon. A Chaff Gun shoots a canister packed with thousands of durasteel shrapnel pieces. Intermixed in this canister are dozens of tiny scramblers…"
+        }
+      ]
+    },
+    {
+      "title": "Defoliator Launcher",
+      "referenceBook": "Star Wars Saga Edition Galaxy at War",
+      "systems": [
+        {
+          "name": "Defoliator Launcher",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "-",
+          "emplacement_points": "2",
+          "cost": "15000",
+          "summary": "A devious weapon created by the Separatists during the Clone Wars, the Defoliator weapon affects living creatures, literally burning them up. When exposed to the weapon, organic matter is converted into energy,…"
+        },
+        {
+          "name": "Defoliator Shell",
+          "starship_systems_type": "Weapon Systems",
+          "damage": "4d10x2 (Droids and creatures in Environmental Suits or Vehicles are immune to this damage)",
+          "emplacement_points": "0",
+          "cost": "3500",
+          "summary": "Droids take no damage from a Defoliator Shell, and only creatures completely sheltered within sealed Vehicles, Environmental Suits, or energy shields can avoid the effect of the weapon. When a Defoliator Shell…"
+        }
+      ]
+    }
+  ]
+}

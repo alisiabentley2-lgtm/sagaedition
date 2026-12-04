@@ -2,6 +2,53 @@
   "format": "Saga Edition equipment catalog",
   "version": 1,
   "source": "Saga Edition weapons repository XML export",
+  "rangeCategories": {
+    "heavyWeapons": {
+      "name": "Heavy Weapons",
+      "bands": {
+        "pointBlank": { "label": "Point-Blank", "range": "0-50 squares", "penalty": 0 },
+        "short": { "label": "Short", "range": "51-100 squares", "penalty": -2 },
+        "medium": { "label": "Medium", "range": "101-250 squares", "penalty": -5 },
+        "long": { "label": "Long", "range": "251-500 squares", "penalty": -10 }
+      }
+    },
+    "pistols": {
+      "name": "Pistols",
+      "bands": {
+        "pointBlank": { "label": "Point-Blank", "range": "0-20 squares", "penalty": 0 },
+        "short": { "label": "Short", "range": "21-40 squares", "penalty": -2 },
+        "medium": { "label": "Medium", "range": "41-60 squares", "penalty": -5 },
+        "long": { "label": "Long", "range": "61-80 squares", "penalty": -10 }
+      }
+    },
+    "rifles": {
+      "name": "Rifles",
+      "bands": {
+        "pointBlank": { "label": "Point-Blank", "range": "0-30 squares", "penalty": 0 },
+        "short": { "label": "Short", "range": "31-60 squares", "penalty": -2 },
+        "medium": { "label": "Medium", "range": "61-150 squares", "penalty": -5 },
+        "long": { "label": "Long", "range": "151-300 squares", "penalty": -10 }
+      }
+    },
+    "simpleWeapons": {
+      "name": "Simple Weapons",
+      "bands": {
+        "pointBlank": { "label": "Point-Blank", "range": "0-20 squares", "penalty": 0 },
+        "short": { "label": "Short", "range": "21-40 squares", "penalty": -2 },
+        "medium": { "label": "Medium", "range": "41-60 squares", "penalty": -5 },
+        "long": { "label": "Long", "range": "61-80 squares", "penalty": -10 }
+      }
+    },
+    "thrownWeapons": {
+      "name": "Thrown Weapons",
+      "bands": {
+        "pointBlank": { "label": "Point-Blank", "range": "0-6 squares", "penalty": 0 },
+        "short": { "label": "Short", "range": "7-8 squares", "penalty": -2 },
+        "medium": { "label": "Medium", "range": "9-10 squares", "penalty": -5 },
+        "long": { "label": "Long", "range": "11-12 squares", "penalty": -10 }
+      }
+    }
+  },
   "entries": [
     {
       "type": "Weapon",
@@ -231,7 +278,7 @@
       "source": "Legacy Era Campaign Guide",
       "size": "Small",
       "cost": 1200,
-      "damage": "1d6 (Special)",
+      "damage": "1d6",
       "stunSetting": "NO",
       "weight": 2.3,
       "damageType": "Bludgeoning",
@@ -632,7 +679,7 @@
       "source": "Galaxy at War",
       "size": "Huge",
       "cost": 3000,
-      "damage": "5d6 (Fire)",
+      "damage": "5d6",
       "stunSetting": "NO",
       "rateOfFire": "S",
       "weight": 15,
@@ -2485,7 +2532,7 @@
       "source": "Saga Edition Core Rulebook",
       "size": "Tiny",
       "cost": 250,
-      "damage": "4d6 (Ion)",
+      "damage": "4d6",
       "stunSetting": "NO",
       "weight": 0.5,
       "damageType": "Energy (Ion)",
@@ -2589,7 +2636,7 @@
       "source": "Clone Wars Campaign Guide",
       "size": "Small",
       "cost": 500,
-      "damage": "3d6 (Ion)",
+      "damage": "3d6",
       "stunSetting": "NO",
       "weight": 0.5,
       "damageType": "Energy (Ion)",
@@ -3164,7 +3211,7 @@
       "size": "Special",
       "cost": null,
       "costText": "Special",
-      "damage": "+1 (Ion)",
+      "damage": "+1",
       "stunSetting": "NO",
       "weight": null,
       "weightText": "Special",
@@ -3847,7 +3894,7 @@
       "source": "Force Unleashed Campaign Guide",
       "size": "Large",
       "cost": 2000,
-      "damage": "3d8 (Special)",
+      "damage": "3d8",
       "stunSetting": "NO",
       "rateOfFire": "S",
       "weight": 6,
@@ -4048,7 +4095,7 @@
       "source": "Unknown Regions",
       "size": "Large",
       "cost": 2000,
-      "damage": "3d8 (Special)",
+      "damage": "3d8",
       "stunSetting": "NO",
       "rateOfFire": "S",
       "weight": 6,

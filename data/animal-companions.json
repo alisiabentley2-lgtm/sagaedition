@@ -1,0 +1,295 @@
+{
+  "format": "saga-animal-companions",
+  "version": 1,
+  "source": "Animal companion stat blocks from the supplied XML export.",
+  "sourceFiles": [
+    "file_Animalcompanion.xml"
+  ],
+  "categories": [
+    "Beast",
+    "Desert Beast"
+  ],
+  "sizes": [
+    "Medium",
+    "Small"
+  ],
+  "entries": [
+    {
+      "id": "strill",
+      "name": "Strill",
+      "category": "Beast",
+      "categories": [
+        "Beast"
+      ],
+      "sourceFile": "file_Animalcompanion.xml",
+      "sourceCategories": [
+        "Beasts",
+        "Nonheroic Units"
+      ],
+      "description": "",
+      "challengeLevel": 4,
+      "size": "Small",
+      "creatureType": "Beast",
+      "creatureLevel": 5,
+      "classification": "Small Beast 5",
+      "initiative": 4,
+      "senses": "Perception +13",
+      "defenses": {
+        "reflex": 14,
+        "flatFooted": 12,
+        "fortitude": 13,
+        "will": 12,
+        "hitPoints": 39,
+        "damageReduction": null,
+        "damageThreshold": 13,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "4 Squares; Glide",
+        "fightingSpace": "1 Square",
+        "reach": "1 Square",
+        "baseAttackBonus": 3,
+        "grapple": 4,
+        "attackOptions": "",
+        "speciesTraits": [
+          "Carrying Capacity",
+          "Glide"
+        ]
+      },
+      "specialAbilities": [
+        "Carrying Capacity: Strills are treated as Medium creatures when determining their Carrying Capacity.",
+        "Glide: As a Move Action, a Strill can glide, which is treated as a Jump check (+8) with the Strill being considered to have a running start. Strills gain a +10 Species bonus to Jump checks to determine the distance cleared.Category:Beasts"
+      ],
+      "abilities": {
+        "STR": 22,
+        "DEX": 14,
+        "CON": 14,
+        "INT": 2,
+        "WIS": 12,
+        "CHA": 3
+      },
+      "feats": [
+        "Improved Defenses",
+        "Skill Focus (Perception)"
+      ],
+      "skills": [
+        {
+          "name": "Perception",
+          "bonus": 13,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Bite",
+          "attackBonus": 9,
+          "damage": "1d4+8",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "cost": null
+    },
+    {
+      "id": "saber-cat",
+      "name": "Saber Cat",
+      "category": "Beast",
+      "categories": [
+        "Beast"
+      ],
+      "sourceFile": "file_Animalcompanion.xml",
+      "sourceCategories": [
+        "Nonheroic Units",
+        "Beasts"
+      ],
+      "description": "A large carnivorous species native to the Mid Rim world of Monastery, the Saber Cat is a ferocious predator. Members of the Order of the Sacred Circle are known to keep several tamed Saber Cats as pets and protectors. The creature's name refers to its razor-sharp claws and teeth, but a Saber Cat also possesses a thick horn that can be used as a weapon. Difficult to procure, Saber Cat whelps fetch a high price on the Black Market, and the unsettling appearance of Saber Cats makes them appealing both as pets and as status symbols for crime lords and nobles.",
+      "challengeLevel": 5,
+      "size": "Medium",
+      "creatureType": "Beast",
+      "creatureLevel": 6,
+      "classification": "Medium Beast 6",
+      "initiative": 7,
+      "senses": "Perception +9",
+      "defenses": {
+        "reflex": 14,
+        "flatFooted": 10,
+        "fortitude": 11,
+        "will": 11,
+        "hitPoints": 33,
+        "damageReduction": null,
+        "damageThreshold": 11,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "8 Squares; Pounce",
+        "fightingSpace": "1 Square",
+        "reach": "1 Square",
+        "baseAttackBonus": 4,
+        "grapple": 8,
+        "attackOptions": "Weapon Finesse",
+        "speciesTraits": [
+          "Pounce"
+        ]
+      },
+      "specialAbilities": [
+        "Pounce: When Long Jumping, a Saber Cat does not require a running start for jumps of 4 squares or fewer and does not double the Jump DC when doing so. If the Saber Cat successfully jumps into or adjacent to a target enemy's square, the Saber Cat can make an immediate attack against the target. If the attack is successful, the Saber Cat can attempt to Trip the target as a Free Action that does not provoke Attacks of Opportunity."
+      ],
+      "abilities": {
+        "STR": 14,
+        "DEX": 18,
+        "CON": 13,
+        "INT": 2,
+        "WIS": 12,
+        "CHA": 7
+      },
+      "feats": [
+        "Skill Training (Jump)",
+        "Skill Training (Stealth)",
+        "Weapon Finesse"
+      ],
+      "skills": [
+        {
+          "name": "Jump",
+          "bonus": 10,
+          "notes": ""
+        },
+        {
+          "name": "Perception",
+          "bonus": 9,
+          "notes": ""
+        },
+        {
+          "name": "Stealth",
+          "bonus": 12,
+          "notes": ""
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Bite",
+          "attackBonus": 8,
+          "damage": "1d6+5",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        },
+        {
+          "name": "Gore",
+          "attackBonus": 8,
+          "damage": "1d6+5",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        },
+        {
+          "name": "Claws (2)",
+          "attackBonus": 8,
+          "damage": "1d4+5",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        }
+      ],
+      "cost": null
+    },
+    {
+      "id": "raquor-daan",
+      "name": "Raquor'daan",
+      "category": "Desert Beast",
+      "categories": [
+        "Desert Beast"
+      ],
+      "sourceFile": "file_Animalcompanion.xml",
+      "sourceCategories": [
+        "Nonheroic Units",
+        "Beasts"
+      ],
+      "description": "Also known as Dark Wolves, Sriluurian Raquor'daan are nocturnal hunters. This stealthy and deadly predator uses its poison-laden claws and stinger-tipped tail to bring down prey, and its tough, leathery hide protects it from both sandstorms and its own stinger. Raquor'daan are natural enemies of the equally vicious Bandigos, so they are treated with great respect by the Weequays, whose legends include stories of the fearsome Dark Wolves. Although they are among the more dangerous creatures of Sriluur, Raquor'daan can be tamed to serve as loyal hunting companions.",
+      "challengeLevel": 3,
+      "size": "Medium",
+      "creatureType": "Desert Beast",
+      "creatureLevel": 4,
+      "classification": "Medium Desert Beast 4",
+      "initiative": 11,
+      "senses": "Darkvision, Scent, Perception +9",
+      "defenses": {
+        "reflex": 14,
+        "flatFooted": 10,
+        "fortitude": 13,
+        "will": 12,
+        "hitPoints": 30,
+        "damageReduction": null,
+        "damageThreshold": 13,
+        "otherBonuses": []
+      },
+      "offense": {
+        "speed": "10 Squares",
+        "fightingSpace": "1 Square",
+        "reach": "1 Square",
+        "baseAttackBonus": 3,
+        "grapple": 7,
+        "attackOptions": "",
+        "speciesTraits": [
+          "Darkvision",
+          "Desert",
+          "Poison",
+          "Scent"
+        ]
+      },
+      "specialAbilities": [
+        "Poison: When a Raquor'daan deals damage to a living target with its Claws or its Tail Attack, the target is also Poisoned. If the Poison succeeds on an attack roll (1d20+10) against the target's Fortitude Defense, the target moves -1 step along the Condition Track. A target moved to the last step of the Condition Track by the poison is Immobilized, but not unconscious. The Poison attacks each round until cured with a successful DC 10 Treat Injury check.",
+        "Scent: Garrals ignore Concealment and Cover when making Perception checks to Notice Targets within 10 squares, and they take no penalty from poor visibility when Tracking."
+      ],
+      "abilities": {
+        "STR": 18,
+        "DEX": 18,
+        "CON": 16,
+        "INT": 2,
+        "WIS": 15,
+        "CHA": 8
+      },
+      "feats": [
+        "Skill Training (Initiative)",
+        "Skill Training (Survival)"
+      ],
+      "skills": [
+        {
+          "name": "Initiative",
+          "bonus": 11,
+          "notes": ""
+        },
+        {
+          "name": "Perception",
+          "bonus": 9,
+          "notes": ""
+        },
+        {
+          "name": "Survival",
+          "bonus": 9,
+          "notes": "may reroll to Endure Extreme Temperatures (Extreme Heat), may keep better result"
+        }
+      ],
+      "weaponSystems": [
+        {
+          "name": "Bite",
+          "attackBonus": 7,
+          "damage": "1d6+6",
+          "crewPosition": "Melee",
+          "attackNotes": ""
+        },
+        {
+          "name": "Claws (2)",
+          "attackBonus": 7,
+          "damage": "1d4+6",
+          "crewPosition": "Melee",
+          "attackNotes": "plus Poison"
+        },
+        {
+          "name": "Tail Attack",
+          "attackBonus": 7,
+          "damage": "1d3+6",
+          "crewPosition": "Melee",
+          "attackNotes": "plus Poison"
+        }
+      ],
+      "cost": null
+    }
+  ]
+}

@@ -1,0 +1,2440 @@
+{
+  "format": "saga-droid-systems",
+  "version": 1,
+  "accessoryBudget": 1000,
+  "degreeModifiers": {
+    "1st": {
+      "INT": 2,
+      "WIS": 2,
+      "STR": -2
+    },
+    "2nd": {
+      "INT": 2,
+      "CHA": -2
+    },
+    "3rd": {
+      "WIS": 2,
+      "CHA": 2,
+      "STR": -2
+    },
+    "4th": {
+      "DEX": 2,
+      "INT": -2,
+      "CHA": -2
+    },
+    "5th": {
+      "STR": 4,
+      "INT": -4,
+      "CHA": -4
+    }
+  },
+  "sizeProfiles": {
+    "Medium": {
+      "abilityModifiers": {},
+      "reflexDefense": 0,
+      "stealth": 0,
+      "baseSpeed": 6,
+      "defaultLocomotion": "Walking",
+      "costFactor": 1
+    },
+    "Small": {
+      "abilityModifiers": {
+        "STR": -2,
+        "DEX": 2
+      },
+      "reflexDefense": 1,
+      "stealth": 5,
+      "baseSpeed": 4,
+      "defaultLocomotion": "Tracked",
+      "costFactor": 2
+    }
+  },
+  "startingSystems": [
+    {
+      "name": "Heuristic Processor",
+      "category": "Processor Systems",
+      "qty": 1,
+      "included": true,
+      "description": "Allows untrained skill use."
+    },
+    {
+      "name": "Appendage",
+      "category": "Appendages",
+      "qty": 2,
+      "included": true
+    }
+  ],
+  "appendageCostBases": {
+    "Claw": 20,
+    "Hand": 50,
+    "Instrument": 5,
+    "Probe": 2,
+    "Tool": 10
+  },
+  "entries": [
+    {
+      "name": "Droid Battle Station",
+      "category": "Additional Droid Stations",
+      "costText": "50000 per 100 Droids",
+      "costRule": {
+        "type": "unpriced"
+      },
+      "weight": "5000 kg",
+      "availability": "Military",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": false,
+      "id": "additional-droid-stations-droid-battle-station",
+      "buyable": false
+    },
+    {
+      "name": "Droid Command Station",
+      "category": "Additional Droid Stations",
+      "costText": "10000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 10000
+      },
+      "weight": "1000 kg",
+      "availability": "Licensed",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": false,
+      "id": "additional-droid-stations-droid-command-station",
+      "buyable": false
+    },
+    {
+      "name": "Droid Recharge Station",
+      "category": "Additional Droid Stations",
+      "costText": "4000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 4000
+      },
+      "weight": "5000 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": false,
+      "id": "additional-droid-stations-droid-recharge-station",
+      "buyable": false
+    },
+    {
+      "name": "Droid Socket",
+      "category": "Additional Droid Stations",
+      "costText": "10000 (usually included in cost of Vehicle)",
+      "costRule": {
+        "type": "fixed",
+        "amount": 10000
+      },
+      "weight": "1000 kg",
+      "availability": "Military",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": false,
+      "id": "additional-droid-stations-droid-socket",
+      "buyable": false
+    },
+    {
+      "name": "Claw",
+      "category": "Appendages",
+      "costText": "20 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 20
+      },
+      "weight": "(5 x Cost Factor) kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Appendages",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "appendages-claw",
+      "buyable": true
+    },
+    {
+      "name": "Climbing Claws",
+      "category": "Appendages",
+      "costText": "Appendage Cost x 2",
+      "costRule": {
+        "type": "appendageMultiplier",
+        "multiplier": 2.0
+      },
+      "weight": "-",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Appendages",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "appendages-climbing-claws",
+      "buyable": true
+    },
+    {
+      "name": "Hand",
+      "category": "Appendages",
+      "costText": "50 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 50
+      },
+      "weight": "(5 x Cost Factor) kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Appendages",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "appendages-hand",
+      "buyable": true
+    },
+    {
+      "name": "Instrument",
+      "category": "Appendages",
+      "costText": "5 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 5
+      },
+      "weight": "(1 x Cost Factor) kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Appendages",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "appendages-instrument",
+      "buyable": true
+    },
+    {
+      "name": "Magnetic Hands",
+      "category": "Appendages",
+      "costText": "Appendage Cost x 2",
+      "costRule": {
+        "type": "appendageMultiplier",
+        "multiplier": 2.0
+      },
+      "weight": "(2 x Cost Factor) kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Appendages",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "appendages-magnetic-hands",
+      "buyable": true
+    },
+    {
+      "name": "Multifunction Apparatus",
+      "category": "Appendages",
+      "costText": "80 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 80
+      },
+      "weight": "(15 x Cost Factor) kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Appendages",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "appendages-multifunction-apparatus",
+      "buyable": true
+    },
+    {
+      "name": "Probe",
+      "category": "Appendages",
+      "costText": "2 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 2
+      },
+      "weight": "(0.5 x Cost Factor) kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Appendages",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "appendages-probe",
+      "buyable": true
+    },
+    {
+      "name": "Projectile Appendage",
+      "category": "Appendages",
+      "costText": "Appendage Cost x 2",
+      "costRule": {
+        "type": "appendageMultiplier",
+        "multiplier": 2.0
+      },
+      "weight": "(2 x Cost Factor) kg",
+      "availability": "Licensed",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Appendages",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "appendages-projectile-appendage",
+      "buyable": true
+    },
+    {
+      "name": "Quick-Release Coupling",
+      "category": "Appendages",
+      "costText": "Varies",
+      "costRule": {
+        "type": "unpriced"
+      },
+      "weight": "Varies",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Appendages",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "appendages-quick-release-coupling",
+      "buyable": false
+    },
+    {
+      "name": "Remote Limb Control",
+      "category": "Appendages",
+      "costText": "Appendage Cost x 2",
+      "costRule": {
+        "type": "appendageMultiplier",
+        "multiplier": 2.0
+      },
+      "weight": "-",
+      "availability": "Restricted",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Appendages",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "appendages-remote-limb-control",
+      "buyable": true
+    },
+    {
+      "name": "Rocket Arm",
+      "category": "Appendages",
+      "costText": "Appendage Cost x 4",
+      "costRule": {
+        "type": "appendageMultiplier",
+        "multiplier": 4.0
+      },
+      "weight": "(2 x Cost Factor) kg",
+      "availability": "Illegal",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Appendages",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "appendages-rocket-arm",
+      "buyable": true
+    },
+    {
+      "name": "Stabilized Mount",
+      "category": "Appendages",
+      "costText": "Appendage Cost x 5",
+      "costRule": {
+        "type": "appendageMultiplier",
+        "multiplier": 5.0
+      },
+      "weight": "(Normal Weight x 5) kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Appendages",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "appendages-stabilized-mount",
+      "buyable": true
+    },
+    {
+      "name": "Telescopic Appendage",
+      "category": "Appendages",
+      "costText": "Appendage Cost x 2",
+      "costRule": {
+        "type": "appendageMultiplier",
+        "multiplier": 2.0
+      },
+      "weight": "(Normal Weight x 2) kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Appendages",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "appendages-telescopic-appendage",
+      "buyable": true
+    },
+    {
+      "name": "Tool",
+      "category": "Appendages",
+      "costText": "10 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 10
+      },
+      "weight": "(2 x Cost Factor) kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Appendages",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "appendages-tool",
+      "buyable": true
+    },
+    {
+      "name": "Communications Countermeasures",
+      "category": "Communications Systems",
+      "costText": "1000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 1000
+      },
+      "weight": "3 kg",
+      "availability": "Restricted",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "communications-systems-communications-countermeasures",
+      "buyable": true
+    },
+    {
+      "name": "Communications Jammer",
+      "category": "Communications Systems",
+      "costText": "5000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 5000
+      },
+      "weight": "5 kg",
+      "availability": "Military",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "communications-systems-communications-jammer",
+      "buyable": true
+    },
+    {
+      "name": "Droid Caller",
+      "category": "Communications Systems",
+      "costText": "10",
+      "costRule": {
+        "type": "fixed",
+        "amount": 10
+      },
+      "weight": "0.2 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "communications-systems-droid-caller",
+      "buyable": true
+    },
+    {
+      "name": "Internal Comlink",
+      "category": "Communications Systems",
+      "costText": "250",
+      "costRule": {
+        "type": "fixed",
+        "amount": 250
+      },
+      "weight": "0.1 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "communications-systems-internal-comlink",
+      "buyable": true
+    },
+    {
+      "name": "Remote Receiver Jammer",
+      "category": "Communications Systems",
+      "costText": "2000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 2000
+      },
+      "weight": "2 kg",
+      "availability": "Military",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "communications-systems-remote-receiver-jammer",
+      "buyable": true
+    },
+    {
+      "name": "Remote Receiver Signal Booster",
+      "category": "Communications Systems",
+      "costText": "500",
+      "costRule": {
+        "type": "fixed",
+        "amount": 500
+      },
+      "weight": "2 kg",
+      "availability": "Licensed",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "communications-systems-remote-receiver-signal-booster",
+      "buyable": true
+    },
+    {
+      "name": "Vocabulator",
+      "category": "Communications Systems",
+      "costText": "50",
+      "costRule": {
+        "type": "fixed",
+        "amount": 50
+      },
+      "weight": "0.5 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "communications-systems-vocabulator",
+      "buyable": true
+    },
+    {
+      "name": "Duravlex Shell",
+      "category": "Droid Armor",
+      "costText": "1000 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 1000
+      },
+      "weight": "(10 x Cost Factor) Kilograms",
+      "availability": "Licensed",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {},
+      "sourcePage": "Duravlex Shell",
+      "sourceFile": "Droid processors.xml",
+      "portable": true,
+      "id": "droid-armor-duravlex-shell",
+      "buyable": true
+    },
+    {
+      "name": "Laminanium Plating",
+      "category": "Droid Armor",
+      "costText": "3000 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 3000
+      },
+      "weight": "(15 x Cost Factor) Kilograms",
+      "availability": "Military",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {},
+      "sourcePage": "Laminanium Plating",
+      "sourceFile": "Droid processors.xml",
+      "portable": true,
+      "id": "droid-armor-laminanium-plating",
+      "buyable": true
+    },
+    {
+      "name": "Crystadurium Plating",
+      "category": "Droid Heavy Armor",
+      "costText": "50000 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 50000
+      },
+      "weight": "(30 x Cost Factor) kg",
+      "availability": "Military, Rare",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "armorBonus": "+10",
+      "maxDexBonus": "+2",
+      "id": "droid-heavy-armor-crystadurium-plating",
+      "buyable": true
+    },
+    {
+      "name": "Duranium Battle Armor",
+      "category": "Droid Heavy Armor",
+      "costText": "10000 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 10000
+      },
+      "weight": "(10 x Cost Factor) kg",
+      "availability": "Military",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "armorBonus": "+10",
+      "maxDexBonus": "+2",
+      "id": "droid-heavy-armor-duranium-battle-armor",
+      "buyable": true
+    },
+    {
+      "name": "Laminanium Heavy Plating",
+      "category": "Droid Heavy Armor",
+      "costText": "20000 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 20000
+      },
+      "weight": "(15 x Cost Factor) kg",
+      "availability": "Military, Rare",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "armorBonus": "+12",
+      "maxDexBonus": "+2",
+      "id": "droid-heavy-armor-laminanium-heavy-plating",
+      "buyable": true
+    },
+    {
+      "name": "Mandalorian Steel Shell",
+      "category": "Droid Heavy Armor",
+      "costText": "8100 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 8100
+      },
+      "weight": "(9 x Cost Factor) kg",
+      "availability": "Military, Rare",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "armorBonus": "+9",
+      "maxDexBonus": "+3",
+      "id": "droid-heavy-armor-mandalorian-steel-shell",
+      "buyable": true
+    },
+    {
+      "name": "Neutronium Plating",
+      "category": "Droid Heavy Armor",
+      "costText": "12100 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 12100
+      },
+      "weight": "(20 x Cost Factor) kg",
+      "availability": "Military",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "armorBonus": "+11",
+      "maxDexBonus": "+1",
+      "id": "droid-heavy-armor-neutronium-plating",
+      "buyable": true
+    },
+    {
+      "name": "Durasteel Plating",
+      "category": "Droid Light Armor",
+      "costText": "3600 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 3600
+      },
+      "weight": "(12 x Cost Factor) kg",
+      "availability": "Licensed",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "armorBonus": "+6",
+      "maxDexBonus": "+3",
+      "id": "droid-light-armor-durasteel-plating",
+      "buyable": true
+    },
+    {
+      "name": "Durasteel Shell",
+      "category": "Droid Light Armor",
+      "costText": "1600 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 1600
+      },
+      "weight": "(8 x Cost Factor) kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "armorBonus": "+4",
+      "maxDexBonus": "+4",
+      "id": "droid-light-armor-durasteel-shell",
+      "buyable": true
+    },
+    {
+      "name": "Plasteel Shell",
+      "category": "Droid Light Armor",
+      "costText": "400 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 400
+      },
+      "weight": "(2 x Cost Factor) kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "armorBonus": "+2",
+      "maxDexBonus": "+5",
+      "id": "droid-light-armor-plasteel-shell",
+      "buyable": true
+    },
+    {
+      "name": "Quadanium Plating",
+      "category": "Droid Light Armor",
+      "costText": "2500 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 2500
+      },
+      "weight": "(10 x Cost Factor) kg",
+      "availability": "Licensed",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "armorBonus": "+5",
+      "maxDexBonus": "+3",
+      "id": "droid-light-armor-quadanium-plating",
+      "buyable": true
+    },
+    {
+      "name": "Quadanium Shell",
+      "category": "Droid Light Armor",
+      "costText": "900 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 900
+      },
+      "weight": "(3 x Cost Factor) kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "armorBonus": "+3",
+      "maxDexBonus": "+4",
+      "id": "droid-light-armor-quadanium-shell",
+      "buyable": true
+    },
+    {
+      "name": "Duranium Plating",
+      "category": "Droid Medium Armor",
+      "costText": "6400 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 6400
+      },
+      "weight": "(16 x Cost Factor) kg",
+      "availability": "Restricted",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "armorBonus": "+8",
+      "maxDexBonus": "+2",
+      "id": "droid-medium-armor-duranium-plating",
+      "buyable": true
+    },
+    {
+      "name": "Durasteel Battle Armor",
+      "category": "Droid Medium Armor",
+      "costText": "9600 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 9600
+      },
+      "weight": "(8 x Cost Factor) kg",
+      "availability": "Restricted",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "armorBonus": "+8",
+      "maxDexBonus": "+3",
+      "id": "droid-medium-armor-durasteel-battle-armor",
+      "buyable": true
+    },
+    {
+      "name": "Quadanium Battle Armor",
+      "category": "Droid Medium Armor",
+      "costText": "4900 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 4900
+      },
+      "weight": "(7 x Cost Factor) kg",
+      "availability": "Restricted",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "armorBonus": "+7",
+      "maxDexBonus": "+3",
+      "id": "droid-medium-armor-quadanium-battle-armor",
+      "buyable": true
+    },
+    {
+      "name": "Hardened Systems x2",
+      "category": "Hardened Systems",
+      "costText": "1000 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 1000
+      },
+      "weight": "(100 x Cost Factor) kg",
+      "availability": "Military",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "hardened-systems-hardened-systems-x2",
+      "buyable": true
+    },
+    {
+      "name": "Hardened Systems x3",
+      "category": "Hardened Systems",
+      "costText": "2500 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 2500
+      },
+      "weight": "(250 x Cost Factor) kg",
+      "availability": "Military",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "hardened-systems-hardened-systems-x3",
+      "buyable": true
+    },
+    {
+      "name": "Hardened Systems x4",
+      "category": "Hardened Systems",
+      "costText": "4000 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 4000
+      },
+      "weight": "(400 x Cost Factor) kg",
+      "availability": "Military",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "hardened-systems-hardened-systems-x4",
+      "buyable": true
+    },
+    {
+      "name": "Hardened Systems x5",
+      "category": "Hardened Systems",
+      "costText": "6250 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 6250
+      },
+      "weight": "(650 x Cost Factor) kg",
+      "availability": "Military",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "hardened-systems-hardened-systems-x5",
+      "buyable": true
+    },
+    {
+      "name": "Burrower Drive",
+      "category": "Locomotion Systems",
+      "costText": "200 x Cost Factor x (Speed squared)",
+      "costRule": {
+        "type": "speedFactor",
+        "base": 200,
+        "speedBySize": {}
+      },
+      "weight": "(50 x Cost Factor) Kilograms",
+      "availability": "Restricted",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {},
+      "sourcePage": "Burrower Drive",
+      "sourceFile": "Droid locomotion.xml",
+      "portable": true,
+      "id": "locomotion-systems-burrower-drive",
+      "buyable": true
+    },
+    {
+      "name": "Extra Legs",
+      "category": "Locomotion Systems",
+      "costText": "Locomotion System Cost x 2",
+      "costRule": {
+        "type": "locomotionMultiplier",
+        "multiplier": 2.0
+      },
+      "weight": "",
+      "availability": "",
+      "requires": "Walking Locomotion System",
+      "requiresAny": [
+        "Walking"
+      ],
+      "baseSpeedBySize": {},
+      "sourcePage": "Extra Legs",
+      "sourceFile": "Droid locomotion.xml",
+      "portable": true,
+      "id": "locomotion-systems-extra-legs",
+      "buyable": true
+    },
+    {
+      "name": "Flying",
+      "category": "Locomotion Systems",
+      "costText": "200 x Cost Factor x (Base Speed Squared)",
+      "costRule": {
+        "type": "speedFactor",
+        "base": 200,
+        "speedBySize": {
+          "Small": 9,
+          "Medium": 12
+        }
+      },
+      "weight": "",
+      "availability": "",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {
+        "Small": 9,
+        "Medium": 12
+      },
+      "sourcePage": "Flying",
+      "sourceFile": "Droid locomotion.xml",
+      "portable": true,
+      "id": "locomotion-systems-flying",
+      "buyable": true
+    },
+    {
+      "name": "Gyroscopic Stabilizers",
+      "category": "Locomotion Systems",
+      "costText": "2 x Cost Factor x (Speed Squared)",
+      "costRule": {
+        "type": "speedFactor",
+        "base": 2,
+        "speedBySize": {}
+      },
+      "weight": "(4 x Cost Factor) Kilograms",
+      "availability": "",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {},
+      "sourcePage": "Gyroscopic Stabilizers",
+      "sourceFile": "Droid locomotion.xml",
+      "portable": true,
+      "id": "locomotion-systems-gyroscopic-stabilizers",
+      "buyable": true
+    },
+    {
+      "name": "Hovering",
+      "category": "Locomotion Systems",
+      "costText": "100 x Cost Factor x (Base Speed Squared)",
+      "costRule": {
+        "type": "speedFactor",
+        "base": 100,
+        "speedBySize": {
+          "Small": 6,
+          "Medium": 6
+        }
+      },
+      "weight": "",
+      "availability": "",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {},
+      "sourcePage": "Hovering",
+      "sourceFile": "Droid locomotion.xml",
+      "portable": true,
+      "id": "locomotion-systems-hovering",
+      "buyable": true
+    },
+    {
+      "name": "Jump Servos",
+      "category": "Locomotion Systems",
+      "costText": "Locomotion System Cost x 2",
+      "costRule": {
+        "type": "locomotionMultiplier",
+        "multiplier": 2.0
+      },
+      "weight": "",
+      "availability": "",
+      "requires": "Walking Locomotion System",
+      "requiresAny": [
+        "Walking"
+      ],
+      "baseSpeedBySize": {},
+      "sourcePage": "Jump Servos",
+      "sourceFile": "Droid locomotion.xml",
+      "portable": true,
+      "id": "locomotion-systems-jump-servos",
+      "buyable": true
+    },
+    {
+      "name": "Magnetic Feet",
+      "category": "Locomotion Systems",
+      "costText": "Locomotion System Cost x 2",
+      "costRule": {
+        "type": "locomotionMultiplier",
+        "multiplier": 2.0
+      },
+      "weight": "",
+      "availability": "",
+      "requires": "Walking, Wheeled, or Tracked Locomotion System",
+      "requiresAny": [
+        "Walking",
+        "Wheeled",
+        "Tracked"
+      ],
+      "baseSpeedBySize": {},
+      "sourcePage": "Magnetic Feet",
+      "sourceFile": "Droid locomotion.xml",
+      "portable": true,
+      "id": "locomotion-systems-magnetic-feet",
+      "buyable": true
+    },
+    {
+      "name": "Stationary",
+      "category": "Locomotion Systems",
+      "costText": "",
+      "costRule": {
+        "type": "unpriced"
+      },
+      "weight": "",
+      "availability": "",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {},
+      "sourcePage": "Stationary",
+      "sourceFile": "Droid locomotion.xml",
+      "portable": true,
+      "id": "locomotion-systems-stationary",
+      "buyable": false
+    },
+    {
+      "name": "Tracked",
+      "category": "Locomotion Systems",
+      "costText": "20 x Cost Factor x (Base Speed Squared)",
+      "costRule": {
+        "type": "speedFactor",
+        "base": 20,
+        "speedBySize": {
+          "Small": 4,
+          "Medium": 6
+        }
+      },
+      "weight": "",
+      "availability": "",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {
+        "Small": 4,
+        "Medium": 6
+      },
+      "sourcePage": "Tracked",
+      "sourceFile": "Droid locomotion.xml",
+      "portable": true,
+      "id": "locomotion-systems-tracked",
+      "buyable": true
+    },
+    {
+      "name": "Underwater Drive",
+      "category": "Locomotion Systems",
+      "costText": "20 x Cost Factor x (Speed Squared)",
+      "costRule": {
+        "type": "speedFactor",
+        "base": 20,
+        "speedBySize": {}
+      },
+      "weight": "(10 x Cost Factor) Kilograms",
+      "availability": "Licensed",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {},
+      "sourcePage": "Underwater Drive",
+      "sourceFile": "Droid locomotion.xml",
+      "portable": true,
+      "id": "locomotion-systems-underwater-drive",
+      "buyable": true
+    },
+    {
+      "name": "Walking",
+      "category": "Locomotion Systems",
+      "costText": "10 x Cost Factor x (Base Speed Squared)",
+      "costRule": {
+        "type": "speedFactor",
+        "base": 10,
+        "speedBySize": {
+          "Small": 4,
+          "Medium": 6
+        }
+      },
+      "weight": "",
+      "availability": "",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {
+        "Small": 4,
+        "Medium": 6
+      },
+      "sourcePage": "Walking",
+      "sourceFile": "Droid locomotion.xml",
+      "portable": true,
+      "id": "locomotion-systems-walking",
+      "buyable": true
+    },
+    {
+      "name": "Wheeled",
+      "category": "Locomotion Systems",
+      "costText": "5 x Cost Factor x (Base Speed Squared)",
+      "costRule": {
+        "type": "speedFactor",
+        "base": 5,
+        "speedBySize": {
+          "Small": 6,
+          "Medium": 8
+        }
+      },
+      "weight": "",
+      "availability": "",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {
+        "Small": 6,
+        "Medium": 8
+      },
+      "sourcePage": "Wheeled",
+      "sourceFile": "Droid locomotion.xml",
+      "portable": true,
+      "id": "locomotion-systems-wheeled",
+      "buyable": true
+    },
+    {
+      "name": "Antitheft Comlink Locator",
+      "category": "Miscellaneous Systems",
+      "costText": "100",
+      "costRule": {
+        "type": "fixed",
+        "amount": 100
+      },
+      "weight": "0.5 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-antitheft-comlink-locator",
+      "buyable": true
+    },
+    {
+      "name": "Audio Enhancers",
+      "category": "Miscellaneous Systems",
+      "costText": "2000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 2000
+      },
+      "weight": "1 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-audio-enhancers",
+      "buyable": true
+    },
+    {
+      "name": "Audio-Radial Stunner",
+      "category": "Miscellaneous Systems",
+      "costText": "5000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 5000
+      },
+      "weight": "3 kg",
+      "availability": "Restricted",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-audio-radial-stunner",
+      "buyable": true
+    },
+    {
+      "name": "Automap",
+      "category": "Miscellaneous Systems",
+      "costText": "1000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 1000
+      },
+      "weight": "2 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-automap",
+      "buyable": true
+    },
+    {
+      "name": "Blaster Recharge Interface",
+      "category": "Miscellaneous Systems",
+      "costText": "300",
+      "costRule": {
+        "type": "fixed",
+        "amount": 300
+      },
+      "weight": "1 kg",
+      "availability": "Licensed",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-blaster-recharge-interface",
+      "buyable": true
+    },
+    {
+      "name": "Collapsible Construction",
+      "category": "Miscellaneous Systems",
+      "costText": "2000 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 2000
+      },
+      "weight": "(10 x Cost Factor) kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-collapsible-construction",
+      "buyable": true
+    },
+    {
+      "name": "Compartment Space (Per Kilogram)",
+      "category": "Miscellaneous Systems",
+      "costText": "50",
+      "costRule": {
+        "type": "fixed",
+        "amount": 50
+      },
+      "weight": "-",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-compartment-space-per-kilogram",
+      "buyable": true
+    },
+    {
+      "name": "Concealed Item",
+      "category": "Miscellaneous Systems",
+      "costText": "Special",
+      "costRule": {
+        "type": "unpriced"
+      },
+      "weight": "Appendage + Weapon",
+      "availability": "Restricted",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-concealed-item",
+      "buyable": false
+    },
+    {
+      "name": "Courier Compartments",
+      "category": "Miscellaneous Systems",
+      "costText": "200",
+      "costRule": {
+        "type": "fixed",
+        "amount": 200
+      },
+      "weight": "(2 x Cost Factor) kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-courier-compartments",
+      "buyable": true
+    },
+    {
+      "name": "Credit Reader",
+      "category": "Miscellaneous Systems",
+      "costText": "50",
+      "costRule": {
+        "type": "fixed",
+        "amount": 50
+      },
+      "weight": "1 kg",
+      "availability": "Licensed",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-credit-reader",
+      "buyable": true
+    },
+    {
+      "name": "Diagnostics Package",
+      "category": "Miscellaneous Systems",
+      "costText": "250",
+      "costRule": {
+        "type": "fixed",
+        "amount": 250
+      },
+      "weight": "4 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-diagnostics-package",
+      "buyable": true
+    },
+    {
+      "name": "Droid Oil Bath",
+      "category": "Miscellaneous Systems",
+      "costText": "500",
+      "costRule": {
+        "type": "fixed",
+        "amount": 500
+      },
+      "weight": "(600 x Cost Factor) kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-droid-oil-bath",
+      "buyable": true
+    },
+    {
+      "name": "Electric Defense Grid",
+      "category": "Miscellaneous Systems",
+      "costText": "3000 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 3000
+      },
+      "weight": "(100 x Cost Factor) kg",
+      "availability": "Restricted",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-electric-defense-grid",
+      "buyable": true
+    },
+    {
+      "name": "Emergency Oxygen Supply",
+      "category": "Miscellaneous Systems",
+      "costText": "200",
+      "costRule": {
+        "type": "fixed",
+        "amount": 200
+      },
+      "weight": "20 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-emergency-oxygen-supply",
+      "buyable": true
+    },
+    {
+      "name": "Hidden Holster",
+      "category": "Miscellaneous Systems",
+      "costText": "500 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 500
+      },
+      "weight": "(2 x Cost Factor) kg",
+      "availability": "Licensed",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-hidden-holster",
+      "buyable": true
+    },
+    {
+      "name": "High-Speed Cutting Torch and Welder",
+      "category": "Miscellaneous Systems",
+      "costText": "2500",
+      "costRule": {
+        "type": "fixed",
+        "amount": 2500
+      },
+      "weight": "500 kg",
+      "availability": "Licensed",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-high-speed-cutting-torch-and-welder",
+      "buyable": true
+    },
+    {
+      "name": "Holographic Game System",
+      "category": "Miscellaneous Systems",
+      "costText": "300",
+      "costRule": {
+        "type": "fixed",
+        "amount": 300
+      },
+      "weight": "3 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-holographic-game-system",
+      "buyable": true
+    },
+    {
+      "name": "Holographic Image Disguiser",
+      "category": "Miscellaneous Systems",
+      "costText": "20000 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 20000
+      },
+      "weight": "(20 x Cost Factor) kg",
+      "availability": "Restricted",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-holographic-image-disguiser",
+      "buyable": true
+    },
+    {
+      "name": "ID Dodge",
+      "category": "Miscellaneous Systems",
+      "costText": "5000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 5000
+      },
+      "weight": "1 kg",
+      "availability": "Illegal",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-id-dodge",
+      "buyable": true
+    },
+    {
+      "name": "Improved Coordination Circuitry",
+      "category": "Miscellaneous Systems",
+      "costText": "1000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 1000
+      },
+      "weight": "1 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-improved-coordination-circuitry",
+      "buyable": true
+    },
+    {
+      "name": "Interference Generator",
+      "category": "Miscellaneous Systems",
+      "costText": "2500",
+      "costRule": {
+        "type": "fixed",
+        "amount": 2500
+      },
+      "weight": "1 kg",
+      "availability": "Restricted",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-interference-generator",
+      "buyable": true
+    },
+    {
+      "name": "Internal Defenses",
+      "category": "Miscellaneous Systems",
+      "costText": "10 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 10
+      },
+      "weight": "(1 x Cost Factor) kg",
+      "availability": "Licensed",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-internal-defenses",
+      "buyable": true
+    },
+    {
+      "name": "Internal Grapple Gun",
+      "category": "Miscellaneous Systems",
+      "costText": "100 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 100
+      },
+      "weight": "(2 x Cost Factor) kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-internal-grapple-gun",
+      "buyable": true
+    },
+    {
+      "name": "Locked Access",
+      "category": "Miscellaneous Systems",
+      "costText": "50",
+      "costRule": {
+        "type": "fixed",
+        "amount": 50
+      },
+      "weight": "-",
+      "availability": "Licensed",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-locked-access",
+      "buyable": true
+    },
+    {
+      "name": "Mesh Tape Dispenser",
+      "category": "Miscellaneous Systems",
+      "costText": "10 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 10
+      },
+      "weight": "5 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-mesh-tape-dispenser",
+      "buyable": true
+    },
+    {
+      "name": "Micro Shield",
+      "category": "Miscellaneous Systems",
+      "costText": "600 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 600
+      },
+      "weight": "(10 x Cost Factor) kg",
+      "availability": "Licensed",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-micro-shield",
+      "buyable": true
+    },
+    {
+      "name": "Miniaturized Self-Destruct System",
+      "category": "Miscellaneous Systems",
+      "costText": "Maximum Damage x 100",
+      "costRule": {
+        "type": "unpriced"
+      },
+      "weight": "(Maximum Damage x 0.1) kg",
+      "availability": "Restricted",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-miniaturized-self-destruct-system",
+      "buyable": false
+    },
+    {
+      "name": "Multispectrum Searchlight",
+      "category": "Miscellaneous Systems",
+      "costText": "100",
+      "costRule": {
+        "type": "fixed",
+        "amount": 100
+      },
+      "weight": "2 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-multispectrum-searchlight",
+      "buyable": true
+    },
+    {
+      "name": "Radiant Heat Element",
+      "category": "Miscellaneous Systems",
+      "costText": "200",
+      "costRule": {
+        "type": "fixed",
+        "amount": 200
+      },
+      "weight": "(20 x Cost Factor) kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-radiant-heat-element",
+      "buyable": true
+    },
+    {
+      "name": "Remote Viewer",
+      "category": "Miscellaneous Systems",
+      "costText": "1000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 1000
+      },
+      "weight": "20 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-remote-viewer",
+      "buyable": true
+    },
+    {
+      "name": "Rental Restraining Bolt",
+      "category": "Miscellaneous Systems",
+      "costText": "10",
+      "costRule": {
+        "type": "fixed",
+        "amount": 10
+      },
+      "weight": "0.5 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-rental-restraining-bolt",
+      "buyable": true
+    },
+    {
+      "name": "Repulsorcam",
+      "category": "Miscellaneous Systems",
+      "costText": "1000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 1000
+      },
+      "weight": "20 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-repulsorcam",
+      "buyable": true
+    },
+    {
+      "name": "Scomp Link",
+      "category": "Miscellaneous Systems",
+      "costText": "100",
+      "costRule": {
+        "type": "fixed",
+        "amount": 100
+      },
+      "weight": "1 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-scomp-link",
+      "buyable": true
+    },
+    {
+      "name": "Secondary Battery",
+      "category": "Miscellaneous Systems",
+      "costText": "400",
+      "costRule": {
+        "type": "fixed",
+        "amount": 400
+      },
+      "weight": "4 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-secondary-battery",
+      "buyable": true
+    },
+    {
+      "name": "Self-Destruct System",
+      "category": "Miscellaneous Systems",
+      "costText": "Maximum Damage x 20",
+      "costRule": {
+        "type": "unpriced"
+      },
+      "weight": "(Maximum Damage x 0.1) kg",
+      "availability": "Restricted",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-self-destruct-system",
+      "buyable": false
+    },
+    {
+      "name": "Silence-Bubble Generator",
+      "category": "Miscellaneous Systems",
+      "costText": "3500",
+      "costRule": {
+        "type": "fixed",
+        "amount": 3500
+      },
+      "weight": "(20 x Cost Factor) kg",
+      "availability": "Licensed",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-silence-bubble-generator",
+      "buyable": true
+    },
+    {
+      "name": "Space-Beacon Launcher",
+      "category": "Miscellaneous Systems",
+      "costText": "5000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 5000
+      },
+      "weight": "10 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-space-beacon-launcher",
+      "buyable": true
+    },
+    {
+      "name": "Spring-Loaded Mechanism",
+      "category": "Miscellaneous Systems",
+      "costText": "150",
+      "costRule": {
+        "type": "fixed",
+        "amount": 150
+      },
+      "weight": "3 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-spring-loaded-mechanism",
+      "buyable": true
+    },
+    {
+      "name": "Survival Kit",
+      "category": "Miscellaneous Systems",
+      "costText": "100",
+      "costRule": {
+        "type": "fixed",
+        "amount": 100
+      },
+      "weight": "1 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-survival-kit",
+      "buyable": true
+    },
+    {
+      "name": "Taser",
+      "category": "Miscellaneous Systems",
+      "costText": "250",
+      "costRule": {
+        "type": "fixed",
+        "amount": 250
+      },
+      "weight": "2 kg",
+      "availability": "Licensed",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-taser",
+      "buyable": true
+    },
+    {
+      "name": "Video Screen",
+      "category": "Miscellaneous Systems",
+      "costText": "1 x mm2",
+      "costRule": {
+        "type": "unpriced"
+      },
+      "weight": "1 + (0.1 x mm2) kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-video-screen",
+      "buyable": false
+    },
+    {
+      "name": "Voice-Print Command Lock",
+      "category": "Miscellaneous Systems",
+      "costText": "400",
+      "costRule": {
+        "type": "fixed",
+        "amount": 400
+      },
+      "weight": "1 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "miscellaneous-systems-voice-print-command-lock",
+      "buyable": true
+    },
+    {
+      "name": "Backup Processor",
+      "category": "Processor Systems",
+      "costText": "100",
+      "costRule": {
+        "type": "fixed",
+        "amount": 100
+      },
+      "weight": "",
+      "availability": "",
+      "requires": "Remote Processor",
+      "requiresAny": [
+        "Remote Processor"
+      ],
+      "baseSpeedBySize": {},
+      "sourcePage": "Backup Processor",
+      "sourceFile": "Droid processors.xml",
+      "portable": true,
+      "id": "processor-systems-backup-processor",
+      "buyable": true
+    },
+    {
+      "name": "Basic Processor",
+      "category": "Processor Systems",
+      "costText": "0",
+      "costRule": {
+        "type": "fixed",
+        "amount": 0
+      },
+      "weight": "5 Kilograms",
+      "availability": "",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {},
+      "sourcePage": "Basic Processor",
+      "sourceFile": "Droid processors.xml",
+      "portable": true,
+      "id": "processor-systems-basic-processor",
+      "buyable": true
+    },
+    {
+      "name": "Droid Remote Control",
+      "category": "Processor Systems",
+      "costText": "500",
+      "costRule": {
+        "type": "fixed",
+        "amount": 500
+      },
+      "weight": "0.5 Kilograms",
+      "availability": "",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {},
+      "sourcePage": "Droid Remote Control",
+      "sourceFile": "Droid processors.xml",
+      "portable": true,
+      "id": "processor-systems-droid-remote-control",
+      "buyable": true
+    },
+    {
+      "name": "Heuristic Processor",
+      "category": "Processor Systems",
+      "costText": "2000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 2000
+      },
+      "weight": "5 Kilograms",
+      "availability": "",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {},
+      "sourcePage": "Heuristic Processor",
+      "sourceFile": "Droid processors.xml",
+      "portable": true,
+      "id": "processor-systems-heuristic-processor",
+      "buyable": true
+    },
+    {
+      "name": "Hidden Core",
+      "category": "Processor Systems",
+      "costText": "200",
+      "costRule": {
+        "type": "fixed",
+        "amount": 200
+      },
+      "weight": "1 Kilogram (when using a secondary data store) or - (when concealed in the Droid's main Processor)",
+      "availability": "Restricted",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {},
+      "sourcePage": "Hidden Core",
+      "sourceFile": "Droid processors.xml",
+      "portable": true,
+      "id": "processor-systems-hidden-core",
+      "buyable": true
+    },
+    {
+      "name": "Personality Downloader",
+      "category": "Processor Systems",
+      "costText": "5000+ (see below)",
+      "costRule": {
+        "type": "minimum",
+        "amount": 5000
+      },
+      "weight": "2 Kilograms+ (see below)",
+      "availability": "Illegal",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {},
+      "sourcePage": "Personality Downloader",
+      "sourceFile": "Droid processors.xml",
+      "portable": true,
+      "id": "processor-systems-personality-downloader",
+      "buyable": true
+    },
+    {
+      "name": "Remote Receiver",
+      "category": "Processor Systems",
+      "costText": "-500",
+      "costRule": {
+        "type": "fixed",
+        "amount": -500
+      },
+      "weight": "1 Kilogram",
+      "availability": "",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {},
+      "sourcePage": "Remote Receiver",
+      "sourceFile": "Droid processors.xml",
+      "portable": true,
+      "id": "processor-systems-remote-receiver",
+      "buyable": false
+    },
+    {
+      "name": "Remote Starship Starter",
+      "category": "Processor Systems",
+      "costText": "50",
+      "costRule": {
+        "type": "fixed",
+        "amount": 50
+      },
+      "weight": "2 Kilograms",
+      "availability": "",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {},
+      "sourcePage": "Remote Starship Starter",
+      "sourceFile": "Droid processors.xml",
+      "portable": true,
+      "id": "processor-systems-remote-starship-starter",
+      "buyable": true
+    },
+    {
+      "name": "Restraining Bolt",
+      "category": "Processor Systems",
+      "costText": "5",
+      "costRule": {
+        "type": "fixed",
+        "amount": 5
+      },
+      "weight": "",
+      "availability": "",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {},
+      "sourcePage": "Restraining Bolt",
+      "sourceFile": "Droid processors.xml",
+      "portable": true,
+      "id": "processor-systems-restraining-bolt",
+      "buyable": true
+    },
+    {
+      "name": "Specialized Subprocessor",
+      "category": "Processor Systems",
+      "costText": "1000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 1000
+      },
+      "weight": "2 Kilograms",
+      "availability": "",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {},
+      "sourcePage": "Specialized Subprocessor",
+      "sourceFile": "Droid processors.xml",
+      "portable": true,
+      "id": "processor-systems-specialized-subprocessor",
+      "buyable": true
+    },
+    {
+      "name": "Synchronized Fire Circuits",
+      "category": "Processor Systems",
+      "costText": "150",
+      "costRule": {
+        "type": "fixed",
+        "amount": 150
+      },
+      "weight": "1 Kilogram",
+      "availability": "Military",
+      "requires": "Remote Processor",
+      "requiresAny": [
+        "Remote Processor"
+      ],
+      "baseSpeedBySize": {},
+      "sourcePage": "Synchronized Fire Circuits",
+      "sourceFile": "Droid processors.xml",
+      "portable": true,
+      "id": "processor-systems-synchronized-fire-circuits",
+      "buyable": true
+    },
+    {
+      "name": "Tactician Battle Computer",
+      "category": "Processor Systems",
+      "costText": "5000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 5000
+      },
+      "weight": "10 Kilograms",
+      "availability": "",
+      "requires": "",
+      "requiresAny": [],
+      "baseSpeedBySize": {},
+      "sourcePage": "Tactician Battle Computer",
+      "sourceFile": "Droid processors.xml",
+      "portable": true,
+      "id": "processor-systems-tactician-battle-computer",
+      "buyable": true
+    },
+    {
+      "name": "Darkvision",
+      "category": "Sensor Systems",
+      "costText": "150",
+      "costRule": {
+        "type": "fixed",
+        "amount": 150
+      },
+      "weight": "1.5 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "sensor-systems-darkvision",
+      "buyable": true
+    },
+    {
+      "name": "Improved Sensor Package",
+      "category": "Sensor Systems",
+      "costText": "200",
+      "costRule": {
+        "type": "fixed",
+        "amount": 200
+      },
+      "weight": "2.5 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "sensor-systems-improved-sensor-package",
+      "buyable": true
+    },
+    {
+      "name": "Sensor Booster",
+      "category": "Sensor Systems",
+      "costText": "200",
+      "costRule": {
+        "type": "fixed",
+        "amount": 200
+      },
+      "weight": "5 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "sensor-systems-sensor-booster",
+      "buyable": true
+    },
+    {
+      "name": "Sensor Countermeasure Package",
+      "category": "Sensor Systems",
+      "costText": "1000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 1000
+      },
+      "weight": "2 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "sensor-systems-sensor-countermeasure-package",
+      "buyable": true
+    },
+    {
+      "name": "Weapon-Detector Package",
+      "category": "Sensor Systems",
+      "costText": "1500",
+      "costRule": {
+        "type": "fixed",
+        "amount": 1500
+      },
+      "weight": "5 kg",
+      "availability": "Licensed",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "sensor-systems-weapon-detector-package",
+      "buyable": true
+    },
+    {
+      "name": "YV Sensor Package",
+      "category": "Sensor Systems",
+      "costText": "1000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 1000
+      },
+      "weight": "3 kg",
+      "availability": "Military",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "sensor-systems-yv-sensor-package",
+      "buyable": true
+    },
+    {
+      "name": "Shield Expansion Module",
+      "category": "Shield Generator Systems",
+      "costText": "50 x SR x Cost Factor",
+      "costRule": {
+        "type": "unpriced"
+      },
+      "weight": "(2 x SR x Cost Factor) kg",
+      "availability": "Military",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "shield-generator-systems-shield-expansion-module",
+      "buyable": false
+    },
+    {
+      "name": "SR 10",
+      "category": "Shield Generator Systems",
+      "costText": "5000 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 5000
+      },
+      "weight": "(20 x Cost Factor) kg",
+      "availability": "Military",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "shield-generator-systems-sr-10",
+      "buyable": true
+    },
+    {
+      "name": "SR 15",
+      "category": "Shield Generator Systems",
+      "costText": "7500 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 7500
+      },
+      "weight": "(30 x Cost Factor) kg",
+      "availability": "Military",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "shield-generator-systems-sr-15",
+      "buyable": true
+    },
+    {
+      "name": "SR 20",
+      "category": "Shield Generator Systems",
+      "costText": "10000 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 10000
+      },
+      "weight": "(40 x Cost Factor) kg",
+      "availability": "Military",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "shield-generator-systems-sr-20",
+      "buyable": true
+    },
+    {
+      "name": "SR 5",
+      "category": "Shield Generator Systems",
+      "costText": "2500 x Cost Factor",
+      "costRule": {
+        "type": "costFactor",
+        "base": 2500
+      },
+      "weight": "(10 x Cost Factor) kg",
+      "availability": "Military",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "shield-generator-systems-sr-5",
+      "buyable": true
+    },
+    {
+      "name": "DC 10",
+      "category": "Translator Units",
+      "costText": "1000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 1000
+      },
+      "weight": "4 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "translator-units-dc-10",
+      "buyable": true
+    },
+    {
+      "name": "DC 15",
+      "category": "Translator Units",
+      "costText": "500",
+      "costRule": {
+        "type": "fixed",
+        "amount": 500
+      },
+      "weight": "2 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "translator-units-dc-15",
+      "buyable": true
+    },
+    {
+      "name": "DC 20",
+      "category": "Translator Units",
+      "costText": "200",
+      "costRule": {
+        "type": "fixed",
+        "amount": 200
+      },
+      "weight": "1 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "translator-units-dc-20",
+      "buyable": true
+    },
+    {
+      "name": "DC 5",
+      "category": "Translator Units",
+      "costText": "2000",
+      "costRule": {
+        "type": "fixed",
+        "amount": 2000
+      },
+      "weight": "8 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "translator-units-dc-5",
+      "buyable": true
+    },
+    {
+      "name": "Earphone Binary-to-Basic Translator",
+      "category": "Translator Units",
+      "costText": "20",
+      "costRule": {
+        "type": "fixed",
+        "amount": 20
+      },
+      "weight": "0.5 kg",
+      "availability": "-",
+      "requires": "",
+      "requiresAny": [],
+      "sourcePage": "Droid Accessories",
+      "sourceFile": "Droids.xml",
+      "portable": true,
+      "id": "translator-units-earphone-binary-to-basic-translator",
+      "buyable": true
+    }
+  ],
+  "sourceFiles": [
+    "Droids.xml",
+    "Droid locomotion.xml",
+    "Droid processors.xml"
+  ]
+}
