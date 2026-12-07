@@ -1,3 +1,4 @@
+import base64
 import json
 from pathlib import Path
 
@@ -21,10 +22,12 @@ CATALOG_FILES = (
     "animal-companions.json",
     "space-ships.json",
     "prestige-classes.json",
+    "class-progression.json",
     "force-powers.json",
     "starship-maneuvers.json",
     "force-traditions.json",
     "force-talents.json",
+    "non-heroic-npcs.json",
 )
 
 
@@ -44,6 +47,12 @@ def build_app_html() -> str:
     </script>"""
 
     html = (ROOT / "index.html").read_text(encoding="utf-8")
+    background = base64.b64encode((ROOT / "images.jpg").read_bytes()).decode("ascii")
+    html = html.replace(
+        'url("images.jpg")',
+        f'url("data:image/jpeg;base64,{background}")',
+        1,
+    )
     script_tag = "  <script>\n"
     if script_tag not in html:
         raise RuntimeError("Could not find the app script insertion point in index.html")
