@@ -47,9 +47,9 @@ def build_app_html() -> str:
     </script>"""
 
     html = (ROOT / "index.html").read_text(encoding="utf-8")
-    background = base64.b64encode((ROOT / "images.jpg").read_bytes()).decode("ascii")
+    background = base64.b64encode((ROOT / "hyo.jpg").read_bytes()).decode("ascii")
     html = html.replace(
-        'url("images.jpg")',
+        'url("hyo.jpg")',
         f'url("data:image/jpeg;base64,{background}")',
         1,
     )
