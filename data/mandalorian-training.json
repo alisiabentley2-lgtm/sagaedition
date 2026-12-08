@@ -1,0 +1,152 @@
+{
+  "format": "Saga Edition Mandalorian training catalog",
+  "schemaVersion": 1,
+  "source": "User-provided Mandalorian Training options",
+  "talentAccess": "All talent trees belonging to the listed class are available regardless of the character's class.",
+  "trainings": [
+    {
+      "id": "way-of-the-mandalor",
+      "name": "Way of the Mand'alor",
+      "focus": "Leader/Jack of all",
+      "skillTraining": {"choice": "Knowledge"},
+      "feat": "Improved Defenses",
+      "talentClass": "Noble",
+      "equipment": [
+        {
+          "slot": "beskarArmor",
+          "kind": "beskarArmor",
+          "label": "Beskar'gam",
+          "choices": [
+            {"label": "Light Beskar'gam", "catalogName": "Mandalorian Combat Suit"},
+            {"label": "Medium Beskar'gam", "catalogName": "Mandalorian Battle Armor"}
+          ]
+        },
+        {"slot": "weapon", "kind": "weapon", "label": "Weapon of Choice"},
+        {"name": "Helmet Package", "kind": "catalogItem", "catalogName": "Helmet Package", "catalog": "upgrades"},
+        {"name": "Utility Belt (Standard)", "kind": "catalogItem", "catalogName": "Utility Belt (Standard)", "catalog": "equipment"}
+      ]
+    },
+    {
+      "id": "path-of-the-rising-phoenix",
+      "name": "Path of the Rising Phoenix",
+      "focus": "Jetpack/Recon",
+      "skillTraining": {"skill": "Pilot"},
+      "feat": "Dodge",
+      "talentClass": "Scout",
+      "equipment": [
+        {"name": "Light Beskar'gam", "kind": "catalogItem", "catalogName": "Mandalorian Combat Suit", "catalog": "armor"},
+        {"slot": "weapon", "kind": "weapon", "label": "Weapon of Choice"},
+        {"name": "Jetpack", "kind": "catalogItem", "catalogName": "Mandalorian Jet Pack", "catalog": "equipment"},
+        {"name": "Helmet Package", "kind": "catalogItem", "catalogName": "Helmet Package", "catalog": "upgrades"},
+        {"name": "Utility Belt (Standard)", "kind": "catalogItem", "catalogName": "Utility Belt (Standard)", "catalog": "equipment"}
+      ]
+    },
+    {
+      "id": "path-of-the-beskar-shaper",
+      "name": "Path of the Beskar Shaper",
+      "focus": "Equipment/Forge",
+      "skillTraining": {"skill": "Mechanics"},
+      "feat": "Tech Specialist",
+      "talentClass": "Technician",
+      "equipment": [
+        {"name": "Medium Beskar'gam", "kind": "catalogItem", "catalogName": "Mandalorian Battle Armor", "catalog": "armor"},
+        {"name": "Plasma Cutter", "kind": "catalogItem", "catalogName": "Plasma Cutter", "catalog": "equipment"},
+        {"slot": "weapon", "kind": "weapon", "label": "Weapon of Choice"},
+        {"name": "Helmet Package", "kind": "catalogItem", "catalogName": "Helmet Package", "catalog": "upgrades"},
+        {"name": "Utility Belt (Standard)", "kind": "catalogItem", "catalogName": "Utility Belt (Standard)", "catalog": "equipment"}
+      ]
+    },
+    {
+      "id": "path-of-the-taung-beskad",
+      "name": "Path of the Taung Beskad",
+      "focus": "Melee/Tank",
+      "skillTraining": {"choices": ["Athletics", "Acrobatics"]},
+      "feat": "Bantha Rush",
+      "talentClass": "Soldier",
+      "equipment": [
+        {
+          "slot": "beskarArmor",
+          "kind": "beskarArmor",
+          "label": "Beskar'gam",
+          "choices": [
+            {"label": "Light Beskar'gam", "catalogName": "Mandalorian Combat Suit"},
+            {"label": "Medium Beskar'gam", "catalogName": "Mandalorian Battle Armor"}
+          ]
+        },
+        {"name": "Shield Generator (SR 10)", "kind": "catalogItem", "catalogName": "Shield Generator (SR 10)", "catalog": "upgrades"},
+        {"slot": "meleeWeapon", "kind": "meleeWeapon", "label": "Melee Weapon of Choice"},
+        {"name": "Helmet Package", "kind": "catalogItem", "catalogName": "Helmet Package", "catalog": "upgrades"},
+        {"name": "Utility Belt (Standard)", "kind": "catalogItem", "catalogName": "Utility Belt (Standard)", "catalog": "equipment"}
+      ]
+    },
+    {
+      "id": "path-of-the-stellar-baselisk",
+      "name": "Path of the Stellar Baselisk",
+      "focus": "Pilot",
+      "skillTraining": {"skill": "Pilot"},
+      "feat": "Vehicular Combat",
+      "talentClass": "Scoundrel",
+      "equipment": [
+        {"name": "Light Beskar'gam", "kind": "catalogItem", "catalogName": "Mandalorian Combat Suit", "catalog": "armor"},
+        {"slot": "weapon", "kind": "weapon", "label": "Weapon of Choice"},
+        {"name": "Helmet Package", "kind": "catalogItem", "catalogName": "Helmet Package", "catalog": "upgrades"},
+        {"name": "Utility Belt (Standard)", "kind": "catalogItem", "catalogName": "Utility Belt (Standard)", "catalog": "equipment"}
+      ]
+    },
+    {
+      "id": "path-of-the-roaring-mynok",
+      "name": "Path of the Roaring Mynok",
+      "focus": "Duel Pistol",
+      "skillTraining": {"skill": "Acrobatics"},
+      "feat": "Dual Weapon Mastery I",
+      "talentClass": "Soldier",
+      "equipment": [
+        {"name": "Light Beskar'gam", "kind": "catalogItem", "catalogName": "Mandalorian Combat Suit", "catalog": "armor"},
+        {"slot": "weaponOne", "kind": "weapon", "label": "First Weapon of Choice"},
+        {"slot": "weaponTwo", "kind": "weapon", "label": "Second Weapon of Choice"},
+        {"name": "Helmet Package", "kind": "catalogItem", "catalogName": "Helmet Package", "catalog": "upgrades"},
+        {"name": "Utility Belt (Standard)", "kind": "catalogItem", "catalogName": "Utility Belt (Standard)", "catalog": "equipment"}
+      ]
+    },
+    {
+      "id": "path-of-the-raging-mythasaur",
+      "name": "Path of the Raging Mythasaur",
+      "focus": "Heavy Weapons/Tank",
+      "skillTraining": {"skill": "Endurance"},
+      "feat": "Weapon Proficiency (Heavy Weapons)",
+      "featLabel": "Heavy Weapon Proficiency",
+      "talentClass": "Soldier",
+      "equipment": [
+        {
+          "slot": "beskarArmor",
+          "kind": "beskarArmor",
+          "label": "Beskar'gam",
+          "choices": [
+            {"label": "Light Beskar'gam", "catalogName": "Mandalorian Combat Suit"},
+            {"label": "Medium Beskar'gam", "catalogName": "Mandalorian Battle Armor"}
+          ]
+        },
+        {"slot": "weaponOne", "kind": "weapon", "label": "First Heavy Weapon of Choice", "filter": "heavy"},
+        {"slot": "weaponTwo", "kind": "weapon", "label": "Second Heavy Weapon of Choice", "filter": "heavy"},
+        {"name": "Rangefinder Weapon Upgrade", "kind": "catalogItem", "catalogName": "Rangefinder", "catalog": "upgrades"},
+        {"name": "Helmet Package", "kind": "catalogItem", "catalogName": "Helmet Package", "catalog": "upgrades"},
+        {"name": "Utility Belt (Standard)", "kind": "catalogItem", "catalogName": "Utility Belt (Standard)", "catalog": "equipment"}
+      ]
+    },
+    {
+      "id": "path-of-the-stalking-ysalamiri",
+      "name": "Path of the Stalking Ysalamiri",
+      "focus": "Sniper/Stealth",
+      "skillTraining": {"skill": "Stealth"},
+      "feat": "Sniper Shot",
+      "talentClass": "Scout",
+      "equipment": [
+        {"name": "Light Beskar'gam", "kind": "catalogItem", "catalogName": "Mandalorian Combat Suit", "catalog": "armor"},
+        {"slot": "weapon", "kind": "weapon", "label": "Weapon of Choice"},
+        {"name": "Camo Poncho", "kind": "customItem", "itemType": "Equipment"},
+        {"name": "Helmet Package", "kind": "catalogItem", "catalogName": "Helmet Package", "catalog": "upgrades"},
+        {"name": "Utility Belt (Standard)", "kind": "catalogItem", "catalogName": "Utility Belt (Standard)", "catalog": "equipment"}
+      ]
+    }
+  ]
+}

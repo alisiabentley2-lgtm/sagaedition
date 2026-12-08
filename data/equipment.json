@@ -1332,7 +1332,17 @@
       "source": "Saga Edition Core Rulebook",
       "cost": 500,
       "weight": 4,
-      "availability": []
+      "availability": [],
+      "contents": [
+        {"name": "Ration Pack", "qty": 3, "type": "Equipment", "category": "Supplies", "cost": 15, "weight": 0.3},
+        {"name": "Medpac", "qty": 1, "type": "Equipment", "category": "Medical Supplies", "cost": 100, "weight": 1},
+        {"name": "Tool Kit", "qty": 1, "type": "Equipment", "category": "Tools", "cost": 250, "weight": 1},
+        {"name": "Power Pack", "qty": 1, "type": "Equipment", "category": "Tools", "cost": 25, "weight": 0.1},
+        {"name": "Energy Cell", "qty": 1, "type": "Equipment", "category": "Tools", "cost": 10, "weight": null, "weightText": "Weight not listed"},
+        {"name": "Glow Rod", "qty": 1, "type": "Equipment", "category": "Survival Gear", "cost": 10, "weight": 1},
+        {"name": "Short-Range Comlink", "qty": 1, "type": "Equipment", "category": "Communications Devices", "cost": 25, "weight": 0.1},
+        {"name": "Liquid Cable Dispenser (With Small Grappling Hook)", "qty": 1, "type": "Equipment", "category": "Tools", "cost": 10, "weight": 0.2}
+      ]
     },
     {
       "type": "Equipment",

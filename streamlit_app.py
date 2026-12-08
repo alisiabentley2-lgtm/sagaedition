@@ -28,6 +28,8 @@ CATALOG_FILES = (
     "force-traditions.json",
     "force-talents.json",
     "non-heroic-npcs.json",
+    "mandalorian-training.json",
+    "hacking-programs.json",
 )
 
 
@@ -37,12 +39,14 @@ def build_app_html() -> str:
         for filename in CATALOG_FILES
     }
     catalog_json = json.dumps(catalogs, ensure_ascii=False)
+    city_logo = base64.b64encode((ROOT / "1796733710837.png").read_bytes()).decode("ascii")
     for character, replacement in (("<", "\\u003c"), (">", "\\u003e"), ("&", "\\u0026")):
         catalog_json = catalog_json.replace(character, replacement)
 
     catalog_bootstrap = f"""<script>
       (() => {{
         window.__SAGA_CATALOGS__ = {catalog_json};
+                window.__SAGA_CITY_LOGO__ = "data:image/png;base64,{city_logo}";
       }})();
     </script>"""
 
