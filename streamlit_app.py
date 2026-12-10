@@ -29,6 +29,7 @@ CATALOG_FILES = (
     "force-talents.json",
     "non-heroic-npcs.json",
     "mandalorian-training.json",
+    "hacking-devices.json",
     "hacking-programs.json",
 )
 

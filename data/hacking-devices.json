@@ -1,0 +1,59 @@
+{
+  "format": "city-of-rings-hacking-devices",
+  "currency": "City credits",
+  "entries": [
+    {
+      "id": "thanatos-mk1-messenger",
+      "name": "Thanatos Mk1 Messenger",
+      "type": "Device",
+      "slots": 4,
+      "specialism": "Burn",
+      "ability": "+Intelligence modifier to Burn programs",
+      "cost": 3000,
+      "availability": "Illegal"
+    },
+    {
+      "id": "nyx-mk3-sleeper-drive",
+      "name": "Nyx Inc Mk3 Sleeper Drive",
+      "type": "Implant",
+      "slots": 6,
+      "specialism": "Vex",
+      "ability": "",
+      "cost": 2000,
+      "availability": "Restricted"
+    },
+    {
+      "id": "genei-v24-tengu",
+      "name": "Gen'ei v2.4 Tengu",
+      "type": "Implant",
+      "slots": 5,
+      "specialism": "Vex",
+      "ability": "Upgrade: Cybermask",
+      "cost": 2500,
+      "availability": "Not specified",
+      "includedPrograms": ["Cybermask"]
+    },
+    {
+      "id": "genei-v5-oni",
+      "name": "Gen'ei v5 Oni",
+      "type": "Implant",
+      "slots": 5,
+      "specialism": "Vex",
+      "ability": "Upgrade: Cybermask; Wraith-2 Gaslight",
+      "cost": 5000,
+      "availability": "Not specified",
+      "includedPrograms": ["Cybermask", "Wraith-X Gaslight"]
+    },
+    {
+      "id": "seraphim-inter4-sanctuary",
+      "name": "Seraphim Inter4 Sanctuary",
+      "type": "Device",
+      "slots": 8,
+      "specialism": "Aura, Shield",
+      "ability": "Can maintain 3 routines",
+      "cost": null,
+      "availability": "Not specified",
+      "includedPrograms": []
+    }
+  ]
+}
