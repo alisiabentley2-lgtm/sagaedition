@@ -12,6 +12,7 @@ CATALOG_FILES = (
     "talents.json",
     "armor.json",
     "weapons.json",
+    "city-weapons.json",
     "equipment.json",
     "upgrades.json",
     "species.json",

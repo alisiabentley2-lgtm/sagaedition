@@ -1,0 +1,742 @@
+{
+  "format": "saga-city-weapons",
+  "version": 1,
+  "source": "City of Rings",
+  "proficiencyGroups": {
+    "SMGs": "Pistols",
+    "Shotguns": "Rifles",
+    "Rifles": "Rifles",
+    "Machine Guns": "Heavy Weapons",
+    "Anti Materiel": "Heavy Weapons",
+    "Launchers": "Heavy Weapons"
+  },
+  "entries": [
+    {
+      "type": "Weapon",
+      "name": "MK7 CPA Sidearm",
+      "source": "City of Rings",
+      "category": "Pistols",
+      "proficiency": "Pistols",
+      "proficiencyGroup": "Pistols",
+      "subType": "Basic Light",
+      "ammunition": "Light Pistol",
+      "cost": 500,
+      "magazineSize": 11,
+      "fireRate": "Semi-Auto",
+      "damage": "3d6",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "attachmentSlots": ["Attachment", "Magazine", "Muzzle", "Optic"],
+      "attributes": []
+    },
+    {
+      "type": "Weapon",
+      "name": "Altan Patrolman",
+      "source": "City of Rings",
+      "category": "Pistols",
+      "proficiency": "Pistols",
+      "proficiencyGroup": "Pistols",
+      "subType": "Basic Revolver",
+      "ammunition": "Light Pistol",
+      "cost": 350,
+      "magazineSize": 5,
+      "fireRate": "Single Shot",
+      "damage": "3d6",
+      "criticalMultiplier": 3,
+      "crit": 20,
+      "attachmentSlots": ["Magazine"],
+      "attributes": ["Inaccurate", "Slow Reload"]
+    },
+    {
+      "type": "Weapon",
+      "name": "MK12 CPA Side Arm",
+      "source": "City of Rings",
+      "category": "Pistols",
+      "proficiency": "Pistols",
+      "proficiencyGroup": "Pistols",
+      "subType": "Advanced Light",
+      "ammunition": "Light Pistol",
+      "cost": 800,
+      "magazineSize": 18,
+      "fireRate": "Semi-Auto",
+      "damage": "3d6",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "integratedFeatures": ["Optic (red dot)"],
+      "attachmentSlots": ["Attachment", "Magazine", "Muzzle", "Stock"],
+      "attributes": []
+    },
+    {
+      "type": "Weapon",
+      "name": "MP-9",
+      "source": "City of Rings",
+      "category": "Pistols",
+      "proficiency": "Pistols",
+      "proficiencyGroup": "Pistols",
+      "subType": "Machine Pistol",
+      "ammunition": "Light Pistol",
+      "cost": 750,
+      "magazineSize": 30,
+      "fireRate": "Full Auto (10)",
+      "damage": "3d6",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "attachmentSlots": ["Attachment", "Magazine", "Muzzle", "Stock", "Optic"],
+      "attributes": ["Inaccurate"]
+    },
+    {
+      "type": "Weapon",
+      "name": "P-45",
+      "source": "City of Rings",
+      "category": "Pistols",
+      "proficiency": "Pistols",
+      "proficiencyGroup": "Pistols",
+      "subType": "Basic Medium",
+      "ammunition": "Medium Pistol",
+      "cost": 700,
+      "magazineSize": 9,
+      "fireRate": "Semi-Auto",
+      "damage": "3d8",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "integratedFeatures": ["Attachment (torch)"],
+      "attachmentSlots": ["Magazine", "Muzzle", "Stock", "Optic"],
+      "attributes": []
+    },
+    {
+      "type": "Weapon",
+      "name": "Atlan Enforcer",
+      "source": "City of Rings",
+      "category": "Pistols",
+      "proficiency": "Pistols",
+      "proficiencyGroup": "Pistols",
+      "subType": "Medium Revolver",
+      "ammunition": "Medium Pistol",
+      "cost": 500,
+      "magazineSize": 6,
+      "fireRate": "Single Shot",
+      "damage": "3d8",
+      "criticalMultiplier": 3,
+      "crit": 20,
+      "attachmentSlots": ["Magazine", "Stock"],
+      "attributes": ["Inaccurate", "Slow Reload"]
+    },
+    {
+      "type": "Weapon",
+      "name": "CPA SFSS SA",
+      "source": "City of Rings",
+      "category": "Pistols",
+      "proficiency": "Pistols",
+      "proficiencyGroup": "Pistols",
+      "subType": "Advanced Medium",
+      "ammunition": "Medium Pistol (Subsonic)",
+      "cost": 1000,
+      "magazineSize": 9,
+      "fireRate": "Semi-Auto",
+      "damage": "3d8",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "integratedFeatures": ["Muzzle (silencer)", "Attachment (laser sight)"],
+      "attachmentSlots": ["Magazine", "Optic"],
+      "attributes": []
+    },
+    {
+      "type": "Weapon",
+      "name": "CPA SFMP-X",
+      "source": "City of Rings",
+      "category": "Pistols",
+      "proficiency": "Pistols",
+      "proficiencyGroup": "Pistols",
+      "subType": "Medium Machine Pistol",
+      "ammunition": "Medium Pistol",
+      "cost": 1000,
+      "magazineSize": 30,
+      "fireRate": "Autofire (10)",
+      "damage": "3d8",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "attachmentSlots": ["Attachment", "Magazine", "Muzzle", "Stock", "Optic"],
+      "attributes": ["Inaccurate"]
+    },
+    {
+      "type": "Weapon",
+      "name": "P-50",
+      "source": "City of Rings",
+      "category": "Pistols",
+      "proficiency": "Pistols",
+      "proficiencyGroup": "Pistols",
+      "subType": "Basic Heavy",
+      "ammunition": "Heavy Pistol",
+      "cost": 900,
+      "magazineSize": 7,
+      "fireRate": "Semi-Auto",
+      "damage": "3d10",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "attachmentSlots": ["Attachment", "Magazine", "Muzzle", "Stock", "Optic"],
+      "attributes": ["Inaccurate"]
+    },
+    {
+      "type": "Weapon",
+      "name": "Altan Sheriff",
+      "source": "City of Rings",
+      "category": "Pistols",
+      "proficiency": "Pistols",
+      "proficiencyGroup": "Pistols",
+      "subType": "Heavy Revolver",
+      "ammunition": "Heavy Pistol",
+      "cost": 1200,
+      "magazineSize": 6,
+      "fireRate": "Single Shot",
+      "damage": "3d10",
+      "criticalMultiplier": 3,
+      "crit": 20,
+      "attachmentSlots": ["Attachment", "Magazine", "Optic"],
+      "attributes": ["Inaccurate", "Slow Reload"]
+    },
+    {
+      "type": "Weapon",
+      "name": "P-66",
+      "source": "City of Rings",
+      "category": "Pistols",
+      "proficiency": "Pistols",
+      "proficiencyGroup": "Pistols",
+      "subType": "Advanced Heavy",
+      "ammunition": "Heavy Pistol",
+      "cost": 1500,
+      "magazineSize": 21,
+      "fireRate": "Semi-Auto / Auto Burst (3)",
+      "damage": "3d10",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "integratedFeatures": ["Optics (smart link)"],
+      "attachmentSlots": ["Attachment", "Magazine"],
+      "attributes": []
+    },
+    {
+      "type": "Weapon",
+      "name": "CPA SFHMP",
+      "source": "City of Rings",
+      "category": "Pistols",
+      "proficiency": "Pistols",
+      "proficiencyGroup": "Pistols",
+      "subType": "Heavy Machine Pistol",
+      "ammunition": "Heavy Pistol",
+      "cost": 1200,
+      "magazineSize": 48,
+      "fireRate": "Full Auto (12)",
+      "damage": "3d10",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "integratedFeatures": ["Attachment (foregrip)"],
+      "attachmentSlots": ["Magazine", "Muzzle", "Optic"],
+      "attributes": ["Inaccurate"]
+    },
+    {
+      "type": "Weapon",
+      "name": "City SMG - Basic Light",
+      "source": "City of Rings",
+      "category": "SMGs",
+      "subType": "Basic Light",
+      "ammunition": "Light Pistol",
+      "cost": 750,
+      "magazineSize": 30,
+      "fireRate": "Semi / Fullauto (10)",
+      "damage": "3d6",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "integratedFeatures": ["Stock (folding)"],
+      "attachmentSlots": ["Magazine", "Muzzle", "Optic"],
+      "attributes": []
+    },
+    {
+      "type": "Weapon",
+      "name": "City SMG - Advanced Light",
+      "source": "City of Rings",
+      "category": "SMGs",
+      "subType": "Advanced Light",
+      "ammunition": "Light Pistol",
+      "cost": 1100,
+      "magazineSize": 45,
+      "fireRate": "Semi / Burst (5) / Fullauto (15)",
+      "damage": "3d6",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "integratedFeatures": ["Stock (folding)"],
+      "attachmentSlots": ["Attachment", "Magazine", "Muzzle", "Optic"],
+      "attributes": []
+    },
+    {
+      "type": "Weapon",
+      "name": "City SMG - Basic Medium",
+      "source": "City of Rings",
+      "category": "SMGs",
+      "subType": "Basic Medium",
+      "ammunition": "Medium Pistol",
+      "cost": 850,
+      "magazineSize": 30,
+      "fireRate": "Semi / FullAuto (10)",
+      "damage": "3d8",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "attachmentSlots": ["Attachment", "Magazine", "Muzzle", "Optic", "Stock"],
+      "attributes": []
+    },
+    {
+      "type": "Weapon",
+      "name": "City SMG - Advanced Medium",
+      "source": "City of Rings",
+      "category": "SMGs",
+      "subType": "Advanced Medium",
+      "ammunition": "Medium Pistol",
+      "cost": 1300,
+      "magazineSize": 30,
+      "fireRate": "Burst (5) / Fullauto (10)",
+      "damage": "3d8",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "integratedFeatures": ["Optics (smart link)"],
+      "attachmentSlots": ["Attachment", "Magazine", "Muzzle", "Optic"],
+      "attributes": []
+    },
+    {
+      "type": "Weapon",
+      "name": "City SMG - Basic Heavy",
+      "source": "City of Rings",
+      "category": "SMGs",
+      "subType": "Basic Heavy",
+      "ammunition": "Heavy Pistol",
+      "cost": 500,
+      "magazineSize": 24,
+      "fireRate": "Fullauto (12)",
+      "damage": "3d10",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "attributes": ["Inaccurate", "Unreliable (1-3)"]
+    },
+    {
+      "type": "Weapon",
+      "name": "City SMG - Advanced Heavy",
+      "source": "City of Rings",
+      "category": "SMGs",
+      "subType": "Advanced Heavy",
+      "ammunition": "Heavy Pistol",
+      "cost": 1800,
+      "magazineSize": 24,
+      "fireRate": "Semi / Burst (3) / Fullauto (12)",
+      "damage": "3d10",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "integratedFeatures": ["Stock (folding)"],
+      "attachmentSlots": ["Attachment", "Magazine", "Muzzle", "Optic"],
+      "attributes": ["Inaccurate"]
+    },
+    {
+      "type": "Weapon",
+      "name": "City Shotgun - Light Break",
+      "source": "City of Rings",
+      "category": "Shotguns",
+      "subType": "Light Break",
+      "ammunition": "Shotgun Shells",
+      "cost": 700,
+      "magazineSize": 2,
+      "fireRate": "Single Shot",
+      "damage": "Shell",
+      "criticalMultiplier": 3,
+      "crit": 20,
+      "attributes": ["Both Barrels", "Inaccurate"]
+    },
+    {
+      "type": "Weapon",
+      "name": "City Shotgun - Light Semi",
+      "source": "City of Rings",
+      "category": "Shotguns",
+      "subType": "Light Semi",
+      "ammunition": "Shotgun Shells",
+      "cost": 800,
+      "magazineSize": "5+1",
+      "fireRate": "Single Shot / Semi Auto",
+      "damage": "Shell",
+      "criticalMultiplier": 3,
+      "crit": 20,
+      "attributes": ["Inaccurate", "Tube"],
+      "attachmentSlots": ["Muzzle", "Optic"]
+    },
+    {
+      "type": "Weapon",
+      "name": "City Shotgun - Light Auto",
+      "source": "City of Rings",
+      "category": "Shotguns",
+      "subType": "Light Auto",
+      "ammunition": "Shotgun Shells",
+      "cost": 1000,
+      "magazineSize": 8,
+      "fireRate": "Semi Auto / Fullauto (4)",
+      "damage": "Shell",
+      "criticalMultiplier": 3,
+      "crit": 20,
+      "attributes": ["Inaccurate"],
+      "attachmentSlots": ["Attachment", "Magazine", "Muzzle", "Stock", "Optic"]
+    },
+    {
+      "type": "Weapon",
+      "name": "City Shotgun - Break Medium",
+      "source": "City of Rings",
+      "category": "Shotguns",
+      "subType": "Break Medium",
+      "ammunition": "Shotgun Shells",
+      "cost": 1400,
+      "magazineSize": 3,
+      "fireRate": "Single Shot",
+      "damage": "Shell +1 dice",
+      "criticalMultiplier": 3,
+      "crit": 20,
+      "attributes": ["Inaccurate", "Triple Barrels"]
+    },
+    {
+      "type": "Weapon",
+      "name": "City Shotgun - Semi Medium",
+      "source": "City of Rings",
+      "category": "Shotguns",
+      "subType": "Semi Medium",
+      "ammunition": "Shotgun Shells",
+      "cost": 1600,
+      "magazineSize": "6+1 / 6+1",
+      "fireRate": "Semi Auto",
+      "damage": "Shell +1 dice",
+      "criticalMultiplier": 3,
+      "crit": 20,
+      "attributes": ["Dual Tubes", "Inaccurate"]
+    },
+    {
+      "type": "Weapon",
+      "name": "City Shotgun - Auto Medium",
+      "source": "City of Rings",
+      "category": "Shotguns",
+      "subType": "Auto Medium",
+      "ammunition": "Shotgun Shells",
+      "cost": 2000,
+      "magazineSize": 12,
+      "fireRate": "Fullauto (3)",
+      "damage": "Shell +1 dice",
+      "criticalMultiplier": 3,
+      "crit": 20,
+      "attributes": ["Inaccurate"]
+    },
+    {
+      "type": "Weapon",
+      "name": "City Shotgun - Break Heavy",
+      "source": "City of Rings",
+      "category": "Shotguns",
+      "subType": "Break Heavy",
+      "ammunition": "Shotgun Shells",
+      "cost": 2100,
+      "magazineSize": 2,
+      "fireRate": "Single Shot",
+      "damage": "Shell +2 dice",
+      "criticalMultiplier": 3,
+      "crit": 20,
+      "attributes": ["Both Barrels", "Inaccurate"]
+    },
+    {
+      "type": "Weapon",
+      "name": "City Shotgun - Semi Heavy",
+      "source": "City of Rings",
+      "category": "Shotguns",
+      "subType": "Semi Heavy",
+      "ammunition": "Shotgun Shells",
+      "cost": 2400,
+      "magazineSize": "8+1",
+      "fireRate": "Semi Auto",
+      "damage": "Shell +2 dice",
+      "criticalMultiplier": 3,
+      "crit": 20,
+      "attributes": ["Inaccurate", "Tube"]
+    },
+    {
+      "type": "Weapon",
+      "name": "City Shotgun - Auto Heavy",
+      "source": "City of Rings",
+      "category": "Shotguns",
+      "subType": "Auto Heavy",
+      "ammunition": "Shotgun Shells",
+      "cost": 3000,
+      "magazineSize": 18,
+      "fireRate": "Fullauto (6)",
+      "damage": "Shell +2 dice",
+      "criticalMultiplier": 3,
+      "crit": 20,
+      "attributes": ["Inaccurate"]
+    },
+    {
+      "type": "Weapon",
+      "name": "City Rifle - Basic Carbine",
+      "source": "City of Rings",
+      "category": "Rifles",
+      "subType": "Basic Carbine",
+      "ammunition": "Light Rifle",
+      "cost": 1000,
+      "magazineSize": 20,
+      "fireRate": "Semi Auto",
+      "damage": "4d6",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "attributes": ["Accurate"],
+      "attachmentSlots": ["Attachment", "Magazine", "Muzzle", "Optic"]
+    },
+    {
+      "type": "Weapon",
+      "name": "City Rifle - Advanced Carbine",
+      "source": "City of Rings",
+      "category": "Rifles",
+      "subType": "Advanced Carbine",
+      "ammunition": "Light Rifle (Subsonic)",
+      "cost": 2000,
+      "magazineSize": 30,
+      "fireRate": "Semi Auto / Fullauto (5)",
+      "damage": "4d6",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "integratedFeatures": ["Muzzle (suppressor)"],
+      "attachmentSlots": ["Attachment", "Magazine", "Optic", "Stock"],
+      "attributes": []
+    },
+    {
+      "type": "Weapon",
+      "name": "City Rifle - Basic Assault",
+      "source": "City of Rings",
+      "category": "Rifles",
+      "subType": "Basic Assault",
+      "ammunition": "Light Rifle",
+      "cost": 1500,
+      "magazineSize": 30,
+      "fireRate": "Semi Auto / Fullauto (5)",
+      "damage": "4d6",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "attachmentSlots": ["Magazine", "Muzzle", "Stock"],
+      "attributes": []
+    },
+    {
+      "type": "Weapon",
+      "name": "City Rifle - Advanced Assault",
+      "source": "City of Rings",
+      "category": "Rifles",
+      "subType": "Advanced Assault",
+      "ammunition": "Medium Rifle",
+      "cost": 1800,
+      "magazineSize": 24,
+      "fireRate": "Semi Auto / Fullauto (4)",
+      "damage": "4d8",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "integratedFeatures": ["Attachment (foregrip)"],
+      "attachmentSlots": ["Attachment", "Magazine", "Muzzle", "Optic"],
+      "attributes": []
+    },
+    {
+      "type": "Weapon",
+      "name": "City Rifle - Support Assault",
+      "source": "City of Rings",
+      "category": "Rifles",
+      "subType": "Support Assault",
+      "ammunition": "Light Rifle",
+      "cost": 2200,
+      "magazineSize": 30,
+      "fireRate": "Semi Auto / Fullauto (5)",
+      "damage": "4d6",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "attributes": ["Inaccurate", "Grenade"],
+      "attachmentSlots": ["Attachment", "Optic"]
+    },
+    {
+      "type": "Weapon",
+      "name": "City Rifle - Advanced Assault (Incendiary)",
+      "source": "City of Rings",
+      "category": "Rifles",
+      "subType": "Advanced Assault",
+      "ammunition": "Heavy Rifle (Incendiary)",
+      "cost": 2400,
+      "magazineSize": 40,
+      "fireRate": "Fullauto (10)",
+      "damage": "4d10",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "attributes": ["Inaccurate"]
+    },
+    {
+      "type": "Weapon",
+      "name": "City Rifle - Basic Battle",
+      "source": "City of Rings",
+      "category": "Rifles",
+      "subType": "Basic Battle",
+      "ammunition": "Heavy Rifle",
+      "cost": 1900,
+      "magazineSize": 18,
+      "fireRate": "Full Auto (3)",
+      "damage": "4d10",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "attachmentSlots": ["Attachment", "Magazine", "Optic"],
+      "attributes": []
+    },
+    {
+      "type": "Weapon",
+      "name": "City Rifle - Advanced Battle",
+      "source": "City of Rings",
+      "category": "Rifles",
+      "subType": "Advanced Battle",
+      "ammunition": "Heavy Rifle",
+      "cost": 2500,
+      "magazineSize": 20,
+      "fireRate": "Semi Auto, Fullauto (4)",
+      "damage": "4d10",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "attachmentSlots": ["Attachment", "Magazine", "Muzzle", "Optic", "Stock"],
+      "attributes": []
+    },
+    {
+      "type": "Weapon",
+      "name": "City Rifle - Basic Marksman",
+      "source": "City of Rings",
+      "category": "Rifles",
+      "subType": "Basic Marksman",
+      "ammunition": "Medium Rifle",
+      "cost": 1600,
+      "magazineSize": 20,
+      "fireRate": "Semi Auto",
+      "damage": "4d12",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "attributes": ["Accurate"],
+      "attachmentSlots": ["Magazine"]
+    },
+    {
+      "type": "Weapon",
+      "name": "City Rifle - Advanced Marksman",
+      "source": "City of Rings",
+      "category": "Rifles",
+      "subType": "Advanced Marksman",
+      "ammunition": "Medium Rifle",
+      "cost": 2200,
+      "magazineSize": 10,
+      "fireRate": "Semi Auto",
+      "damage": "4d12",
+      "criticalMultiplier": 2,
+      "crit": 20,
+      "attributes": ["Accurate"],
+      "attachmentSlots": ["Attachment", "Magazine", "Muzzle", "Optic", "Stock"]
+    },
+    {
+      "type": "Weapon",
+      "name": "City Rifle - Basic Sniper",
+      "source": "City of Rings",
+      "category": "Rifles",
+      "subType": "Basic Sniper",
+      "ammunition": "Heavy Rifle (Subsonic)",
+      "cost": 2000,
+      "magazineSize": 5,
+      "fireRate": "Single Shot",
+      "damage": "5d10",
+      "criticalMultiplier": 3,
+      "crit": 20,
+      "integratedFeatures": ["Muzzle (suppressor)"],
+      "attributes": ["Accurate"],
+      "attachmentSlots": ["Magazine", "Optic", "Stock"]
+    },
+    {
+      "type": "Weapon",
+      "name": "City Rifle - Advanced Sniper",
+      "source": "City of Rings",
+      "category": "Rifles",
+      "subType": "Advanced Sniper",
+      "ammunition": "Heavy Rifle",
+      "cost": 3000,
+      "magazineSize": 5,
+      "fireRate": "Single Shot",
+      "damage": "5d10",
+      "criticalMultiplier": 3,
+      "crit": 20,
+      "integratedFeatures": ["Attachment (bipod)"],
+      "attributes": ["Accurate"],
+      "attachmentSlots": ["Magazine", "Muzzle", "Optic", "Stock"]
+    }
+    ,{
+      "type":"Weapon","name":"City Machine Gun - Basic GMG","source":"City of Rings","category":"Machine Guns","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Basic GMG","ammunition":"Light Rifle","cost":1600,"magazineSize":50,"fireRate":"Fullauto (10), Burst (5)","damage":"4d6","criticalMultiplier":2,"crit":20,"attributes":["Inaccurate"],"attachmentSlots":["Optic","Stock"]
+    },{
+      "type":"Weapon","name":"City Machine Gun - Basic Chaingun","source":"City of Rings","category":"Machine Guns","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Basic Chaingun","ammunition":"Light Rifle","cost":1500,"magazineSize":100,"fireRate":"Fullauto (20), Burst (10)","damage":"4d6","criticalMultiplier":2,"crit":20,"attributes":["Inaccurate"],"attachmentSlots":["Optic"]
+    },{
+      "type":"Weapon","name":"City Machine Gun - Advanced GMG (Medium Rifle)","source":"City of Rings","category":"Machine Guns","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Advanced GMG","ammunition":"Medium Rifle","cost":1900,"magazineSize":100,"fireRate":"Fullauto (20), Burst (10)","damage":"4d8","criticalMultiplier":2,"crit":20,"integratedFeatures":["Attachment (bipod)"],"attributes":["Inaccurate"],"attachmentSlots":["Optics"]
+    },{
+      "type":"Weapon","name":"City Machine Gun - Advanced Chaingun","source":"City of Rings","category":"Machine Guns","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Advanced Chaingun","ammunition":"Medium Rifle","cost":3000,"magazineSize":500,"fireRate":"Fullauto (100), Burst (50)","damage":"4d8","criticalMultiplier":2,"crit":20,"attributes":["Inaccurate","Tripod"],"attachmentSlots":["Optics"]
+    },{
+      "type":"Weapon","name":"City Machine Gun - Basic Squad Support","source":"City of Rings","category":"Machine Guns","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Basic Squad Support","ammunition":"Medium Rifle","cost":2000,"magazineSize":50,"fireRate":"Fullauto (10), Burst (5)","damage":"4d8","criticalMultiplier":2,"crit":20,"attachmentSlots":["Attachment","Magazine","Muzzle","Optic","Stock"],"attributes":[]
+    },{
+      "type":"Weapon","name":"City Machine Gun - Advanced Squad Support","source":"City of Rings","category":"Machine Guns","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Advanced Squad Support","ammunition":"Heavy Rifle (Airburst)","cost":2500,"magazineSize":20,"fireRate":"Semi auto, Full auto (4)","damage":"4d6 (2 square Burst)","criticalMultiplier":2,"crit":20,"attributes":["Accurate"],"attachmentSlots":["Attachment","Magazine","Optic"]
+    },{
+      "type":"Weapon","name":"City Machine Gun - Advanced GMG (Heavy Rifle)","source":"City of Rings","category":"Machine Guns","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Advanced GMG","ammunition":"Heavy Rifle","cost":2400,"magazineSize":100,"fireRate":"Fullauto (20), Burst (10)","damage":"4d10","criticalMultiplier":2,"crit":20,"attributes":["Inaccurate"],"attachmentSlots":["Attachment","Magazine","Optic"]
+    },{
+      "type":"Weapon","name":"City Anti-Materiel - Basic Rifle","source":"City of Rings","category":"Anti Materiel","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Basic Anti Materiel Rifle","ammunition":"Anti Materiel Rifle","cost":3800,"magazineSize":5,"fireRate":"Semi Auto","damage":"4d10*2","criticalMultiplier":3,"crit":20,"attachmentSlots":["Attachment","Optic"],"attributes":[]
+    },{
+      "type":"Weapon","name":"City Anti-Materiel - Advanced Rifle","source":"City of Rings","category":"Anti Materiel","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Advanced Anti Materiel Rifle","ammunition":"Anti Materiel Rifle","cost":4200,"magazineSize":5,"fireRate":"Semi Auto","damage":"4d12*2","criticalMultiplier":3,"crit":20,"integratedFeatures":["Attachment (bipod)","Optic (smartlink)"],"attributes":[]
+    },{
+      "type":"Weapon","name":"City Anti-Materiel - Infantry HMG","source":"City of Rings","category":"Anti Materiel","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Infantry HMG","ammunition":"Anti Materiel Rifle","cost":3700,"magazineSize":60,"fireRate":"Fullauto (12)","damage":"4d10*2","criticalMultiplier":2,"crit":20,"attributes":[]
+    },{
+      "type":"Weapon","name":"City Anti-Materiel - Deployable HMG","source":"City of Rings","category":"Anti Materiel","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Deployable HMG","ammunition":"Anti Materiel Rifle","cost":4100,"fireRate":"Fullauto","damage":"4d10*2","criticalMultiplier":2,"crit":20,"attributes":["Tripod"]
+    },{
+      "type":"Weapon","name":"City Anti-Materiel - Deployable Autocannon","source":"City of Rings","category":"Anti Materiel","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Deployable Autocannon","ammunition":"Medium Autocannon","cost":5000,"magazineSize":12,"fireRate":"Semi Auto","damage":"5d10*2","criticalMultiplier":2,"crit":20,"attributes":["Tripod"]
+    },{
+      "type":"Weapon","name":"City Anti-Materiel - Infantry Autocannon","source":"City of Rings","category":"Anti Materiel","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Infantry Autocannon","ammunition":"Light Autocannon","cost":4500,"magazineSize":10,"fireRate":"Semi Auto","damage":"6d10","criticalMultiplier":2,"crit":20,"attributes":[]
+    },{
+      "type":"Weapon","name":"City Anti-Materiel - Infantry Railgun","source":"City of Rings","category":"Anti Materiel","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Infantry Railgun","ammunition":"Light Railgun","cost":5000,"magazineSize":1,"fireRate":"Single Shot","damage":"8d6 / 8d6*2","criticalMultiplier":3,"crit":20,"damageModes":["8d6","8d6*2"],"attributes":["Fire Modes (Hazardous)"]
+    },{
+      "type":"Weapon","name":"City Launcher - Infantry Support (40mm, 1,200 credits)","source":"City of Rings","category":"Launchers","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Infantry Support","ammunition":"40mm Grenades","cost":1200,"magazineSize":1,"fireRate":"Single Shot","damage":"Grenade","criticalMultiplier":2,"crit":20,"attributes":["Inaccurate"],"attachmentSlots":["Attachment","Optic","Stock"]
+    },{
+      "type":"Weapon","name":"City Launcher - Deployable 40mm","source":"City of Rings","category":"Launchers","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Deployable Launcher","ammunition":"40mm Grenades","cost":1800,"magazineSize":18,"fireRate":"Full Auto (3)","damage":"Grenade","criticalMultiplier":2,"crit":20,"attributes":["Inaccurate","Tripod"],"attachmentSlots":[]
+    },{
+      "type":"Weapon","name":"City Launcher - Infantry Support (20mm Airburst)","source":"City of Rings","category":"Launchers","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Infantry Support","ammunition":"20mm Airburst Rounds","cost":3000,"magazineSize":5,"fireRate":"Semi Auto","damage":"4d8 (2 Square Burst)","criticalMultiplier":2,"crit":20,"attributes":[],"attachmentSlots":[]
+    },{
+      "type":"Weapon","name":"City Launcher - Deployable Mortar (2,500 credits)","source":"City of Rings","category":"Launchers","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Deployable Mortar","ammunition":"81mm Mortar","cost":2500,"magazineSize":1,"fireRate":"Single Shot","damage":"Mortar Shell","criticalMultiplier":2,"crit":20,"attributes":["Deploy","Inaccurate"],"attachmentSlots":[]
+    },{
+      "type":"Weapon","name":"City Launcher - Deployable Mortar (3,000 credits)","source":"City of Rings","category":"Launchers","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Deployable Mortar","ammunition":"81mm Mortar","cost":3000,"magazineSize":1,"fireRate":"Single Shot","damage":"Mortar Shell","criticalMultiplier":2,"crit":20,"attributes":["Deploy"],"attachmentSlots":[]
+    },{
+      "type":"Weapon","name":"City Launcher - Deployable Dummy","source":"City of Rings","category":"Launchers","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Deployable Launcher (dummy)","ammunition":"RPG Ordnance","cost":1200,"magazineSize":1,"fireRate":"Single Shot","damage":"Ordnance","criticalMultiplier":2,"crit":20,"attributes":[],"attachmentSlots":[]
+    },{
+      "type":"Weapon","name":"City Launcher - Infantry Dummy","source":"City of Rings","category":"Launchers","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Infantry Launcher (dummy)","ammunition":"RPG Ordnance","cost":1600,"magazineSize":1,"fireRate":"Single Shot","damage":"Ordnance","criticalMultiplier":2,"crit":20,"attributes":[],"attachmentSlots":["Optic"]
+    },{
+      "type":"Weapon","name":"City Launcher - Infantry Smart","source":"City of Rings","category":"Launchers","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Infantry Launcher (smart)","ammunition":"Light Missile Ordnance","cost":4000,"magazineSize":1,"fireRate":"Single Shot","damage":"Ordnance","criticalMultiplier":2,"crit":20,"attributes":[],"attachmentSlots":[]
+    },{
+      "type":"Weapon","name":"City Launcher - Deployable Recoilless","source":"City of Rings","category":"Launchers","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Deployable Launcher (dummy)","ammunition":"Recoilless Ordnance","cost":2200,"magazineSize":1,"fireRate":"Single Shot","damage":"Ordnance","criticalMultiplier":2,"crit":20,"attributes":["Tripod"],"attachmentSlots":[]
+    },{
+      "type":"Weapon","name":"City Launcher - Deployable Smart","source":"City of Rings","category":"Launchers","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Deployable Launcher (smart)","ammunition":"Medium Missile Ordnance","cost":4200,"magazineSize":1,"fireRate":"Single Shot","damage":"Ordnance","criticalMultiplier":2,"crit":20,"attributes":["Tripod"],"attachmentSlots":[]
+    },{
+      "type":"Weapon","name":"City Launcher - Infantry Support (40mm, 1,600 credits)","source":"City of Rings","category":"Launchers","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Infantry Support","ammunition":"40mm Grenades","cost":1600,"magazineSize":1,"fireRate":"Single Shot","damage":"Grenade","criticalMultiplier":2,"crit":20,"attributes":["Inaccurate"],"attachmentSlots":[]
+    },{
+      "type":"Weapon","name":"City Energy Weapon - Laser Rifle","source":"City of Rings","category":"Energy","proficiency":"Rifles","proficiencyGroup":"Rifles","subType":"Laser Rifle","ammunition":"Power Pack","cost":3000,"heatReduction":"10%","fireRate":"Semi Auto (20%) / Full Auto (50%)","damage":"4d12 (semi) / 3d12 (auto)","damageModes":["Semi Auto: 4d12","Full Auto: 3d12"],"criticalMultiplier":3,"crit":20,"attributes":["Armour Bane"],"attachmentSlots":["Attachment","Magazine","Optic","Stock"]
+    },{
+      "type":"Weapon","name":"City Energy Weapon - Plasma Rifle","source":"City of Rings","category":"Energy","proficiency":"Rifles","proficiencyGroup":"Rifles","subType":"Plasma Rifle","ammunition":"Plasma Charges","cost":3500,"magazineSize":8,"fireRate":"Semi Auto / Autofire (4)","damage":"4d8 / 4d8*2","damageModes":["Semi Auto: 4d8","Autofire: 4d8*2"],"criticalMultiplier":2,"crit":20,"attributes":["Fire Mode (Hazardous)"],"attachmentSlots":["Magazine","Optic"]
+    },{
+      "type":"Weapon","name":"City Energy Weapon - Ion Rifle","source":"City of Rings","category":"Energy","proficiency":"Rifles","proficiencyGroup":"Rifles","subType":"Ion Rifle","ammunition":"Ionic Canister","cost":2500,"magazineSize":4,"fireRate":"Single Shot","damage":"8d4 Ion / 8d4*2 Ion","damageModes":["8d4 Ion","8d4*2 Ion"],"criticalMultiplier":2,"crit":20,"attributes":["Fire Mode (Hazardous)"],"attachmentSlots":["Attachment"]
+    },{
+      "type":"Weapon","name":"City Energy Weapon - Laser Cannon","source":"City of Rings","category":"Energy","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Laser Cannon","ammunition":"Power Pack","cost":5000,"heatReduction":"25%","fireRate":"Single Shot (50%)","damage":"4d12*2","criticalMultiplier":3,"crit":20,"attributes":["Armour Bane"],"attachmentSlots":["Magazine"]
+    },{
+      "type":"Weapon","name":"City Energy Weapon - Laser Volleygun","source":"City of Rings","category":"Energy","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Laser Volleygun","ammunition":"Power Pack","cost":4000,"heatReduction":"20%","fireRate":"Autofire (40%)","damage":"6d12","criticalMultiplier":3,"crit":20,"attributes":["Tripod","Armour Bane"],"attachmentSlots":["Magazine","Optics"]
+    },{
+      "type":"Weapon","name":"City Energy Weapon - Laser Pistol","source":"City of Rings","category":"Energy","proficiency":"Pistols","proficiencyGroup":"Pistols","subType":"Laser Pistol","ammunition":"Power Cell","cost":2000,"heatReduction":"10%","fireRate":"Semi Auto (20%)","damage":"3d10","criticalMultiplier":3,"crit":20,"attributes":["Armour Bane"],"attachmentSlots":["Magazine","Optics"]
+    },{
+      "type":"Weapon","name":"City Energy Weapon - Plasma Pistol","source":"City of Rings","category":"Energy","proficiency":"Pistols","proficiencyGroup":"Pistols","subType":"Plasma Pistol","ammunition":"Plasma Charges","cost":2500,"magazineSize":6,"fireRate":"Semi Auto","damage":"3d8 / 3d8*2","damageModes":["3d8","3d8*2"],"criticalMultiplier":2,"crit":20,"attributes":["Fire Mode (Hazardous)"],"attachmentSlots":["Optic"]
+    },{
+      "type":"Weapon","name":"City Energy Weapon - Flamer Rifle","source":"City of Rings","category":"Energy","proficiency":"Rifles","proficiencyGroup":"Rifles","subType":"Flamer Rifle","ammunition":"Combustible Fuel","cost":1800,"magazineSize":5,"fireRate":"Single Shot","damage":"6d6","criticalMultiplier":2,"crit":20,"attributes":["Cone 6","Flame (2d6)"],"attachmentSlots":["Attachment","Optic"]
+    },{
+      "type":"Weapon","name":"City Energy Weapon - Flamer Pistol","source":"City of Rings","category":"Energy","proficiency":"Pistols","proficiencyGroup":"Pistols","subType":"Flamer Pistol","ammunition":"Combustible Fuel","cost":1200,"magazineSize":3,"fireRate":"Single Shot","damage":"6d6","criticalMultiplier":2,"crit":20,"attributes":["Cone 3","Flame (2d6)"],"attachmentSlots":["Optic"]
+    },{
+      "type":"Weapon","name":"City Energy Weapon - Plasma Marksman Rifle","source":"City of Rings","category":"Energy","proficiency":"Rifles","proficiencyGroup":"Rifles","subType":"Plasma Marksman Rifle","ammunition":"Plasma Charges","cost":4500,"magazineSize":6,"fireRate":"Semi Auto","damage":"5d10 / 5d10*2","damageModes":["5d10","5d10*2"],"criticalMultiplier":2,"crit":20,"integratedFeatures":["Optic (smart link)"],"attributes":["Fire Mode (Hazardous)"],"attachmentSlots":["Attachment","Optic"]
+    },{
+      "type":"Weapon","name":"City Energy Weapon - Plasma Cannon","source":"City of Rings","category":"Energy","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Plasma Cannon","ammunition":"Plasma Charges","cost":5000,"magazineSize":12,"fireRate":"Semi Auto","damage":"6d6 / 6d6*2 (2 square burst / 3 square burst)","damageModes":["6d6","6d6*2"],"criticalMultiplier":2,"crit":20,"attributes":["Fire Mode (Hazardous)"],"attachmentSlots":["Optic"]
+    },{
+      "type":"Weapon","name":"City Energy Weapon - Deployable Plasma Cannon","source":"City of Rings","category":"Energy","proficiency":"Heavy Weapons","proficiencyGroup":"Heavy Weapons","subType":"Deployable Plasma Cannon","ammunition":"Plasma Charges","cost":10000,"magazineSize":24,"fireRate":"Semi Auto","damage":"8d6 / 8d6*2","damageModes":["8d6","8d6*2"],"criticalMultiplier":2,"crit":20,"attributes":["Fire Mode (Hazardous)"],"attachmentSlots":["Optic"]
+    }
+  ]
+}
